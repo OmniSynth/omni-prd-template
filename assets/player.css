@@ -1,0 +1,217 @@
+/* ============================================================
+   播放器专用样式（Tailwind 覆盖不到的部分）
+   页面内容样式请用 Tailwind，不要写在这里
+   ============================================================ */
+
+/* 菜单项 —— 供更多菜单使用 */
+.menu-item {
+  display: block;
+  width: 100%;
+  padding: 6px 12px;
+  text-align: left;
+  font-size: 12px;
+  color: #334155;
+  cursor: pointer;
+  border: 0;
+  background: transparent;
+  font-family: inherit;
+}
+.menu-item:hover {
+  background: #f1f5f9;
+}
+
+/* 面板按钮激活态 */
+.panel-btn.active {
+  background: #eaf0ff;
+  color: #2447b0;
+}
+
+/* 工作区背景与画板：浅灰网格辅助线 + 白色画板，边界一眼可辨 */
+#stage {
+  cursor: grab;
+  background-color: #f8fafc;
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.18) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.18) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+#frameWrap {
+  position: absolute;
+  top: 0;
+  left: 0;
+  box-shadow: 0 2px 14px rgba(15, 23, 42, 0.1);
+  outline: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+/* 按住空格时让鼠标事件穿透 iframe，由父窗口接管拖拽 */
+#stage.space-down,
+#stage.space-down #frameWrap {
+  cursor: grab;
+}
+#stage.is-panning,
+#stage.is-panning #frameWrap {
+  cursor: grabbing;
+  user-select: none;
+}
+#stage.space-down #frameWrap {
+  pointer-events: none;
+}
+
+/* 页面树 */
+.tree-group-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  padding: 6px 12px;
+  font-size: 12px;
+  color: #64748b;
+  cursor: pointer;
+  border: 0;
+  background: transparent;
+  font-family: inherit;
+  text-align: left;
+}
+.tree-group-btn:hover {
+  background: #f8fafc;
+}
+.tree-group-arrow {
+  display: inline-flex;
+  font-size: 10px;
+  width: 10px;
+  height: 10px;
+  flex: 0 0 10px;
+  transition: transform 0.15s;
+}
+.tree-group.open .tree-group-arrow {
+  transform: rotate(90deg);
+}
+
+.tree-page {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 6px 12px 6px 30px;
+  font-size: 13px;
+  color: #334155;
+  cursor: pointer;
+  border: 0;
+  border-left: 3px solid transparent;
+  background: transparent;
+  font-family: inherit;
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.tree-page:hover {
+  background: #f2f6ff;
+}
+.tree-page.active {
+  background: #dce7ff;
+  border-left-color: #4172f4;
+  color: #2447b0;
+  font-weight: 500;
+}
+.tree-page-icon {
+  font-size: 14px;
+  width: 14px;
+  height: 14px;
+  flex: 0 0 14px;
+  color: #94a3b8;
+}
+.tree-page.active .tree-page-icon {
+  color: #4172f4;
+}
+
+/* 侧栏折叠 */
+#sidebar.collapsed {
+  width: 0;
+  border-right-width: 0;
+  overflow: hidden;
+}
+
+/* 缩放菜单项 */
+.scale-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 12px;
+  font-size: 12px;
+  color: #334155;
+  cursor: pointer;
+}
+.scale-item:hover {
+  background: #f1f5f9;
+}
+.scale-item.checked {
+  color: #2447b0;
+  font-weight: 500;
+}
+.scale-radio {
+  width: 12px;
+  height: 12px;
+  flex: 0 0 12px;
+  border-radius: 9999px;
+  border: 1px solid #cbd5e1;
+}
+.scale-item.checked .scale-radio {
+  background: #4172f4;
+  border-color: #4172f4;
+  box-shadow: inset 0 0 0 2px #fff;
+}
+
+/* 悬浮提示（data-tip） */
+.tooltip {
+  position: fixed;
+  z-index: 60;
+  max-width: 240px;
+  padding: 4px 8px;
+  font-size: 11px;
+  line-height: 1.4;
+  color: #f8fafc;
+  background: rgba(15, 23, 42, 0.92);
+  border-radius: 6px;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.12s ease 0.06s;
+}
+.tooltip.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* 事件追踪行 */
+.trace-row {
+  display: flex;
+  gap: 6px;
+  padding: 2px 0;
+  border-bottom: 1px dashed #f1f5f9;
+}
+.trace-time { color: #cbd5e1; flex: 0 0 auto; }
+.trace-msg { color: #4172f4; flex: 0 0 auto; }
+.trace-detail { color: #64748b; word-break: break-all; }
+
+/* 录制条目 */
+.record-row {
+  display: flex;
+  gap: 8px;
+  padding: 4px 0;
+  border-bottom: 1px dashed #f1f5f9;
+  align-items: center;
+}
+.record-idx { color: #cbd5e1; width: 18px; flex: 0 0 18px; }
+.record-type { color: #4172f4; flex: 0 0 46px; }
+.record-detail { color: #64748b; word-break: break-all; }
+
+/* 录制中闪烁 */
+@keyframes rec-blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+#btnRecord.recording .rounded-full {
+  animation: rec-blink 1.1s ease-in-out infinite;
+}

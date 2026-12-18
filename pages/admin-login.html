@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="wireframe">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>管理端登录页</title>
+  <link rel="stylesheet" href="/assets/app.css" />
+  <link rel="stylesheet" href="./wireframe.css" />
+  <link rel="stylesheet" href="./axure-grid.css" />
+  <link rel="stylesheet" href="./scenario.css" />
+  <link rel="stylesheet" href="/vendor/phosphor/src/regular/style.css" />
+</head>
+
+<body>
+  <div class="canvas" style="width:100%;box-shadow:none">
+    <div class="flex min-h-screen">
+
+      <!-- ===== 左：原型 ===== -->
+      <main class="min-w-0 flex-1 axure-canvas">
+        <div class="scenario-stack">
+
+          <!-- ============ 场景 1：账号密码登录 ============ -->
+          <section class="scenario-sheet">
+            <div class="scenario-caption">
+              <span class="scene-no">场景 1</span>
+              <span>账号密码登录</span>
+              <span class="scene-desc">完整登录页：左侧品牌区 + 右侧登录表单</span>
+            </div>
+            <div class="flex justify-center bg-ink-50 p-6">
+              <div class="flex min-h-150 w-full max-w-280 border border-ink-300 bg-white">
+              <!-- 品牌区 -->
+              <div class="flex w-[45%] shrink-0 flex-col justify-between border-r border-ink-300 bg-ink-100 p-10">
+                <div class="flex items-center gap-2">
+                  <span class="flex h-10 w-10 items-center justify-center overflow-hidden rounded"><img src="/assets/icons/favicon.png" alt="OmniSynth" width="40" height="40" /></span>
+                  <div>
+                    <div class="text-base font-semibold">OmniSynth</div>
+                    <div class="text-[11px] text-ink-500">PROTOTYPE WORKBENCH</div>
+                  </div>
+                </div>
+                <div>
+                  <h1 class="text-2xl font-semibold leading-relaxed">让每一家门店<br />都经营得更好</h1>
+                  <p class="mt-4 text-xs leading-relaxed text-ink-600">订单、预约、客户、门店、报表，<br />一个后台统一管理。</p>
+                </div>
+                <div class="text-[11px] text-ink-400">© OmniSynth</div>
+              </div>
+              <!-- 表单区 -->
+              <div class="flex flex-1 items-center justify-center p-10">
+                <div class="w-95">
+                  <h2 class="text-xl font-semibold">欢迎回来</h2>
+                  <p class="mt-1 text-xs text-ink-500">登录您的账户，开始管理您的业务</p>
+                  <div class="mt-6 flex border-b border-ink-200 text-sm">
+                    <div class="flex-1 border-b-2 border-ink-800 pb-2 text-center font-medium">用户登录</div>
+                    <div class="flex-1 pb-2 text-center text-ink-400">验证码登录</div>
+                  </div>
+                  <div class="mt-6 space-y-4">
+                    <div>
+                      <label class="label mb-1">手机/帐号</label>
+                      <div class="field flex items-center gap-2"><i class="ph ph-user text-ink-400"></i><span class="text-ink-400">请输入手机/帐号</span></div>
+                    </div>
+                    <div>
+                      <label class="label mb-1">密码</label>
+                      <div class="field flex items-center gap-2"><i class="ph ph-lock text-ink-400"></i><span class="text-ink-400">请输入密码</span><i class="ph ph-eye ml-auto text-ink-400"></i></div>
+                    </div>
+                    <button class="btn-primary w-full">登 录</button>
+                  </div>
+                </div>
+              </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- ============ 场景 2：验证码登录 ============ -->
+          <section class="scenario-sheet">
+            <div class="scenario-caption">
+              <span class="scene-no">场景 2</span>
+              <span>验证码登录</span>
+              <span class="scene-desc">切换到验证码登录，手机号 + 短信验证码</span>
+            </div>
+            <div class="flex justify-center bg-ink-50 p-6">
+              <div class="flex min-h-150 w-full max-w-280 border border-ink-300 bg-white">
+              <div class="flex w-[45%] shrink-0 flex-col justify-between border-r border-ink-300 bg-ink-100 p-10">
+                <div class="flex items-center gap-2">
+                  <span class="flex h-10 w-10 items-center justify-center overflow-hidden rounded"><img src="/assets/icons/favicon.png" alt="OmniSynth" width="40" height="40" /></span>
+                  <div>
+                    <div class="text-base font-semibold">OmniSynth</div>
+                    <div class="text-[11px] text-ink-500">PROTOTYPE WORKBENCH</div>
+                  </div>
+                </div>
+                <div>
+                  <h1 class="text-2xl font-semibold leading-relaxed">让每一家门店<br />都经营得更好</h1>
+                  <p class="mt-4 text-xs leading-relaxed text-ink-600">订单、预约、客户、门店、报表，<br />一个后台统一管理。</p>
+                </div>
+                <div class="text-[11px] text-ink-400">© OmniSynth</div>
+              </div>
+              <div class="flex flex-1 items-center justify-center p-10">
+                <div class="w-95">
+                  <h2 class="text-xl font-semibold">欢迎回来</h2>
+                  <p class="mt-1 text-xs text-ink-500">登录您的账户，开始管理您的业务</p>
+                  <div class="mt-6 flex border-b border-ink-200 text-sm">
+                    <div class="flex-1 pb-2 text-center text-ink-400">用户登录</div>
+                    <div class="flex-1 border-b-2 border-ink-800 pb-2 text-center font-medium">验证码登录</div>
+                  </div>
+                  <div class="mt-6 space-y-4">
+                    <div>
+                      <label class="label mb-1">手机号码</label>
+                      <div class="field flex items-center gap-2"><i class="ph ph-device-mobile text-ink-400"></i><span class="text-ink-400">请输入手机号码</span></div>
+                    </div>
+                    <div>
+                      <label class="label mb-1">短信验证码</label>
+                      <div class="flex gap-2">
+                        <div class="field flex flex-1 items-center gap-2"><i class="ph ph-sms text-ink-400"></i><span class="text-ink-400">请输入验证码</span></div>
+                        <button class="btn-secondary shrink-0 px-3">获取验证码</button>
+                      </div>
+                    </div>
+                    <button class="btn-primary w-full">登 录</button>
+                  </div>
+                </div>
+              </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- ============ 场景 3：必填校验 ============ -->
+          <section class="scenario-sheet">
+            <div class="scenario-caption">
+              <span class="scene-no">场景 3</span>
+              <span>必填校验</span>
+              <span class="scene-desc">未填写直接登录，字段下方提示必填</span>
+            </div>
+            <div class="flex justify-center bg-ink-50 p-6">
+              <div class="flex min-h-150 w-full max-w-280 border border-ink-300 bg-white">
+              <div class="flex w-[45%] shrink-0 flex-col justify-between border-r border-ink-300 bg-ink-100 p-10">
+                <div class="flex items-center gap-2">
+                  <span class="flex h-10 w-10 items-center justify-center overflow-hidden rounded"><img src="/assets/icons/favicon.png" alt="OmniSynth" width="40" height="40" /></span>
+                  <div>
+                    <div class="text-base font-semibold">OmniSynth</div>
+                    <div class="text-[11px] text-ink-500">PROTOTYPE WORKBENCH</div>
+                  </div>
+                </div>
+                <div>
+                  <h1 class="text-2xl font-semibold leading-relaxed">让每一家门店<br />都经营得更好</h1>
+                  <p class="mt-4 text-xs leading-relaxed text-ink-600">订单、预约、客户、门店、报表，<br />一个后台统一管理。</p>
+                </div>
+                <div class="text-[11px] text-ink-400">© OmniSynth</div>
+              </div>
+              <div class="flex flex-1 items-center justify-center p-10">
+                <div class="w-95">
+                  <h2 class="text-xl font-semibold">欢迎回来</h2>
+                  <div class="mt-6 flex border-b border-ink-200 text-sm">
+                    <div class="flex-1 border-b-2 border-ink-800 pb-2 text-center font-medium">用户登录</div>
+                    <div class="flex-1 pb-2 text-center text-ink-400">验证码登录</div>
+                  </div>
+                  <div class="mt-6 space-y-5">
+                    <div>
+                      <label class="label mb-1">手机/帐号</label>
+                      <div class="field flex items-center gap-2 border-ink-800"><i class="ph ph-user text-ink-600"></i><span class="text-ink-400">请输入手机/帐号</span></div>
+                      <p class="mt-1 text-[11px] text-ink-700"><i class="ph ph-warning-circle"></i> 请输入手机/帐号</p>
+                    </div>
+                    <div>
+                      <label class="label mb-1">密码</label>
+                      <div class="field flex items-center gap-2 border-ink-800"><i class="ph ph-lock text-ink-600"></i><span class="text-ink-400">请输入密码</span></div>
+                      <p class="mt-1 text-[11px] text-ink-700"><i class="ph ph-warning-circle"></i> 请输入密码</p>
+                    </div>
+                    <button class="btn-primary w-full">登 录</button>
+                  </div>
+                </div>
+              </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- ============ 场景 4：账号密码错误 ============ -->
+          <section class="scenario-sheet">
+            <div class="scenario-caption">
+              <span class="scene-no">场景 4</span>
+              <span>账号密码错误</span>
+              <span class="scene-desc">登录失败，页面顶部提示，已填内容保留</span>
+            </div>
+            <div class="flex justify-center bg-ink-50 p-6">
+              <div class="flex min-h-150 w-full max-w-280 border border-ink-300 bg-white">
+              <div class="flex w-[45%] shrink-0 flex-col justify-between border-r border-ink-300 bg-ink-100 p-10">
+                <div class="flex items-center gap-2">
+                  <span class="flex h-10 w-10 items-center justify-center overflow-hidden rounded"><img src="/assets/icons/favicon.png" alt="OmniSynth" width="40" height="40" /></span>
+                  <div>
+                    <div class="text-base font-semibold">OmniSynth</div>
+                    <div class="text-[11px] text-ink-500">PROTOTYPE WORKBENCH</div>
+                  </div>
+                </div>
+                <div>
+                  <h1 class="text-2xl font-semibold leading-relaxed">让每一家门店<br />都经营得更好</h1>
+                  <p class="mt-4 text-xs leading-relaxed text-ink-600">订单、预约、客户、门店、报表，<br />一个后台统一管理。</p>
+                </div>
+                <div class="text-[11px] text-ink-400">© OmniSynth</div>
+              </div>
+              <div class="flex flex-1 items-center justify-center p-10">
+                <div class="w-95">
+                  <h2 class="text-xl font-semibold">欢迎回来</h2>
+                  <div class="mt-4 flex items-start gap-2 rounded border border-ink-400 bg-ink-100 p-2.5 text-xs text-ink-800">
+                    <i class="ph ph-warning-circle mt-0.5"></i><span>账号或密码错误，请重新输入</span>
+                  </div>
+                  <div class="mt-5 flex border-b border-ink-200 text-sm">
+                    <div class="flex-1 border-b-2 border-ink-800 pb-2 text-center font-medium">用户登录</div>
+                    <div class="flex-1 pb-2 text-center text-ink-400">验证码登录</div>
+                  </div>
+                  <div class="mt-6 space-y-4">
+                    <div>
+                      <label class="label mb-1">手机/帐号</label>
+                      <div class="field flex items-center gap-2"><i class="ph ph-user text-ink-400"></i>13000000001</div>
+                    </div>
+                    <div>
+                      <label class="label mb-1">密码</label>
+                      <div class="field flex items-center gap-2 border-ink-800"><i class="ph ph-lock text-ink-600"></i>••••••••<i class="ph ph-eye ml-auto text-ink-400"></i></div>
+                    </div>
+                    <button class="btn-primary w-full">登 录</button>
+                  </div>
+                </div>
+              </div>
+              </div>
+            </div>
+          </section>
+
+        </div>
+      </main>
+
+      <!-- ===== 右：原型说明 ===== -->
+      <aside class="w-105 shrink-0 border-l border-ink-200 bg-white">
+        <div class="p-5">
+          <div class="mb-4 flex items-center gap-2">
+            <i class="ph ph-note text-brand-500 text-lg"></i>
+            <h2 class="text-base font-semibold text-ink-900">原型说明</h2>
+          </div>
+
+          <div class="rounded-lg border border-brand-100 bg-brand-50 p-3 text-xs leading-relaxed text-brand-800">
+            管理后台的登录入口，支持<strong>账号密码</strong>和<strong>短信验证码</strong>两种方式。下方依次展示四个场景：账号密码登录、验证码登录、必填校验、账号密码错误。
+          </div>
+
+          <div class="mt-5">
+            <div class="section-title mb-2">字段</div>
+            <table class="w-full text-xs">
+              <thead><tr class="border-b border-ink-200 text-left text-ink-400"><th class="py-1.5">字段</th><th>类型</th><th>是否必填</th><th>备注</th></tr></thead>
+              <tbody class="text-ink-600">
+                <tr class="border-b border-ink-100"><td class="py-1.5">手机/帐号</td><td>文本</td><td>是</td><td>-</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">密码</td><td>文本</td><td>是</td><td>支持显示/隐藏</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">手机号码</td><td>文本</td><td>否</td><td>验证码登录时必填</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">短信验证码</td><td>文本</td><td>否</td><td>验证码登录时必填</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="mt-5">
+            <div class="section-title mb-2">关键约束</div>
+            <p class="text-xs leading-relaxed text-ink-600">两种登录方式任选其一，不能同时填写。密码输入框右侧可切换明文；连续登录失败会提示重新输入，已填的账号保留。</p>
+          </div>
+
+          <div class="mt-5">
+            <div class="section-title mb-2">页面用途</div>
+            <ul class="space-y-2 text-xs leading-relaxed text-ink-600">
+              <li class="flex gap-2"><span class="font-medium text-ink-700">1.</span>账号密码：员工用手机号或账号登录后台</li>
+              <li class="flex gap-2"><span class="font-medium text-ink-700">2.</span>验证码登录：不方便输入密码时用短信验证码</li>
+              <li class="flex gap-2"><span class="font-medium text-ink-700">3.</span>必填校验：漏填字段时逐个提示，不提交</li>
+              <li class="flex gap-2"><span class="font-medium text-ink-700">4.</span>账号密码错误：提示错误原因，保留已填内容</li>
+            </ul>
+          </div>
+
+          <div class="mt-5">
+            <div class="section-title mb-2">操作权限</div>
+            <p class="text-xs leading-relaxed text-ink-600">登录页对所有员工开放。登录后能看到哪些菜单、哪些按钮，由账号所属角色决定。</p>
+          </div>
+
+          <div class="mt-5">
+            <div class="section-title mb-2">验收标准</div>
+            <ul class="space-y-2 text-xs leading-relaxed text-ink-600">
+              <li class="flex gap-2"><i class="ph ph-check text-ink-500 mt-0.5"></i>手机/帐号、密码必填，缺一项不能登录</li>
+              <li class="flex gap-2"><i class="ph ph-check text-ink-500 mt-0.5"></i>账号密码错误时提示，且不清空已填内容</li>
+              <li class="flex gap-2"><i class="ph ph-check text-ink-500 mt-0.5"></i>验证码登录能正确下发短信、校验验证码</li>
+              <li class="flex gap-2"><i class="ph ph-check text-ink-500 mt-0.5"></i>登录成功后跳转到概览页，菜单和按钮按角色显示</li>
+              <li class="flex gap-2"><i class="ph ph-check text-ink-500 mt-0.5"></i>密码可切换显示/隐藏，不影响提交</li>
+            </ul>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</body>
+
+</html>

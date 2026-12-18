@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>OmniSynth 原型工作台</title>
+  <link rel="icon" href="assets/icons/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png" />
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
+  <link rel="stylesheet" href="assets/app.css" />
+  <link rel="stylesheet" href="/vendor/phosphor/src/regular/style.css" />
+  <link rel="stylesheet" href="assets/player.css" />
+</head>
+<body class="h-screen overflow-hidden bg-ink-50 text-ink-800">
+
+  <!-- ============ 顶栏 ============ -->
+  <header class="flex h-11 shrink-0 items-center justify-between border-b border-ink-200 bg-white pr-2 select-none">
+
+    <!-- 左：折叠 + 页面名 + 页码 + 翻页 -->
+    <div class="flex min-w-0 items-center gap-1 pl-1">
+      <button id="btnToggleSidebar" data-tip="折叠 / 展开页面树"
+        class="flex h-7 w-7 items-center justify-center rounded-md text-ink-600 hover:bg-ink-100 hover:text-ink-800">
+        <i class="ph ph-sidebar text-base"></i>
+      </button>
+
+      <!-- 品牌标识 -->
+      <div class="flex shrink-0 items-center gap-1.5 border-l border-ink-200 pl-2.5 pr-1">
+        <img src="assets/icons/favicon-32x32.png" alt="OmniSynth" width="18" height="18" class="rounded-sm" />
+        <span class="text-xs font-semibold tracking-tight text-ink-800">OmniSynth</span>
+      </div>
+
+      <div class="flex min-w-0 items-baseline gap-2 pl-1">
+        <span id="pageTitle" class="truncate text-sm font-medium text-ink-800">—</span>
+        <span id="pageCounter" class="shrink-0 text-xs text-ink-400"></span>
+      </div>
+
+      <div class="ml-1 flex items-center">
+        <button id="btnPrev" data-tip="上一页（←）"
+          class="flex h-7 w-6 items-center justify-center rounded text-ink-400 hover:bg-ink-100 hover:text-ink-600 disabled:opacity-30">
+          <i class="ph ph-caret-left text-base"></i>
+        </button>
+        <button id="btnNext" data-tip="下一页（→）"
+          class="flex h-7 w-6 items-center justify-center rounded text-ink-400 hover:bg-ink-100 hover:text-ink-600 disabled:opacity-30">
+          <i class="ph ph-caret-right text-base"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- 右：缩放 + 面板开关 + 更多 -->
+    <div class="flex items-center gap-1">
+      <button data-panel="notes"
+        class="panel-btn h-7 rounded-md px-2.5 text-xs text-ink-500 hover:bg-ink-100 hover:text-ink-700">说明</button>
+      <button data-panel="console"
+        class="panel-btn h-7 rounded-md px-2.5 text-xs text-ink-500 hover:bg-ink-100 hover:text-ink-700">调试</button>
+      <button data-panel="record"
+        class="panel-btn h-7 rounded-md px-2.5 text-xs text-ink-500 hover:bg-ink-100 hover:text-ink-700">录制</button>
+
+      <span class="mx-1 h-4 w-px bg-ink-200"></span>
+
+      <div class="relative" id="scaleHost">
+        <button id="btnScale"
+          class="flex h-7 items-center gap-1 rounded-md border border-ink-200 bg-white px-2.5 text-xs text-ink-600 hover:border-ink-300">
+          <span id="scaleLabel">100%</span>
+          <svg viewBox="0 0 10 6" class="h-1.5 w-2.5" fill="none" stroke="currentColor" stroke-width="1.4">
+            <path d="M1 1l4 4 4-4" />
+          </svg>
+        </button>
+        <div id="scaleMenu" class="absolute right-0 top-9 z-40 hidden min-w-40 rounded-lg border border-ink-200 bg-white py-1 shadow-lg">
+          <div id="scaleModes" class="border-b border-ink-100 pb-1"></div>
+          <div id="scaleValues" class="pt-1"></div>
+        </div>
+      </div>
+
+      <button id="btnRefresh" data-tip="刷新页面清单"
+        class="flex h-7 w-7 items-center justify-center rounded-md text-ink-600 hover:bg-ink-100 hover:text-ink-800">
+        <i class="ph ph-arrows-clockwise text-base"></i>
+      </button>
+      <button id="btnOpenTab" data-tip="在新标签页打开"
+        class="flex h-7 w-7 items-center justify-center rounded-md text-ink-600 hover:bg-ink-100 hover:text-ink-800">
+        <i class="ph ph-arrow-square-out text-base"></i>
+      </button>
+
+      <div class="relative" id="moreHost">
+        <button id="btnMore" data-tip="更多操作"
+          class="flex h-7 w-7 items-center justify-center rounded-md text-ink-600 hover:bg-ink-100 hover:text-ink-800">
+          <i class="ph ph-dots-three text-base"></i>
+        </button>
+        <div id="moreMenu" class="absolute right-0 top-9 z-40 hidden min-w-48 rounded-lg border border-ink-200 bg-white py-1 shadow-lg">
+          <button data-act="reload-all" class="menu-item">重新加载全部</button>
+          <button data-act="reset-globals" class="menu-item">重置全局变量</button>
+          <button data-act="clear-record" class="menu-item">清空录制记录</button>
+          <div class="my-1 h-px bg-ink-100"></div>
+          <div class="px-3 py-1.5 text-xs text-ink-400">全局变量</div>
+          <div id="moreGlobals" class="max-h-40 overflow-auto px-3 pb-2 font-mono text-xs text-ink-600"></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ 主体 ============ -->
+  <div class="flex h-[calc(100vh-2.75rem)]">
+
+    <!-- 左侧页面树 -->
+    <aside id="sidebar" class="flex w-60 shrink-0 flex-col border-r border-ink-200 bg-white transition-[width] duration-200">
+      <div class="flex h-9 shrink-0 items-center justify-between border-b border-ink-100 px-3">
+        <span class="text-xs font-medium uppercase tracking-wide text-ink-400">页面</span>
+        <button id="btnExpandAll" data-tip="展开全部分组" class="rounded px-1 text-xs text-ink-400 hover:bg-ink-100 hover:text-ink-600">展开全部</button>
+      </div>
+
+      <div class="px-2.5 py-2">
+        <div class="flex items-center gap-1.5 rounded-lg border border-ink-200 px-2 py-1.5 text-ink-400 focus-within:border-brand-500">
+          <i class="ph ph-magnifying-glass text-sm"></i>
+          <input id="searchInput" type="text" placeholder="搜索页面" autocomplete="off"
+            class="min-w-0 flex-1 bg-transparent text-xs text-ink-700 outline-none placeholder:text-ink-400" />
+          <button id="searchClear" data-tip="清除搜索" class="hidden text-ink-400 hover:text-ink-600"><i class="ph ph-x text-sm"></i></button>
+        </div>
+      </div>
+
+      <nav id="pageTree" class="flex-1 overflow-y-auto pb-2"></nav>
+
+      <div class="border-t border-ink-100 px-3 py-2 text-[11px] leading-relaxed text-ink-400">
+        ← → 翻页 · 文字框选/空白处拖拽/空格强制拖拽 · 滚轮滚动 · 捏合缩放
+      </div>
+    </aside>
+
+    <!-- 拖动分隔条 -->
+    <div id="splitter" class="w-1 shrink-0 cursor-col-resize bg-transparent transition-colors hover:bg-brand-100"></div>
+
+    <!-- 内容区 -->
+    <main class="flex min-w-0 flex-1 flex-col bg-white">
+      <div id="stage" class="relative flex-1 overflow-hidden bg-ink-100">
+        <div id="frameWrap" class="origin-top-left bg-white shadow-sm">
+          <iframe id="mainFrame" name="mainFrame" title="原型页面"
+            class="block border-0 bg-white"></iframe>
+        </div>
+      </div>
+    </main>
+
+    <!-- 右侧面板 -->
+    <aside id="sidePanel" class="hidden w-80 shrink-0 flex-col border-l border-ink-200 bg-white">
+      <div class="flex h-9 shrink-0 items-center justify-between border-b border-ink-100 px-3">
+        <span id="panelTitle" class="text-xs font-medium text-ink-700"></span>
+        <button id="panelClose" data-tip="关闭面板" class="text-ink-400 hover:text-ink-700"><i class="ph ph-x text-base"></i></button>
+      </div>
+
+      <!-- 说明 -->
+      <section data-panel-body="notes" class="flex-1 overflow-y-auto p-4">
+        <div id="notesEmpty" class="py-10 text-center text-xs leading-relaxed text-ink-400">
+          当前页面没有说明<br />可在 pages.config.ts 中配置 notes
+        </div>
+        <div id="notesContent" class="hidden text-sm leading-relaxed text-ink-700"></div>
+      </section>
+
+      <!-- 调试 -->
+      <section data-panel-body="console" class="flex flex-1 flex-col overflow-hidden">
+        <div class="flex shrink-0 items-center gap-2 border-b border-ink-100 px-3 py-2">
+          <button id="btnTraceClear" class="rounded border border-ink-200 px-2 py-0.5 text-[11px] text-ink-600 hover:border-ink-300">清除</button>
+          <button id="btnTracePause" class="rounded border border-ink-200 px-2 py-0.5 text-[11px] text-ink-600 hover:border-ink-300">暂停</button>
+          <span id="traceCount" class="ml-auto text-[11px] text-ink-400">0 事件</span>
+        </div>
+        <div class="shrink-0 border-b border-ink-100 p-3">
+          <div class="mb-1.5 text-[11px] uppercase tracking-wide text-ink-400">全局变量</div>
+          <div id="globalsBox" class="font-mono text-xs text-ink-600"></div>
+        </div>
+        <div class="shrink-0 p-3 pb-1">
+          <div class="text-[11px] uppercase tracking-wide text-ink-400">事件追踪</div>
+        </div>
+        <div id="traceBox" class="flex-1 overflow-y-auto px-3 pb-3 font-mono text-[11px] leading-relaxed"></div>
+      </section>
+
+      <!-- 录制 -->
+      <section data-panel-body="record" class="flex flex-1 flex-col overflow-hidden">
+        <div class="flex shrink-0 items-center gap-2 border-b border-ink-100 px-3 py-2">
+          <button id="btnRecord" class="flex h-7 items-center gap-1.5 rounded-md border border-red-200 bg-red-50 px-2.5 text-xs text-red-600 hover:bg-red-100">
+            <span class="h-1.5 w-1.5 rounded-full bg-current"></span><span id="recordLabel">录制</span>
+          </button>
+          <button id="btnPlay" class="flex h-7 items-center gap-1.5 rounded-md border border-ink-200 px-2.5 text-xs text-ink-600 hover:border-ink-300 disabled:opacity-40">
+            ▶ 回放
+          </button>
+          <button id="btnRecClear" class="rounded border border-ink-200 px-2 py-0.5 text-[11px] text-ink-600 hover:border-ink-300">清空</button>
+        </div>
+        <div id="recordStatus" class="shrink-0 px-3 py-2 text-[11px] text-ink-400">就绪</div>
+        <div id="recordList" class="flex-1 overflow-y-auto px-3 pb-3 text-xs"></div>
+      </section>
+    </aside>
+  </div>
+
+  <!-- ============ 状态栏 ============ -->
+  <footer class="flex h-6 shrink-0 items-center justify-between border-t border-ink-200 bg-white px-3 text-[11px] text-ink-400">
+    <span id="statusLeft">就绪</span>
+    <span id="statusRight">bun · 原型工作台</span>
+  </footer>
+
+  <div id="toast" class="pointer-events-none fixed bottom-10 left-1/2 z-50 -translate-x-1/2 translate-y-2 rounded-md bg-ink-900/90 px-4 py-2 text-xs text-white opacity-0 transition-all"></div>
+
+  <script type="module" src="assets/player.js"></script>
+</body>
+</html>

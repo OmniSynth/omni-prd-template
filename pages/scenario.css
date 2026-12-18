@@ -1,0 +1,526 @@
+/* ============================================================
+   高保真场景平铺 —— 每一行是一张完整页面，纵向铺开
+   场景2/3 在场景1基础上浮出弹窗，业务一眼看全，无需点击
+   ============================================================ */
+
+/* 原型页面右侧说明栏：固定宽度并置于表格之上，宽表不得覆盖 */
+html.wireframe .canvas > div > main {
+  min-width: 0 !important;
+}
+html.wireframe .canvas > div > aside {
+  position: relative !important;
+  z-index: 30 !important;
+  flex: 0 0 420px !important;
+  max-width: 420px !important;
+}
+
+/* 场景堆叠容器：浅灰工作区，纵向排列 */
+html.wireframe .scenario-stack {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 28px !important;
+  padding: 20px !important;
+  background: #ececec !important;
+}
+
+/* 单张场景纸：白底细线。用 Grid 让框架与蒙版叠在同一格，
+   格子高度由「框架」和「蒙版+弹窗」中较高者决定 → 弹窗多长，纸就自然多高，比例协调不重叠 */
+html.wireframe .scenario-sheet {
+  position: relative !important;
+  display: grid !important;
+  grid-template-columns: 1fr !important;
+  grid-template-rows: auto 1fr !important;
+  background: #fff !important;
+  border: 1px solid #a8a8a8 !important;
+}
+
+html.wireframe .scenario-sheet > .scenario-caption { grid-row: 1 !important; }
+html.wireframe .scenario-sheet > .app-shell { grid-row: 2 !important; grid-column: 1 !important; }
+html.wireframe .scenario-sheet > .modal-overlay,
+html.wireframe .scenario-sheet > .drawer-overlay,
+html.wireframe .scenario-sheet > .drawer-bottom-overlay,
+html.wireframe .scenario-sheet > .drawer-full-overlay {
+  grid-row: 2 !important;
+  grid-column: 1 !important;
+}
+
+/* 场景标签：纸的顶部，像 Axure 的画板名 */
+html.wireframe .scenario-caption {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  padding: 7px 12px !important;
+  border-bottom: 1px solid #d0d0d0 !important;
+  background: #f6f6f6 !important;
+  font-size: 12px !important;
+  color: #222 !important;
+}
+
+html.wireframe .scenario-caption .scene-no {
+  font-weight: 700 !important;
+  padding: 1px 7px !important;
+  border: 1px solid #888 !important;
+  background: #fff !important;
+}
+
+html.wireframe .scenario-caption .scene-desc {
+  color: #666 !important;
+  font-size: 11px !important;
+}
+
+/* 场景纸内的后台外壳：去掉外边距，贴满纸 */
+html.wireframe .scenario-sheet .app-shell {
+  margin: 0 !important;
+  border: 0 !important;
+}
+
+/* 内容区定位上下文，供弹窗遮罩覆盖 */
+html.wireframe .scenario-sheet .app-content {
+  position: relative !important;
+  min-height: 340px !important;
+}
+
+/* 场景纸外壳主体收紧，避免大块空白 */
+html.wireframe .scenario-sheet .app-body {
+  min-height: 340px !important;
+}
+
+/* 全屏蒙版：与框架叠在同一 Grid 格，铺满整张场景纸（顶栏 + 左菜单 + 内容区）；
+   相对定位使其参与文档流，弹窗高度撑开格子而不是溢出重叠 */
+html.wireframe .modal-overlay {
+  position: relative !important;
+  background: rgba(0, 0, 0, .32) !important;
+  display: flex !important;
+  align-items: flex-start !important;
+  justify-content: center !important;
+  padding: 72px 0 24px !important;
+  z-index: 20 !important;
+}
+
+/* 弹窗主体 */
+html.wireframe .modal-dialog {
+  width: 620px !important;
+  max-width: calc(100% - 48px) !important;
+  background: #fff !important;
+  border: 1px solid #777 !important;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, .18) !important;
+}
+
+/* 右侧抽屉：新增/编辑表单从右侧滑出，靠右贴边、占满高度 */
+html.wireframe .drawer-overlay {
+  position: relative !important;
+  background: rgba(0, 0, 0, .32) !important;
+  display: flex !important;
+  align-items: stretch !important;
+  justify-content: flex-end !important;
+  z-index: 20 !important;
+}
+
+html.wireframe .drawer-panel {
+  width: 720px !important;
+  max-width: 92% !important;
+  height: 100% !important;
+  display: flex !important;
+  flex-direction: column !important;
+  background: #fff !important;
+  border-left: 1px solid #777 !important;
+  box-shadow: -6px 0 20px rgba(0, 0, 0, .18) !important;
+}
+
+/* 底部抽屉：从下方滑出，占满宽度，用于批量操作/快捷筛选 */
+html.wireframe .drawer-bottom-overlay {
+  position: relative !important;
+  background: rgba(0, 0, 0, .32) !important;
+  display: flex !important;
+  align-items: flex-end !important;
+  justify-content: center !important;
+  z-index: 20 !important;
+}
+
+html.wireframe .drawer-bottom-panel {
+  width: 100% !important;
+  max-height: 86% !important;
+  border-radius: 12px 12px 0 0 !important;
+  background: #fff !important;
+  border-top: 1px solid #777 !important;
+  box-shadow: 0 -6px 20px rgba(0, 0, 0, .18) !important;
+}
+
+/* 全屏抽屉：覆盖整个内容区，用于复杂表单/多步流程 */
+html.wireframe .drawer-full-overlay {
+  position: relative !important;
+  display: flex !important;
+  background: #fff !important;
+  z-index: 20 !important;
+}
+
+html.wireframe .drawer-full-panel {
+  display: flex !important;
+  flex: 1 !important;
+  flex-direction: column !important;
+  width: 100% !important;
+  background: #fff !important;
+}
+
+/* 宽版抽屉：权限配置等需要两列并排的内容 */
+html.wireframe .drawer-panel.wide {
+  width: 900px !important;
+}
+
+/* 超宽抽屉：需要完整展示多列明细表时使用 */
+html.wireframe .drawer-panel.wider {
+  width: 1360px !important;
+}
+
+html.wireframe .drawer-header {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  padding: 12px 16px !important;
+  border-bottom: 1px solid #d8d8d8 !important;
+  background: #fafafa !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+}
+
+html.wireframe .drawer-body {
+  flex: 1 !important;
+  padding: 16px !important;
+  overflow-y: auto !important;
+}
+
+html.wireframe .drawer-footer {
+  display: flex !important;
+  justify-content: flex-end !important;
+  gap: 8px !important;
+  padding: 10px 16px !important;
+  border-top: 1px solid #d8d8d8 !important;
+  background: #fafafa !important;
+}
+
+html.wireframe .modal-dialog.small {
+  width: 440px !important;
+}
+
+/* 弹窗页脚 */
+html.wireframe .modal-footer {
+  display: flex !important;
+  justify-content: flex-end !important;
+  gap: 8px !important;
+  padding: 10px 16px !important;
+  border-top: 1px solid #d8d8d8 !important;
+  background: #fafafa !important;
+}
+
+/* 说明栏字段表格：标准三线表 + 行分隔，列标题灰底，字段/业务含义/类型三列清晰 */
+html.wireframe aside table {
+  border: 1px solid #b0b0b0 !important;
+  border-collapse: collapse !important;
+}
+html.wireframe aside table thead {
+  background: #f0f0f0 !important;
+}
+html.wireframe aside table th {
+  border: 1px solid #b0b0b0 !important;
+  padding: 5px 8px !important;
+  color: #333 !important;
+  font-weight: 600 !important;
+}
+html.wireframe aside table td {
+  border: 1px solid #d0d0d0 !important;
+  padding: 5px 8px !important;
+  vertical-align: top !important;
+  color: #222 !important;
+}
+html.wireframe aside table code {
+  word-break: break-all !important;
+  font-size: 10px !important;
+}
+
+/* 说明栏字段表列宽：字段 / 类型 / 是否必填 / 备注
+   类型与是否必填不允许换行，避免「整数」被压成竖排 */
+html.wireframe aside table th:nth-child(1) { width: 34% !important; }
+html.wireframe aside table th:nth-child(2) {
+  width: 13% !important;
+  white-space: nowrap !important;
+}
+html.wireframe aside table th:nth-child(3) {
+  width: 20% !important;
+  white-space: nowrap !important;
+}
+html.wireframe aside table td:nth-child(2),
+html.wireframe aside table td:nth-child(3) {
+  white-space: nowrap !important;
+}
+
+/* 全局按钮文案居中：所有按钮类统一水平 + 垂直居中（管理端与小程序端一致） */
+html.wireframe button,
+html.wireframe [class*="btn"] {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+}
+
+/* 按钮文字不换行：避免内容区变窄时「查询」「重置」被压成两行 */
+html.wireframe .btn-primary,
+html.wireframe .btn-secondary,
+html.wireframe .btn-ghost,
+html.wireframe .btn-danger,
+html.wireframe .btn-sm {
+  white-space: nowrap !important;
+}
+
+/* 紧凑控件尺寸：卡片标题行、分页等空间有限处统一用 32px，
+   避免下拉(h-7=28px)与按钮(btn 基类 h-9=36px)高低不齐 */
+html.wireframe .field-sm {
+  height: 32px !important;
+  padding-left: 10px !important;
+  padding-right: 10px !important;
+  font-size: 12px !important;
+}
+html.wireframe .btn-sm {
+  height: 32px !important;
+  padding: 0 10px !important;
+  font-size: 12px !important;
+}
+
+/* 输入框 / 筛选框：提示文案垂直居中；多行文本域（items-start）保持顶部对齐 */
+html.wireframe .field,
+html.wireframe .field-sm {
+  display: flex !important;
+  align-items: center !important;
+}
+html.wireframe .field.items-start,
+html.wireframe .field-sm.items-start {
+  align-items: flex-start !important;
+}
+/* 单行输入框内的提示文字不做换行挤压，保持一行居中；多行文本域不受影响 */
+html.wireframe .field:not(.items-start) > span,
+html.wireframe .field-sm:not(.items-start) > span {
+  min-width: 0 !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  white-space: nowrap !important;
+}
+
+/* 内容区顶部页签：同一页面下切换商品类别 */
+html.wireframe .page-tabs {
+  display: flex !important; align-items: center !important; gap: 0 !important;
+  padding: 0 16px !important; border-bottom: 1px solid #e0e0e0 !important; background: #fff !important;
+}
+html.wireframe .page-tab {
+  padding: 10px 16px !important; font-size: 12px !important; color: #666 !important;
+  border-bottom: 2px solid transparent !important;
+}
+html.wireframe .page-tab.active {
+  color: #111 !important; font-weight: 700 !important; border-bottom-color: #111 !important;
+}
+
+/* 内容区里的工具条：搜索 + 按钮 */
+html.wireframe .page-toolbar {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  padding: 12px 16px !important;
+  border-bottom: 1px solid #e0e0e0 !important;
+  background: #fff !important;
+}
+
+/* 表格容器：表格紧贴内容区，左右上下不留白 */
+html.wireframe .page-table-wrap {
+  padding: 0 !important;
+  background: #fff !important;
+}
+
+/* 表格样式：细线、紧凑 */
+html.wireframe .data-table {
+  width: 100% !important;
+  border-collapse: collapse !important;
+  font-size: 12px !important;
+}
+
+html.wireframe .data-table th,
+html.wireframe .data-table td {
+  border: 1px solid #d8d8d8 !important;
+  padding: 7px 10px !important;
+  text-align: left !important;
+  color: #222 !important;
+}
+
+html.wireframe .data-table th {
+  background: #f4f4f4 !important;
+  font-weight: 600 !important;
+}
+
+/* 分页条：文字链接风格，不用按钮边框 */
+html.wireframe .page-pager {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  gap: 10px !important;
+  padding: 10px 16px !important;
+  border-top: 1px solid #e0e0e0 !important;
+  font-size: 11px !important;
+  color: #666 !important;
+  background: #fff !important;
+}
+
+/* 上一页 / 下一页：纯文字链接 */
+html.wireframe .page-pager .pager-link {
+  padding: 0 2px !important;
+  color: #333 !important;
+  background: transparent !important;
+  border: 0 !important;
+  cursor: pointer !important;
+  text-decoration: none !important;
+}
+html.wireframe .page-pager .pager-link:hover {
+  text-decoration: underline !important;
+}
+html.wireframe .page-pager .pager-link.disabled {
+  color: #b0b0b0 !important;
+  cursor: not-allowed !important;
+  text-decoration: none !important;
+}
+
+/* 当前页码：加粗 + 下划线强调，不用方框 */
+html.wireframe .page-pager .pager-page {
+  padding: 0 3px !important;
+  font-weight: 700 !important;
+  color: #111 !important;
+  border-bottom: 2px solid #111 !important;
+}
+
+/* 画布高度贴合内容：去掉 100vh 最小高度，否则 iframe 高度会被撑满视口，底部留白 */
+html.wireframe .canvas {
+  min-height: 0 !important;
+}
+html.wireframe .min-h-screen {
+  min-height: 0 !important;
+}
+
+/* 右侧说明栏按自身内容高度显示，不被场景区拉伸；底部加结束线，避免误认为还有内容 */
+html.wireframe .canvas > .flex {
+  align-items: flex-start !important;
+}
+html.wireframe .canvas > .flex > aside {
+  border-bottom: 1px solid #d8d8d8 !important;
+}
+
+/* ============================================================
+   审核状态：link 风格 + 悬浮审核记录
+   用法：
+   <div class="status-wrap">
+     <span class="status-link">待财务审核</span>
+     <div class="status-pop">…</div>
+   </div>
+   静态展示悬浮态：给 .status-pop 加 .is-open、给 .status-link 加 .is-hover
+   ============================================================ */
+/* 触发区与 09 的 .cp-pop 一致：只包住状态文字，浮层贴着文字弹出 */
+html.wireframe .status-wrap {
+  position: relative !important;
+  display: inline-block !important;
+  vertical-align: top !important;
+}
+
+/* 状态值：蓝色链接、无下划线；悬浮只加深颜色 */
+html.wireframe .status-link {
+  color: #1677ff !important;
+  text-decoration: none !important;
+  white-space: nowrap !important;
+  cursor: pointer !important;
+}
+html.wireframe .status-link:hover,
+html.wireframe .status-link.is-hover {
+  color: #0958d9 !important;
+  text-decoration: none !important;
+}
+
+/* 悬浮弹窗：与 09 订单列表的券明细浮层一致（520 宽、6px 圆角、浅边框、投影、8/10 内边距） */
+html.wireframe .status-pop {
+  display: none !important;
+  position: absolute !important;
+  top: 100% !important;
+  right: 0 !important;
+  margin-top: 6px !important;
+  z-index: 60 !important;
+  width: 520px !important;
+  padding: 8px 10px !important;
+  background: #fff !important;
+  border: 1px solid #e5e7eb !important;
+  border-radius: 6px !important;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, .14) !important;
+  text-align: left !important;
+  font-weight: 400 !important;
+  cursor: default !important;
+  white-space: normal !important;
+}
+/* 状态值与弹窗之间的透明过渡区：鼠标移进弹窗时不会因穿过间隙而关闭 */
+html.wireframe .status-pop::before {
+  content: "" !important;
+  position: absolute !important;
+  left: 0 !important;
+  right: 0 !important;
+  top: -7px !important;
+  height: 7px !important;
+}
+html.wireframe .status-wrap:hover .status-pop,
+html.wireframe .status-pop.is-open {
+  display: block !important;
+}
+
+/* 列表最后一行的状态值向上展开，避免弹窗越过场景纸底边 */
+html.wireframe .status-pop.up {
+  top: auto !important;
+  bottom: 100% !important;
+  margin-top: 0 !important;
+  margin-bottom: 6px !important;
+}
+html.wireframe .status-pop.up::before {
+  top: auto !important;
+  bottom: -7px !important;
+}
+
+/* 标题：与 09 浮层标题一致，11px、无底色、无分隔线 */
+html.wireframe .status-pop-head {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 8px !important;
+  padding: 0 0 4px !important;
+  border: 0 !important;
+  background: transparent !important;
+  font-size: 11px !important;
+  font-weight: 500 !important;
+  color: #111 !important;
+}
+html.wireframe .status-pop-count {
+  font-weight: 400 !important;
+  font-size: 10px !important;
+  color: #999 !important;
+}
+/* 明细表沿用外层 data-table 的单元格样式，与 09 浮层内的表一致 */
+html.wireframe .status-pop-table {
+  width: 100% !important;
+  font-size: 11px !important;
+}
+html.wireframe .status-pop-table th {
+  white-space: nowrap !important;
+}
+html.wireframe .status-pop-empty {
+  padding: 2px 0 4px !important;
+  text-align: left !important;
+  font-size: 11px !important;
+  line-height: 1.7 !important;
+  color: #666 !important;
+}
+
+/* 说明栏「审核状态与悬浮记录」表：三列单独设宽，不沿用字段表列宽 */
+html.wireframe aside table.status-map th:nth-child(1) { width: 22% !important; }
+html.wireframe aside table.status-map th:nth-child(2) { width: 46% !important; }
+html.wireframe aside table.status-map th:nth-child(3) { width: 32% !important; }
+html.wireframe aside table.status-map td:nth-child(2),
+html.wireframe aside table.status-map td:nth-child(3) {
+  white-space: normal !important;
+}

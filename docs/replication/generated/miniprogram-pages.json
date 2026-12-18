@@ -1,0 +1,2417 @@
+[
+  {
+    "path": "pages/Home/MicroPage/index",
+    "title": "",
+    "isTab": true,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Home/MicroPage",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Home/MicroPage/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Home/MicroPage/components/Announcement/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Home/MicroPage/components/Audio/components/AudioPlayer/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Home/MicroPage/components/Audio/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Home/MicroPage/components/ContactCustomer/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Home/MicroPage/components/Container/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Home/MicroPage/components/DisplayAdvertising/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Home/MicroPage/components/Form/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Home/MicroPage/components/Navigation/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Home/MicroPage/components/RichText/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Home/MicroPage/components/Search/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Home/MicroPage/components/SecondKill/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Home/MicroPage/components/Shop/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Home/MicroPage/components/Swiper/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Home/MicroPage/components/Video/components/VideoPlay/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Home/MicroPage/components/Video/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Home/MicroPage/components/user/index.jsx"
+    ],
+    "fields": [
+      "fullScreen",
+      "goodsId",
+      "id",
+      "status",
+      "width"
+    ],
+    "labels": [
+      "播放",
+      "已结束",
+      "未开始",
+      "回放",
+      "免费"
+    ],
+    "apis": []
+  },
+  {
+    "path": "pages/Home/User/index",
+    "title": "我的",
+    "isTab": true,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Home/User",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Home/User/index.jsx"
+    ],
+    "fields": [
+      "buttonList",
+      "code",
+      "icon",
+      "id",
+      "nickname",
+      "profile",
+      "token",
+      "unclaimedCount",
+      "unfollowedCount",
+      "userProfile",
+      "username"
+    ],
+    "labels": [
+      "查看资料",
+      "登录/注册",
+      "余额：",
+      "积分",
+      "我的排班",
+      "订单审核",
+      "预约列表",
+      "订单列表",
+      "订单未认领跟进",
+      "客户列表"
+    ],
+    "apis": []
+  },
+  {
+    "path": "pages/Home/Information/index",
+    "title": "编辑资料",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Home/Information",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Home/Information/index.jsx"
+    ],
+    "fields": [
+      "nickname",
+      "profile",
+      "userProfile"
+    ],
+    "labels": [
+      "更换头像",
+      "昵称",
+      "取消",
+      "请选择微信昵称",
+      "请输入昵称"
+    ],
+    "apis": []
+  },
+  {
+    "path": "pages/Home/redirect/index",
+    "title": "重定向",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Home/redirect",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Home/redirect/index.jsx"
+    ],
+    "fields": [],
+    "labels": [],
+    "apis": []
+  },
+  {
+    "path": "pages/Home/MessageList/index",
+    "title": "消息",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Home/MessageList",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Home/MessageList/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Home/MessageList/components/AllQa/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Home/MessageList/components/Qa/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Home/MessageList/components/QaRecprd/index.jsx"
+    ],
+    "fields": [
+      "page"
+    ],
+    "labels": [
+      "评论",
+      "详情",
+      "精选答疑",
+      "暑期游火爆，文旅企业收入却“令人意外”在下降？"
+    ],
+    "apis": [
+      {
+        "fn": "fetchListUserHelpQaMessage",
+        "method": "GET",
+        "endpoint": "/helpQa/listUserHelpQaMessage"
+      }
+    ]
+  },
+  {
+    "path": "pages/Home/QuestionCenter/index",
+    "title": "答疑中心",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Home/QuestionCenter",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Home/QuestionCenter/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Home/QuestionCenter/components/Recharge/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Home/QuestionCenter/components/SelectAccount/index.jsx"
+    ],
+    "fields": [
+      "cover",
+      "id",
+      "scheduleDate",
+      "subjectName"
+    ],
+    "labels": [
+      "学科答疑",
+      "答疑规则",
+      "发起答疑",
+      "自定义空状态",
+      "线下答疑课",
+      "待付款",
+      "预约",
+      "已预约",
+      "已取消",
+      "已约满",
+      "答疑中",
+      "不可约",
+      "答疑次数剩余",
+      "次，请购买答疑次数",
+      "25次答疑",
+      "原价￥30",
+      "原价8折",
+      "立即充值",
+      "暂不充值",
+      "选择你的疑问学科",
+      "英语",
+      "大学语文",
+      "取消",
+      "确定"
+    ],
+    "apis": [
+      {
+        "fn": "fetchListSubjectForCustomer",
+        "method": "GET",
+        "endpoint": "/teach/subject/listSubjectForCustomer"
+      }
+    ]
+  },
+  {
+    "path": "pages/Home/WxPageInfo/index",
+    "title": "",
+    "isTab": true,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Home/WxPageInfo",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Home/WxPageInfo/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Home/WxPageInfo/components/Announcement/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Home/WxPageInfo/components/Audio/components/AudioPlayer/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Home/WxPageInfo/components/Audio/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Home/WxPageInfo/components/ContactCustomer/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Home/WxPageInfo/components/Container/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Home/WxPageInfo/components/DisplayAdvertising/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Home/WxPageInfo/components/Form/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Home/WxPageInfo/components/Navigation/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Home/WxPageInfo/components/RichText/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Home/WxPageInfo/components/Search/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Home/WxPageInfo/components/SecondKill/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Home/WxPageInfo/components/Shop/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Home/WxPageInfo/components/Swiper/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Home/WxPageInfo/components/Video/components/VideoPlay/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Home/WxPageInfo/components/Video/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Home/WxPageInfo/components/user/index.jsx"
+    ],
+    "fields": [
+      "fullScreen",
+      "goodsId",
+      "id",
+      "status",
+      "width"
+    ],
+    "labels": [
+      "播放",
+      "已结束",
+      "未开始",
+      "回放",
+      "免费"
+    ],
+    "apis": []
+  },
+  {
+    "path": "pages/Login/LoginMobile/index",
+    "title": "",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Login/LoginMobile",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Login/LoginMobile/index.jsx"
+    ],
+    "fields": [],
+    "labels": [
+      "登录",
+      "请输入手机号码",
+      "请输入手机验证码"
+    ],
+    "apis": []
+  },
+  {
+    "path": "pages/Login/LoginSelect/index",
+    "title": "",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Login/LoginSelect",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Login/LoginSelect/index.jsx"
+    ],
+    "fields": [],
+    "labels": [
+      "一键登录",
+      "手机验证码注册",
+      "我已阅读并同意",
+      "《服务协议》",
+      "和",
+      "《隐私政策》"
+    ],
+    "apis": []
+  },
+  {
+    "path": "pages/Shop/CollectWps/index",
+    "title": "问卷调查",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Shop/CollectWps",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Shop/CollectWps/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/CollectWps/components/AddressQuestion/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/CollectWps/components/Cephalogram/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/CollectWps/components/CheckBox/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/CollectWps/components/Date/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/CollectWps/components/Dropdown/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/CollectWps/components/FileUpload/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/CollectWps/components/Input/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/CollectWps/components/MultiSegmentSelection/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/CollectWps/components/ParagraphDescription/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/CollectWps/components/Picture/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/CollectWps/components/Radio/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/CollectWps/components/Scale/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/CollectWps/components/Scoring/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/CollectWps/components/Upload/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/CollectWps/components/VideoFile/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/CollectWps/components/VideoRead/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/CollectWps/components/VoteCheck/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/CollectWps/components/VoteRadio/index.jsx"
+    ],
+    "fields": [
+      "answer",
+      "flag",
+      "label",
+      "repeatFlag",
+      "require",
+      "tempFilePath",
+      "tempFiles",
+      "url",
+      "value"
+    ],
+    "labels": [
+      "您提交的信息已通过审核",
+      "活动已结束",
+      "提交",
+      "已发放用户",
+      "已发放",
+      "删除",
+      "添加文件",
+      "请输入详细地址"
+    ],
+    "apis": [
+      {
+        "fn": "fetchListUserInformationCollectionByCollectionId",
+        "method": "GET",
+        "endpoint": "/marketing/informationCollection/listUserInformationCollectionByCollectionId"
+      }
+    ]
+  },
+  {
+    "path": "pages/Shop/SetAddressBook/index",
+    "title": "设置地址",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Shop/SetAddressBook",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Shop/SetAddressBook/index.jsx"
+    ],
+    "fields": [],
+    "labels": [
+      "保存",
+      "请输入收货人",
+      "请输手机号",
+      "请输详细地址"
+    ],
+    "apis": []
+  },
+  {
+    "path": "pages/Shop/WxPageInfo/index",
+    "title": "",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Shop/WxPageInfo",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Shop/WxPageInfo/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/WxPageInfo/components/Announcement/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/WxPageInfo/components/Audio/components/AudioPlayer/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/WxPageInfo/components/Audio/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/WxPageInfo/components/ContactCustomer/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/WxPageInfo/components/Container/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/WxPageInfo/components/DisplayAdvertising/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/WxPageInfo/components/Form/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/WxPageInfo/components/Navigation/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/WxPageInfo/components/RichText/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/WxPageInfo/components/Search/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/WxPageInfo/components/SecondKill/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/WxPageInfo/components/Shop/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/WxPageInfo/components/Swiper/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/WxPageInfo/components/Video/components/VideoPlay/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/WxPageInfo/components/Video/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/WxPageInfo/components/user/index.jsx"
+    ],
+    "fields": [
+      "fullScreen",
+      "goodsId",
+      "id",
+      "status",
+      "width"
+    ],
+    "labels": [
+      "播放",
+      "已结束",
+      "未开始",
+      "回放",
+      "免费"
+    ],
+    "apis": []
+  },
+  {
+    "path": "pages/Shop/PayShopDetail/index",
+    "title": "详情",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Shop/PayShopDetail",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Shop/PayShopDetail/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/PayShopDetail/components/offline/index.jsx"
+    ],
+    "fields": [
+      "goodsType"
+    ],
+    "labels": [
+      "已购",
+      "直播中"
+    ],
+    "apis": [
+      {
+        "fn": "fetchUserBuyGoodsDetail",
+        "method": "GET",
+        "endpoint": "/user/goods/getUserBuyGoodsDetail"
+      }
+    ]
+  },
+  {
+    "path": "pages/Shop/ShopDetail/index",
+    "title": "商品详情",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Shop/ShopDetail",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Shop/ShopDetail/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/ShopDetail/components/offline/components/MaskCode/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/ShopDetail/components/offline/components/SelectSku/components/shopDrawer/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/ShopDetail/components/offline/components/SelectSku/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/ShopDetail/components/offline/components/contain/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/ShopDetail/components/offline/index.jsx"
+    ],
+    "fields": [
+      "goodsSkuList",
+      "price",
+      "propertyDesc",
+      "secKillPrice",
+      "secKillStock",
+      "skuId",
+      "value"
+    ],
+    "labels": [
+      "口令兑换",
+      "兑换",
+      "数量",
+      "确认",
+      "套餐",
+      "总价 ：",
+      "实付 ：",
+      "包含该课程的还有",
+      "兑换课程",
+      "联系客服",
+      "查看详情",
+      "立即兑换",
+      "跳转视频号",
+      "跳转直播号"
+    ],
+    "apis": [
+      {
+        "fn": "fakeUserReserve",
+        "method": "POST",
+        "endpoint": "/order/admin/adminOrderReserve"
+      },
+      {
+        "fn": "fetchGoodsDetail",
+        "method": "GET",
+        "endpoint": "/user/goods/getGoodsDetail"
+      },
+      {
+        "fn": "fetchViewGoods",
+        "method": "POST",
+        "endpoint": "/user/goods/viewGoods"
+      }
+    ]
+  },
+  {
+    "path": "pages/Shop/FormList/index",
+    "title": "表单列表",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Shop/FormList",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Shop/FormList/index.jsx"
+    ],
+    "fields": [],
+    "labels": [],
+    "apis": []
+  },
+  {
+    "path": "pages/Shop/SearchList/index",
+    "title": "搜索商品",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Shop/SearchList",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Shop/SearchList/index.jsx"
+    ],
+    "fields": [
+      "goodsName",
+      "key",
+      "label",
+      "page",
+      "value"
+    ],
+    "labels": [],
+    "apis": [
+      {
+        "fn": "fetchListGoods",
+        "method": "GET",
+        "endpoint": "/user/goods/listGoods"
+      }
+    ]
+  },
+  {
+    "path": "pages/Shop/ShopList/index",
+    "title": "商品列表",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Shop/ShopList",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Shop/ShopList/index.jsx"
+    ],
+    "fields": [
+      "id"
+    ],
+    "labels": [],
+    "apis": []
+  },
+  {
+    "path": "pages/Shop/RenderLink/index",
+    "title": "浏览",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Shop/RenderLink",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Shop/RenderLink/index.jsx"
+    ],
+    "fields": [
+      "data",
+      "tempFilePath"
+    ],
+    "labels": [
+      "打开pdf文件"
+    ],
+    "apis": []
+  },
+  {
+    "path": "pages/Shop/WebView/index",
+    "title": "",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Shop/WebView",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Shop/WebView/index.jsx"
+    ],
+    "fields": [],
+    "labels": [],
+    "apis": []
+  },
+  {
+    "path": "pages/Shop/PrizeList/index",
+    "title": "奖品列表",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Shop/PrizeList",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Shop/PrizeList/index.jsx"
+    ],
+    "fields": [
+      "confirm",
+      "id",
+      "page"
+    ],
+    "labels": [
+      "未领取",
+      "已领取",
+      "已过期"
+    ],
+    "apis": [
+      {
+        "fn": "fetchMyPrize",
+        "method": "GET",
+        "endpoint": "/goods/lottery/listMyPrize"
+      },
+      {
+        "fn": "fakeReceivePrize",
+        "method": "POST",
+        "endpoint": "/goods/lottery/receivePrize"
+      }
+    ]
+  },
+  {
+    "path": "pages/Shop/MutualAll/index",
+    "title": "全部评论",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Shop/MutualAll",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Shop/MutualAll/index.jsx"
+    ],
+    "fields": [
+      "collectFlag",
+      "id",
+      "likeAmount",
+      "likeFlag",
+      "page"
+    ],
+    "labels": [
+      "回复",
+      "说点什么"
+    ],
+    "apis": [
+      {
+        "fn": "fetchUserHelpQaAnswerById",
+        "method": "GET",
+        "endpoint": "/post/getPostAnswerById"
+      },
+      {
+        "fn": "fetchUserHelpQaAnswerComment",
+        "method": "GET",
+        "endpoint": "/post/listPostAnswerComment"
+      }
+    ]
+  },
+  {
+    "path": "pages/Shop/MutualAsk/index",
+    "title": "回答",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Shop/MutualAsk",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Shop/MutualAsk/index.jsx"
+    ],
+    "fields": [],
+    "labels": [
+      "请填写10字以上的问题描述，有助于帮您快速解决"
+    ],
+    "apis": []
+  },
+  {
+    "path": "pages/Shop/MutualDetail/index",
+    "title": "",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Shop/MutualDetail",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Shop/MutualDetail/index.jsx"
+    ],
+    "fields": [
+      "collectFlag",
+      "id",
+      "likeAmount",
+      "page"
+    ],
+    "labels": [
+      "删除",
+      "编辑",
+      "我来回答"
+    ],
+    "apis": [
+      {
+        "fn": "fetchUserHelpQaById",
+        "method": "GET",
+        "endpoint": "/post/getPostById"
+      },
+      {
+        "fn": "fetchUserHelpQaAnswer",
+        "method": "GET",
+        "endpoint": "/post/listPostAnswer"
+      }
+    ]
+  },
+  {
+    "path": "pages/Shop/MutualQuestion/index",
+    "title": "发布帖子",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Shop/MutualQuestion",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Shop/MutualQuestion/index.jsx"
+    ],
+    "fields": [
+      "id"
+    ],
+    "labels": [
+      "存草稿",
+      "发布",
+      "添加标题会被更多人看到哦～",
+      "请输入"
+    ],
+    "apis": [
+      {
+        "fn": "fetchListSubjectForCustomer",
+        "method": "GET",
+        "endpoint": "/teach/subject/listSubjectForCustomer"
+      },
+      {
+        "fn": "fetchUserHelpQaById",
+        "method": "GET",
+        "endpoint": "/post/getPostById"
+      }
+    ]
+  },
+  {
+    "path": "pages/Shop/MyMutuaList/index",
+    "title": "我的互助",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Shop/MyMutuaList",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Shop/MyMutuaList/index.jsx"
+    ],
+    "fields": [
+      "answerAmount",
+      "collectFlag",
+      "id",
+      "page"
+    ],
+    "labels": [],
+    "apis": [
+      {
+        "fn": "fetchUserHelpQa",
+        "method": "GET",
+        "endpoint": "/post/listPost"
+      }
+    ]
+  },
+  {
+    "path": "pages/Shop/FormDemo/index",
+    "title": "录入发票",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Shop/FormDemo",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Shop/FormDemo/index.jsx"
+    ],
+    "fields": [
+      "section",
+      "tempFilePaths",
+      "value"
+    ],
+    "labels": [
+      "删除",
+      ")\n            case 'multiple': // 新增多选组件\n                return (",
+      ")\n            // case 'idCardUpload': // 身份证正反面上传组件\n            //     return (\n            //",
+      "身份证正面",
+      "上传正面",
+      "//                                             重新上传\n            //",
+      "//                                             删除\n            //",
+      "身份证反面",
+      "上传反面",
+      "正在识别身份证信息...",
+      "//     )\n            case 'ocrImageUploadSelect': // 图片OCR识别组件\n                console.log(imageKey, key, 'ocrImageUploadSelect')\n                return (",
+      "上传ocr",
+      "提交申请"
+    ],
+    "apis": []
+  },
+  {
+    "path": "pages/Shop/teachDetail/index",
+    "title": "预约详情",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Shop/teachDetail",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Shop/teachDetail/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Shop/teachDetail/components/PopUpTime/index.jsx"
+    ],
+    "fields": [
+      "qaType",
+      "scheduleDate"
+    ],
+    "labels": [
+      "在线日历",
+      "选择时间",
+      "预约后不可取消，如时间冲突可调整预约"
+    ],
+    "apis": []
+  },
+  {
+    "path": "pages/Shop/Calendar/index",
+    "title": "在线日历",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Shop/Calendar",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Shop/Calendar/index.jsx"
+    ],
+    "fields": [
+      "subjectId",
+      "teacherId"
+    ],
+    "labels": [
+      "老师"
+    ],
+    "apis": []
+  },
+  {
+    "path": "pages/Shop/ServiceList/index",
+    "title": "学习",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Shop/ServiceList",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Shop/ServiceList/index.jsx"
+    ],
+    "fields": [
+      "cover",
+      "page"
+    ],
+    "labels": [],
+    "apis": [
+      {
+        "fn": "fetchListGoods",
+        "method": "GET",
+        "endpoint": "/user/goods/listGoods"
+      }
+    ]
+  },
+  {
+    "path": "pages/Shop/RedMessage/index",
+    "title": "详情",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Shop/RedMessage",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Shop/RedMessage/index.jsx"
+    ],
+    "fields": [
+      "current",
+      "id",
+      "likeAmount",
+      "page",
+      "replyPostAnswerCommentList",
+      "value",
+      "videoContext"
+    ],
+    "labels": [
+      "回复",
+      "删除",
+      "您提交的信息正在审核",
+      "分享",
+      "爱评论的人运气不会差~"
+    ],
+    "apis": [
+      {
+        "fn": "fetchUserHelpQaById",
+        "method": "GET",
+        "endpoint": "/post/getPostById"
+      },
+      {
+        "fn": "fetchUserHelpQaAnswerComment",
+        "method": "GET",
+        "endpoint": "/post/listPostAnswerComment"
+      }
+    ]
+  },
+  {
+    "path": "pages/Shop/VideoLook/index",
+    "title": "视频详情",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Shop/VideoLook",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Shop/VideoLook/index.jsx"
+    ],
+    "fields": [],
+    "labels": [
+      "分享"
+    ],
+    "apis": [
+      {
+        "fn": "fetchtVideoDetailForUser",
+        "method": "GET",
+        "endpoint": "/common/video/getVideoDetailForUser"
+      }
+    ]
+  },
+  {
+    "path": "pages/User/ShareCode/index",
+    "title": "我的邀请码",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/User/ShareCode",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/User/ShareCode/index.jsx"
+    ],
+    "fields": [],
+    "labels": [
+      "快来学管家答疑和我一起发起疑问吧",
+      "学管家答疑小程序",
+      "保存名片",
+      "微信分享"
+    ],
+    "apis": []
+  },
+  {
+    "path": "pages/User/MyMutuaList/index",
+    "title": "我的互助",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/User/MyMutuaList",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/User/MyMutuaList/index.jsx"
+    ],
+    "fields": [
+      "answerAmount",
+      "collectFlag",
+      "id",
+      "page"
+    ],
+    "labels": [],
+    "apis": [
+      {
+        "fn": "fetchUserHelpQa",
+        "method": "GET",
+        "endpoint": "/post/listPost"
+      }
+    ]
+  },
+  {
+    "path": "pages/User/MyCollect/index",
+    "title": "我的收藏",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/User/MyCollect",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/User/MyCollect/index.jsx"
+    ],
+    "fields": [
+      "answerAmount",
+      "id",
+      "page"
+    ],
+    "labels": [],
+    "apis": [
+      {
+        "fn": "fetchUserHelpQa",
+        "method": "GET",
+        "endpoint": "/post/listPost"
+      }
+    ]
+  },
+  {
+    "path": "pages/User/QaRecord/index",
+    "title": "线上答疑",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/User/QaRecord",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/User/QaRecord/index.jsx"
+    ],
+    "fields": [
+      "page"
+    ],
+    "labels": [],
+    "apis": []
+  },
+  {
+    "path": "pages/User/AddressBookList/index",
+    "title": "地址列表",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/User/AddressBookList",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/User/AddressBookList/index.jsx"
+    ],
+    "fields": [
+      "page"
+    ],
+    "labels": [
+      "新增地址"
+    ],
+    "apis": []
+  },
+  {
+    "path": "pages/User/SelectedCourses/index",
+    "title": "待选课程",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/User/SelectedCourses",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/User/SelectedCourses/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/User/SelectedCourses/components/Mask/index.jsx"
+    ],
+    "fields": [
+      "goodsId",
+      "skuId"
+    ],
+    "labels": [
+      "领取"
+    ],
+    "apis": [
+      {
+        "fn": "fetchUserGoodsPackage",
+        "method": "GET",
+        "endpoint": "/user/order/listUserGoodsPackage"
+      },
+      {
+        "fn": "fakeChoosePackage",
+        "method": "POST",
+        "endpoint": "/user/order/choosePackage"
+      }
+    ]
+  },
+  {
+    "path": "pages/User/Course/index",
+    "title": "我的课程",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/User/Course",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/User/Course/index.jsx"
+    ],
+    "fields": [
+      "page"
+    ],
+    "labels": [
+      "直播中",
+      "查看回放"
+    ],
+    "apis": []
+  },
+  {
+    "path": "pages/User/WorkList/index",
+    "title": "",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/User/WorkList",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/User/WorkList/index.jsx"
+    ],
+    "fields": [
+      "checkStatus",
+      "id",
+      "label",
+      "page",
+      "status",
+      "subjectName"
+    ],
+    "labels": [
+      "全选",
+      "删除",
+      "我的作品",
+      "我赞过的",
+      "我的消息"
+    ],
+    "apis": [
+      {
+        "fn": "fetchUserHelpQa",
+        "method": "GET",
+        "endpoint": "/post/listPost"
+      },
+      {
+        "fn": "fetchListGoods",
+        "method": "GET",
+        "endpoint": "/user/goods/listGoods"
+      },
+      {
+        "fn": "fetchListSubjectForCustomer",
+        "method": "GET",
+        "endpoint": "/teach/subject/listSubjectForCustomer"
+      },
+      {
+        "fn": "fetchtPostMessage",
+        "method": "GET",
+        "endpoint": "/post/listPostMessage"
+      }
+    ]
+  },
+  {
+    "path": "pages/User/Active/index",
+    "title": "我的助学金申请",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/User/Active",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/User/Active/index.jsx"
+    ],
+    "fields": [
+      "endTime",
+      "id",
+      "startTime"
+    ],
+    "labels": [
+      "没有更多了"
+    ],
+    "apis": [
+      {
+        "fn": "fetchListMyInformationCollection",
+        "method": "GET",
+        "endpoint": "/marketing/informationCollection/listMyInformationCollection"
+      },
+      {
+        "fn": "fetchListInformationCollectionForUser",
+        "method": "GET",
+        "endpoint": "/marketing/informationCollection/listInformationCollectionForUser"
+      }
+    ]
+  },
+  {
+    "path": "pages/User/ActiveJoin/index",
+    "title": "活动",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/User/ActiveJoin",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/User/ActiveJoin/index.jsx"
+    ],
+    "fields": [
+      "endTime",
+      "id",
+      "startTime"
+    ],
+    "labels": [
+      "没有更多了"
+    ],
+    "apis": [
+      {
+        "fn": "fetchListMyInformationCollection",
+        "method": "GET",
+        "endpoint": "/marketing/informationCollection/listMyInformationCollection"
+      },
+      {
+        "fn": "fetchListInformationCollectionForUser",
+        "method": "GET",
+        "endpoint": "/marketing/informationCollection/listInformationCollectionForUser"
+      }
+    ]
+  },
+  {
+    "path": "pages/User/CollectList/index",
+    "title": "商品收藏",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/User/CollectList",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/User/CollectList/index.jsx"
+    ],
+    "fields": [
+      "collectFlag",
+      "cover",
+      "description",
+      "goodsName",
+      "id",
+      "page"
+    ],
+    "labels": [],
+    "apis": [
+      {
+        "fn": "fetchListUserCollectGoods",
+        "method": "GET",
+        "endpoint": "/user/goods/listUserCollectGoods"
+      }
+    ]
+  },
+  {
+    "path": "pages/User/ScheduleList/index",
+    "title": "我的排班",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/User/ScheduleList",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/User/ScheduleList/index.jsx"
+    ],
+    "fields": [
+      "campusId",
+      "campusName",
+      "code",
+      "curseAmount",
+      "curseName",
+      "endTime",
+      "goodsAmount",
+      "id",
+      "maxStudentAmount",
+      "orderUserAmount",
+      "payFee",
+      "personalFlag",
+      "qaTypes",
+      "reserveGoodsName",
+      "reviewList",
+      "reviewNum",
+      "scheduleDate",
+      "startTime",
+      "studentNum",
+      "subjectId",
+      "teacherId",
+      "teacherIds",
+      "teacherName",
+      "title",
+      "transformationNum",
+      "value"
+    ],
+    "labels": [
+      "预约私教课",
+      "修改",
+      "复制课程总结"
+    ],
+    "apis": [
+      {
+        "fn": "fetchListMyScheduleDate",
+        "method": "GET",
+        "endpoint": "/teach/scheduleConfig/listMyScheduleDate"
+      },
+      {
+        "fn": "fetchCourseSummary",
+        "method": "GET",
+        "endpoint": "/teach/scheduleConfig/courseSummary"
+      },
+      {
+        "fn": "fakeBatchUpdateScheduleDateMaxStudentAmount",
+        "method": "POST",
+        "endpoint": "/teach/scheduleConfig/batchUpdateScheduleDateMaxStudentAmount"
+      }
+    ]
+  },
+  {
+    "path": "pages/User/ScheduleSearch/index",
+    "title": "排班搜索",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/User/ScheduleSearch",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/User/ScheduleSearch/index.jsx"
+    ],
+    "fields": [
+      "bindQywxFlag",
+      "confirm",
+      "content",
+      "cover",
+      "douyinGoodsId",
+      "endTime",
+      "goodsAmount",
+      "goodsId",
+      "goodsName",
+      "id",
+      "keyword",
+      "mobile",
+      "nickname",
+      "orderSn",
+      "personalFlag",
+      "profile",
+      "reserveDouyinGoodsId",
+      "reserveFee",
+      "reserveGoodsAmount",
+      "reserveGoodsCover",
+      "reserveGoodsId",
+      "reserveGoodsName",
+      "reserveGoodsPrice",
+      "reserveSkuId",
+      "reserveSkuName",
+      "reviewImageUrl",
+      "scheduleDate",
+      "searchEndDate",
+      "searchStartDate",
+      "skuId",
+      "startTime",
+      "thirdOrderSn",
+      "userId",
+      "username",
+      "value"
+    ],
+    "labels": [
+      "筛选条件",
+      "用户姓名/手机",
+      "订单编号",
+      "第三方订单号",
+      "商品名称",
+      "预约开始时间",
+      "预约结束时间",
+      "重置",
+      "筛选",
+      "门店：",
+      "手机号：",
+      "已绑定企微",
+      "第三方订单号：",
+      "商品名称：",
+      "预约时间：",
+      "取消预约",
+      "录入订单",
+      "金额充值",
+      "发优惠券",
+      "订单评价",
+      "请输入用户姓名/手机",
+      "请输入订单编号",
+      "请输入第三方订单号",
+      "请输入商品名称"
+    ],
+    "apis": [
+      {
+        "fn": "fakeAdminCancelReverse",
+        "method": "POST",
+        "endpoint": "/order/admin/cancelReverse"
+      },
+      {
+        "fn": "fetchListMyReserveOrderBySchedule",
+        "method": "GET",
+        "endpoint": "/order/admin/listUserOrderReserve"
+      },
+      {
+        "fn": "fakeUpdateUser",
+        "method": "POST",
+        "endpoint": "/user/admin/updateUser"
+      },
+      {
+        "fn": "fakeUpdateUser",
+        "method": "POST",
+        "endpoint": "/user/admin/updateUser"
+      }
+    ]
+  },
+  {
+    "path": "pages/User/RechargeRecord/index",
+    "title": "我的充值金",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/User/RechargeRecord",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/User/RechargeRecord/index.jsx"
+    ],
+    "fields": [
+      "addType",
+      "id",
+      "limit",
+      "page",
+      "rechargeMoney"
+    ],
+    "labels": [
+      "用途：",
+      "订单号：",
+      "总收入",
+      "总支出",
+      "上拉加载更多...",
+      "暂无充值记录"
+    ],
+    "apis": [
+      {
+        "fn": "fetchListMyRechargeRecord",
+        "method": "GET",
+        "endpoint": "/user/listMyRechargeRecord"
+      }
+    ]
+  },
+  {
+    "path": "pages/User/CouponList/index",
+    "title": "我的优惠券",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/User/CouponList",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/User/CouponList/index.jsx"
+    ],
+    "fields": [
+      "id",
+      "limit",
+      "page"
+    ],
+    "labels": [
+      "上拉加载更多"
+    ],
+    "apis": [
+      {
+        "fn": "fetchListMyCoupon",
+        "method": "GET",
+        "endpoint": "/user/listMyCoupon"
+      }
+    ]
+  },
+  {
+    "path": "pages/User/CustomerList/index",
+    "title": "客户列表",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/User/CustomerList",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/User/CustomerList/index.jsx"
+    ],
+    "fields": [
+      "campusNames",
+      "id",
+      "keyword",
+      "mobile",
+      "profile",
+      "userDesc",
+      "username",
+      "value"
+    ],
+    "labels": [
+      "客户列表",
+      "新增",
+      "用户姓名/手机",
+      "重置",
+      "筛选",
+      "录入订单",
+      "录入充值金",
+      "发放优惠券",
+      "修改信息",
+      "请输入用户姓名/手机"
+    ],
+    "apis": [
+      {
+        "fn": "fetchSearchUser",
+        "method": "GET",
+        "endpoint": "/user/admin/searchUser"
+      }
+    ]
+  },
+  {
+    "path": "pages/User/CustomerEdit/index",
+    "title": "修改信息",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/User/CustomerEdit",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/User/CustomerEdit/index.jsx"
+    ],
+    "fields": [
+      "code",
+      "mobile",
+      "value"
+    ],
+    "labels": [
+      "姓名",
+      "手机号",
+      "备注",
+      "请输入姓名",
+      "请输入备注"
+    ],
+    "apis": [
+      {
+        "fn": "fakeUpdateUser",
+        "method": "POST",
+        "endpoint": "/user/admin/updateUser"
+      },
+      {
+        "fn": "fakeUpdateUser",
+        "method": "POST",
+        "endpoint": "/user/admin/updateUser"
+      }
+    ]
+  },
+  {
+    "path": "pages/User/CustomerCreate/index",
+    "title": "录入用户",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/User/CustomerCreate",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/User/CustomerCreate/index.jsx"
+    ],
+    "fields": [
+      "buttonList",
+      "code",
+      "id",
+      "mobile",
+      "orderSn",
+      "value"
+    ],
+    "labels": [
+      "姓名",
+      "手机号",
+      "门店",
+      "关联订单号",
+      "备注",
+      "请输入姓名",
+      "请输入手机号",
+      "请输入订单号搜索",
+      "请输入备注"
+    ],
+    "apis": [
+      {
+        "fn": "fetchListMyCampus",
+        "method": "GET",
+        "endpoint": "/teach/campus/listMyCampus"
+      },
+      {
+        "fn": "fetchSearchOrder",
+        "method": "GET",
+        "endpoint": "/order/admin/searchOrder"
+      },
+      {
+        "fn": "fakeSaveUser",
+        "method": "POST",
+        "endpoint": "/user/admin/saveUser"
+      }
+    ]
+  },
+  {
+    "path": "pages/Order/OrderList/index",
+    "title": "订单列表",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Order/OrderList",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Order/OrderList/index.jsx"
+    ],
+    "fields": [
+      "orderSn",
+      "page",
+      "remainReserveAmount",
+      "totalReserveAmount"
+    ],
+    "labels": [
+      "待付款",
+      "已支付",
+      "已完成",
+      "取消订单",
+      "立即预约",
+      "再次预约",
+      "取消预约"
+    ],
+    "apis": [
+      {
+        "fn": "fakeCancelReverse",
+        "method": "POST",
+        "endpoint": "/user/order/cancelReverse"
+      },
+      {
+        "fn": "fakeCancelOrder",
+        "method": "POST",
+        "endpoint": "/user/order/cancelOrder"
+      }
+    ]
+  },
+  {
+    "path": "pages/Order/OrderDetails/index",
+    "title": "订单详情",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Order/OrderDetails",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Order/OrderDetails/index.jsx"
+    ],
+    "fields": [
+      "type"
+    ],
+    "labels": [
+      "等待付款",
+      "剩余时间：",
+      "已支付",
+      "已完成",
+      "顾亨",
+      "地址：新疆维吾尔自治区博尔塔拉蒙古自治州温泉县团结大道534号",
+      "复制",
+      "取消订单",
+      "立即预约",
+      "再次预约",
+      "取消预约"
+    ],
+    "apis": [
+      {
+        "fn": "fetchOrderDetail",
+        "method": "GET",
+        "endpoint": "/user/order/getOrderDetail"
+      },
+      {
+        "fn": "fakeCancelReverse",
+        "method": "POST",
+        "endpoint": "/user/order/cancelReverse"
+      },
+      {
+        "fn": "fakeCancelOrder",
+        "method": "POST",
+        "endpoint": "/user/order/cancelOrder"
+      }
+    ]
+  },
+  {
+    "path": "pages/Order/PayOrder/index",
+    "title": "确认订单",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Order/PayOrder",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Order/PayOrder/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Order/PayOrder/components/MaskAddress/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Order/PayOrder/components/MaskCollection/index.jsx",
+      "omni-synth-frontend/miniprogram/src/pages/Order/PayOrder/components/MaskSetAddress/index.jsx"
+    ],
+    "fields": [
+      "defaultFlag",
+      "goodsCommerceId",
+      "id",
+      "secKillId",
+      "secKillSkuId"
+    ],
+    "labels": [
+      "请先添加收货地址",
+      "留言",
+      "提交订单",
+      "设为默认",
+      "新增地址",
+      "保存",
+      "请输入您的备注",
+      "请输入收货人",
+      "请输手机号",
+      "请输详细地址"
+    ],
+    "apis": [
+      {
+        "fn": "fetchGoodsBuyPageInfo",
+        "method": "GET",
+        "endpoint": "/user/goods/getGoodsBuyPageInfo"
+      },
+      {
+        "fn": "fetchUserNeedInformationCollection",
+        "method": "GET",
+        "endpoint": "/marketing/informationCollection/checkUserNeedInformationCollection"
+      },
+      {
+        "fn": "fakeCalculateOrderPrice",
+        "method": "POST",
+        "endpoint": "/user/order/calculateOrderPrice"
+      },
+      {
+        "fn": "fakeSubmitOrder",
+        "method": "POST",
+        "endpoint": "/user/order/submitOrder"
+      }
+    ]
+  },
+  {
+    "path": "pages/Order/OrderWeex/index",
+    "title": "微信支付",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Order/OrderWeex",
+    "files": [],
+    "fields": [],
+    "labels": [],
+    "apis": []
+  },
+  {
+    "path": "pages/Order/OrderUserList/index",
+    "title": "预约记录",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Order/OrderUserList",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Order/OrderUserList/index.jsx"
+    ],
+    "fields": [
+      "bindQywxFlag",
+      "code",
+      "confirm",
+      "content",
+      "cover",
+      "douyinGoodsId",
+      "goodsAmount",
+      "goodsId",
+      "id",
+      "mobile",
+      "nickname",
+      "orderSn",
+      "page",
+      "profile",
+      "reserveDouyinGoodsId",
+      "reserveFee",
+      "reserveGoodsAmount",
+      "reserveGoodsCover",
+      "reserveGoodsId",
+      "reserveGoodsName",
+      "reserveGoodsPrice",
+      "reserveSkuId",
+      "reserveSkuName",
+      "reviewImageUrl",
+      "scheduleDate",
+      "skuId",
+      "thirdOrderSn",
+      "userId",
+      "username"
+    ],
+    "labels": [
+      "审核",
+      "已审核",
+      "门店：",
+      "手机号：",
+      "已绑定企微",
+      "第三方订单号：",
+      "商品名称：",
+      "预约时间：",
+      "录入订单",
+      "金额充值",
+      "发优惠券",
+      "订单评价"
+    ],
+    "apis": [
+      {
+        "fn": "fakeAdminCancelReverse",
+        "method": "POST",
+        "endpoint": "/order/admin/cancelReverse"
+      },
+      {
+        "fn": "fetchListMyReserveOrderBySchedule",
+        "method": "GET",
+        "endpoint": "/order/admin/listUserOrderReserve"
+      },
+      {
+        "fn": "fakeUpdateUser",
+        "method": "POST",
+        "endpoint": "/user/admin/updateUser"
+      },
+      {
+        "fn": "fakeCheckUserOrderReserve",
+        "method": "POST",
+        "endpoint": "/order/admin/checkUserOrderReserve"
+      },
+      {
+        "fn": "fakeUpdateUser",
+        "method": "POST",
+        "endpoint": "/user/admin/updateUser"
+      }
+    ]
+  },
+  {
+    "path": "pages/Order/OrderCheckCenter/index",
+    "title": "订单审核",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Order/OrderCheckCenter",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Order/OrderCheckCenter/index.jsx"
+    ],
+    "fields": [
+      "addAdminName",
+      "addOrderBalance",
+      "auditStage",
+      "balanceFee",
+      "campusName",
+      "certificateImages",
+      "checkAdminName",
+      "checkRemark",
+      "checkTime",
+      "couponInfo",
+      "createAdminId",
+      "createAdminName",
+      "createTime",
+      "enterAdminId",
+      "id",
+      "mobile",
+      "notReserveGoodsFlag",
+      "orderDate",
+      "orderDesc",
+      "orderSn",
+      "orderType",
+      "payFee",
+      "payStage",
+      "payTime",
+      "payType",
+      "pictures",
+      "realPayFee",
+      "receiptNo",
+      "rechargeMoney",
+      "remark",
+      "serialNo",
+      "status",
+      "tapIndex",
+      "totalFee",
+      "useOrderBalance",
+      "userCouponDesc",
+      "username",
+      "value"
+    ],
+    "labels": [
+      "优惠券信息：",
+      "收据图片：",
+      "审核",
+      "充值截图：",
+      "优惠券列表：",
+      "订单编号",
+      "用户姓名/手机",
+      "创建开始时间",
+      "创建结束时间",
+      "重置",
+      "筛选",
+      "用户姓名",
+      "复核状态",
+      "请输入订单编号",
+      "请输入用户姓名/手机",
+      "请输入用户姓名"
+    ],
+    "apis": [
+      {
+        "fn": "fetchSearchToCheckOrder",
+        "method": "GET",
+        "endpoint": "/order/admin/searchToCheckOrder"
+      },
+      {
+        "fn": "fetchListRechargeRecord",
+        "method": "GET",
+        "endpoint": "/order/admin/listRechargeRecord"
+      },
+      {
+        "fn": "fetchListCouponRecord",
+        "method": "GET",
+        "endpoint": "/order/admin/listCouponRecord"
+      }
+    ]
+  },
+  {
+    "path": "pages/Order/OrderCouponGrant/index",
+    "title": "发放优惠券",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Order/OrderCouponGrant",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Order/OrderCouponGrant/index.jsx"
+    ],
+    "fields": [
+      "couponCode",
+      "couponMoney",
+      "couponName",
+      "expireDate",
+      "fromOrderSn",
+      "fromUserReserveId",
+      "remark",
+      "value"
+    ],
+    "labels": [
+      "删除",
+      "备注",
+      "+ 添加优惠券",
+      "选择优惠券码",
+      "请输入优惠券码关键词后搜索",
+      "未找到匹配的优惠券码",
+      "请输入优惠券金额",
+      "请输入备注（可选）",
+      "输入优惠券码搜索"
+    ],
+    "apis": [
+      {
+        "fn": "fetchListCouponName",
+        "method": "GET",
+        "endpoint": "/common/couponName/listCouponName"
+      },
+      {
+        "fn": "fetchListCouponCode",
+        "method": "GET",
+        "endpoint": "/common/couponCode/listCouponCode"
+      },
+      {
+        "fn": "fakeSaveUserCoupon",
+        "method": "POST",
+        "endpoint": "/order/admin/saveUserCoupon"
+      }
+    ]
+  },
+  {
+    "path": "pages/Order/OrderRechargeEntry/index",
+    "title": "录入充值金",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Order/OrderRechargeEntry",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Order/OrderRechargeEntry/index.jsx"
+    ],
+    "fields": [
+      "fromOrderSn",
+      "fromUserReserveId",
+      "payStage",
+      "payTime",
+      "payType",
+      "receiptNo",
+      "rechargeMoney",
+      "value"
+    ],
+    "labels": [
+      "充值截图（可选）",
+      "请输入充值金金额",
+      "请输入交易单号"
+    ],
+    "apis": [
+      {
+        "fn": "fakeRchargeMoney",
+        "method": "POST",
+        "endpoint": "/order/admin/rechargeMoney"
+      }
+    ]
+  },
+  {
+    "path": "pages/Order/OrderEnterEntry/index",
+    "title": "录入订单",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Order/OrderEnterEntry",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Order/OrderEnterEntry/index.jsx"
+    ],
+    "fields": [
+      "addOrderBalance",
+      "balanceFee",
+      "certificateImages",
+      "content",
+      "couponCode",
+      "couponFlag",
+      "couponMoney",
+      "couponName",
+      "cover",
+      "douyinGoodsId",
+      "eventChannel",
+      "every",
+      "fromUserReserveId",
+      "goodsAmount",
+      "goodsCommerceId",
+      "goodsCover",
+      "goodsId",
+      "goodsName",
+      "goodsStatus",
+      "id",
+      "label",
+      "orderDate",
+      "payFee",
+      "payTime",
+      "payType",
+      "price",
+      "receiptNo",
+      "reserveDouyinGoodsId",
+      "reserveGoodsName",
+      "reserveGoodsPrice",
+      "reserveSkuName",
+      "roleIdentityList",
+      "selectedGoodsId",
+      "shopType",
+      "skuId",
+      "skuName",
+      "skuid",
+      "some",
+      "thirdOrderSn",
+      "useOrderBalance",
+      "userCouponIdList",
+      "value",
+      "verifyTime"
+    ],
+    "labels": [
+      "选择商品",
+      "数量",
+      "移除",
+      "商品数量",
+      "销售信息",
+      "收据编号",
+      "收据图片（可选）",
+      "订单描述",
+      "优惠券信息",
+      "优惠券列表",
+      "优惠券金额",
+      "支付信息",
+      "新增订单余额",
+      "使用订单余额",
+      "支付时间",
+      "支付方式",
+      "核销时间",
+      "请输入数量",
+      "请输入收据编号",
+      "请输入订单描述",
+      "请输入应收金额",
+      "请输入实收金额",
+      "请输入余额支付金额",
+      "请输入新增订单余额",
+      "请输入使用订单余额",
+      "请输入三方订单号"
+    ],
+    "apis": [
+      {
+        "fn": "fetchListUserCoupon",
+        "method": "GET",
+        "endpoint": "/user/admin/listUserCoupon"
+      },
+      {
+        "fn": "fakeEnterOrder",
+        "method": "POST",
+        "endpoint": "/order/admin/enterOrder"
+      },
+      {
+        "fn": "fetchGoodsDetail",
+        "method": "GET",
+        "endpoint": "/user/goods/getGoodsDetail"
+      }
+    ]
+  },
+  {
+    "path": "pages/Order/OrderReviewEntry/index",
+    "title": "订单评价",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Order/OrderReviewEntry",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Order/OrderReviewEntry/index.jsx"
+    ],
+    "fields": [
+      "value"
+    ],
+    "labels": [
+      "订单评价",
+      "评价内容",
+      "上传图片",
+      "请输入评价内容"
+    ],
+    "apis": [
+      {
+        "fn": "fakeUpdateOrderReviewImageUrl",
+        "method": "POST",
+        "endpoint": "/order/admin/updateOrderReviewImageUrl"
+      },
+      {
+        "fn": "fakeEditOrSaveReview",
+        "method": "POST",
+        "endpoint": "/order/admin/editOrSaveReview"
+      },
+      {
+        "fn": "fetchOrderReview",
+        "method": "GET",
+        "endpoint": "/order/admin/getReview"
+      }
+    ]
+  },
+  {
+    "path": "pages/Order/OrderCampusCheck/index",
+    "title": "门店订单审核",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Order/OrderCampusCheck",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Order/OrderCampusCheck/index.jsx"
+    ],
+    "fields": [
+      "addAdminName",
+      "addOrderBalance",
+      "auditStage",
+      "balanceFee",
+      "campusName",
+      "certificateImages",
+      "couponCode",
+      "couponMoney",
+      "couponName",
+      "createTime",
+      "enterAdminId",
+      "goodsAmount",
+      "goodsCover",
+      "goodsId",
+      "goodsName",
+      "id",
+      "mobile",
+      "notReserveGoodsFlag",
+      "orderDate",
+      "orderDesc",
+      "orderSn",
+      "orderType",
+      "payFee",
+      "payTime",
+      "payType",
+      "price",
+      "realPayFee",
+      "receiptNo",
+      "remark",
+      "status",
+      "totalFee",
+      "useOrderBalance",
+      "userCouponDesc",
+      "username",
+      "value"
+    ],
+    "labels": [
+      "订单信息",
+      "订单编号",
+      "审核进度",
+      "订单状态",
+      "姓名",
+      "手机号",
+      "门店",
+      "商品",
+      "订单类型",
+      "支付方式",
+      "支付时间",
+      "开单时间",
+      "订单备注",
+      "创建时间",
+      "创建人",
+      "商品售价",
+      "应收金额",
+      "实收金额",
+      "新增订单余额",
+      "使用订单余额",
+      "收据编号",
+      "收据图片",
+      "余额支付金额",
+      "优惠券总金额",
+      "优惠券信息",
+      "商品列表",
+      "审核",
+      "审核状态",
+      "发放人",
+      "备注",
+      "请输入审核备注"
+    ],
+    "apis": [
+      {
+        "fn": "fakeCheckOrder",
+        "method": "POST",
+        "endpoint": "/order/admin/checkOrder"
+      }
+    ]
+  },
+  {
+    "path": "pages/Order/RechargeCampusCheck/index",
+    "title": "门店充值金审核",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Order/RechargeCampusCheck",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Order/RechargeCampusCheck/index.jsx"
+    ],
+    "fields": [
+      "auditStage",
+      "campusName",
+      "certificateImages",
+      "createAdminId",
+      "createAdminName",
+      "id",
+      "mobile",
+      "payStage",
+      "payTime",
+      "pictures",
+      "receiptNo",
+      "rechargeMoney",
+      "serialNo",
+      "username",
+      "value"
+    ],
+    "labels": [
+      "充值信息",
+      "记录ID",
+      "审核进度",
+      "姓名",
+      "手机号",
+      "门店",
+      "充值金额",
+      "款项类型",
+      "流水号",
+      "交易单号",
+      "支付时间",
+      "充值截图",
+      "审核",
+      "审核状态",
+      "发放人",
+      "备注",
+      "请输入审核备注"
+    ],
+    "apis": [
+      {
+        "fn": "fakeCheckRechargeMoney",
+        "method": "POST",
+        "endpoint": "/order/admin/checkRechargeMoney"
+      }
+    ]
+  },
+  {
+    "path": "pages/Order/CouponCampusCheck/index",
+    "title": "门店优惠券审核",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Order/CouponCampusCheck",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Order/CouponCampusCheck/index.jsx"
+    ],
+    "fields": [
+      "campusName",
+      "couponCode",
+      "couponInfo",
+      "couponMoney",
+      "couponName",
+      "couponTime",
+      "createAdminId",
+      "createAdminName",
+      "createTime",
+      "id",
+      "mobile",
+      "status",
+      "username",
+      "value"
+    ],
+    "labels": [
+      "优惠券信息",
+      "状态",
+      "姓名",
+      "手机号",
+      "门店",
+      "创建人",
+      "创建时间",
+      "优惠券列表",
+      "审核",
+      "审核状态",
+      "发放人",
+      "备注",
+      "请输入审核备注"
+    ],
+    "apis": [
+      {
+        "fn": "fakeCheckUserCoupon",
+        "method": "POST",
+        "endpoint": "/order/admin/checkUserCoupon"
+      }
+    ]
+  },
+  {
+    "path": "pages/Order/OrderEnterGoodsSelect/index",
+    "title": "选择商品",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Order/OrderEnterGoodsSelect",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Order/OrderEnterGoodsSelect/index.jsx"
+    ],
+    "fields": [
+      "couponFlag",
+      "cover",
+      "douyinGoodsId",
+      "goodsCategoryList",
+      "goodsCategoryName",
+      "goodsName",
+      "id",
+      "price",
+      "priceType",
+      "serviceList",
+      "skuid",
+      "value"
+    ],
+    "labels": [
+      "名称",
+      "价格类型",
+      "商品类目",
+      "查询",
+      "暂无可选商品",
+      "暂无封面",
+      "请输入商品名称"
+    ],
+    "apis": []
+  },
+  {
+    "path": "pages/Order/OrderReserveList/index",
+    "title": "预约列表",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Order/OrderReserveList",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Order/OrderReserveList/index.jsx"
+    ],
+    "fields": [
+      "campusIds",
+      "campusName",
+      "confirm",
+      "endTime",
+      "goodsName",
+      "id",
+      "keyword",
+      "mobile",
+      "orderSn",
+      "personalFlag",
+      "reserveCampusName",
+      "reserveDate",
+      "reserveEndTime",
+      "reserveGoodsName",
+      "reserveStartTime",
+      "reserveTeacherName",
+      "reserveTeacherProfile",
+      "scheduleDate",
+      "searchEndDate",
+      "searchStartDate",
+      "startTime",
+      "status",
+      "teacherId",
+      "teacherName",
+      "thirdOrderSn",
+      "username",
+      "value"
+    ],
+    "labels": [
+      "已上课",
+      "未上课",
+      "用户姓名/手机",
+      "订单编号",
+      "第三方订单号",
+      "商品名称",
+      "老师",
+      "门店",
+      "预约开始时间",
+      "预约结束时间",
+      "重置",
+      "筛选",
+      "私教课",
+      "小团课",
+      "审核",
+      "已审核",
+      "订单号：",
+      "三方订单号：",
+      "请输入用户姓名/手机",
+      "请输入订单编号",
+      "请输入第三方订单号",
+      "请输入商品名称"
+    ],
+    "apis": [
+      {
+        "fn": "fakeCheckUserOrderReserve",
+        "method": "POST",
+        "endpoint": "/order/admin/checkUserOrderReserve"
+      },
+      {
+        "fn": "fetchListMyCampus",
+        "method": "GET",
+        "endpoint": "/teach/campus/listMyCampus"
+      },
+      {
+        "fn": "fetchListTeacher",
+        "method": "GET",
+        "endpoint": "/teach/teacher/listTeacher"
+      },
+      {
+        "fn": "fetchListUserOrderReserve",
+        "method": "GET",
+        "endpoint": "/order/admin/listUserOrderReserve"
+      }
+    ]
+  },
+  {
+    "path": "pages/Order/OrderRemindList/index",
+    "title": "订单未认领跟进",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Order/OrderRemindList",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Order/OrderRemindList/index.jsx"
+    ],
+    "fields": [
+      "mobileTime",
+      "remindType",
+      "thirdOrderSn",
+      "thirdUserMobile"
+    ],
+    "labels": [
+      "未认领订单数",
+      "未跟进订单数",
+      "第三方订单号：",
+      "用户手机号：",
+      "手机号获取时间："
+    ],
+    "apis": [
+      {
+        "fn": "fetchListOrderRemind",
+        "method": "POST",
+        "endpoint": "/order/admin/listOrderRemind"
+      }
+    ]
+  },
+  {
+    "path": "pages/Order/OrderResever/index",
+    "title": "预约",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Order/OrderResever",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Order/OrderResever/index.jsx"
+    ],
+    "fields": [
+      "campusName",
+      "collectFlag",
+      "cover",
+      "fullAddress",
+      "goodsName",
+      "id",
+      "isAvailable",
+      "lat",
+      "latitude",
+      "lnt",
+      "longitude",
+      "orderSn",
+      "price",
+      "reservePageCampusList",
+      "reservePageScheduleDateList",
+      "reservePageScheduleTimeList",
+      "scheduleDate",
+      "userOrderReserveId"
+    ],
+    "labels": [
+      "选择校区",
+      "推荐商品",
+      "完成",
+      "满",
+      "选择服务类型",
+      "选择时间段",
+      "选择老师",
+      "确认预约"
+    ],
+    "apis": [
+      {
+        "fn": "fetchReservePage",
+        "method": "GET",
+        "endpoint": "/user/order/reservePage"
+      },
+      {
+        "fn": "fakeOrderReverseUser",
+        "method": "POST",
+        "endpoint": "/user/order/orderReverse"
+      },
+      {
+        "fn": "fetchListGoodsByGoodsRecommended",
+        "method": "GET",
+        "endpoint": "/user/goods/listGoodsByGoodsRecommended"
+      }
+    ]
+  },
+  {
+    "path": "pages/Order/OrderPersonal/index",
+    "title": "私教课预约",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/Order/OrderPersonal",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/Order/OrderPersonal/index.jsx"
+    ],
+    "fields": [
+      "campusName",
+      "createDate",
+      "createTime",
+      "createdAt",
+      "createdTime",
+      "fullAddress",
+      "gmtCreate",
+      "goodsName",
+      "id",
+      "itemName",
+      "lat",
+      "latitude",
+      "lnt",
+      "longitude",
+      "orderDesc",
+      "productName",
+      "remainReserveAmount",
+      "skuName",
+      "thirdOrderSn",
+      "userList",
+      "value"
+    ],
+    "labels": [
+      "请尝试其他搜索词",
+      "选择校区",
+      "选择服务类型",
+      "选择老师",
+      "确认预约",
+      "输入手机号或姓名点击查询确认私教课用户"
+    ],
+    "apis": [
+      {
+        "fn": "fakeUserReserve",
+        "method": "POST",
+        "endpoint": "/order/admin/adminOrderReserve"
+      },
+      {
+        "fn": "fetchReservePage",
+        "method": "GET",
+        "endpoint": "/user/order/reservePage"
+      },
+      {
+        "fn": "fetchListUserCheckedOrder",
+        "method": "GET",
+        "endpoint": "/order/admin/listUserCheckedOrder"
+      },
+      {
+        "fn": "fetchPersonalReservePage",
+        "method": "GET",
+        "endpoint": "/order/admin/personalReservePage"
+      },
+      {
+        "fn": "fetchListGoodsByGoodsRecommended",
+        "method": "GET",
+        "endpoint": "/user/goods/listGoodsByGoodsRecommended"
+      }
+    ]
+  },
+  {
+    "path": "pages/index/redirect/index",
+    "title": "重定向",
+    "isTab": false,
+    "dir": "omni-synth-frontend/miniprogram/src/pages/index/redirect",
+    "files": [
+      "omni-synth-frontend/miniprogram/src/pages/index/redirect/index.jsx"
+    ],
+    "fields": [],
+    "labels": [],
+    "apis": []
+  }
+]

@@ -1,0 +1,2521 @@
+{
+ "/order/admin/searchOrder": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "orderList",
+   "total"
+  ],
+  "lists": {
+   "orderList": [
+    "addAdminName",
+    "addOrderBalance",
+    "allDiscount",
+    "auditStage",
+    "balanceFee",
+    "campusId",
+    "campusName",
+    "cancelAdminId",
+    "cancelAdminName",
+    "cancelFlag",
+    "cancelRemark",
+    "cancelTime",
+    "cancelType",
+    "certificateImages",
+    "checkAdminName",
+    "checkRemark",
+    "checkTime",
+    "claimAdminId",
+    "claimAdminName",
+    "claimTime",
+    "content",
+    "contractFlag",
+    "couponCode",
+    "couponDesc",
+    "couponFee",
+    "createTime",
+    "delayFlag",
+    "departmentName",
+    "discount",
+    "enterAdminId",
+    "expressPrice",
+    "financeCheckAdminId",
+    "financeCheckAdminName",
+    "financeCheckRemark",
+    "financeCheckTime",
+    "flowType",
+    "followTime",
+    "goodsAmount",
+    "goodsId",
+    "goodsStatus",
+    "handlingFee",
+    "id",
+    "invalidFlag",
+    "kolFee",
+    "merchantNetProceeds",
+    "mobile",
+    "mobileTime",
+    "notReserveGoodsFlag",
+    "operationStatus",
+    "orderDate",
+    "orderDesc",
+    "orderSn",
+    "orderSource",
+    "orderType",
+    "otherThirdOrderSn",
+    "payDiscount",
+    "payFee",
+    "payTime",
+    "payType",
+    "platformDiscount",
+    "platformSubsidy",
+    "profile",
+    "realPayFee",
+    "receiptNo",
+    "receivableFee",
+    "rechargeDesc",
+    "remainFlag",
+    "remainMoney",
+    "remainReserveAmount",
+    "remark",
+    "reserveAdminName",
+    "reserveCampusName",
+    "reserveDate",
+    "reserveEndTime",
+    "reserveFlag",
+    "reserveFrom",
+    "reserveStartTime",
+    "reserveTeacherName",
+    "reserveTeacherProfile",
+    "status",
+    "storeCheckAdminId",
+    "storeCheckAdminName",
+    "storeCheckRemark",
+    "storeCheckTime",
+    "teacherId",
+    "thirdFollowRemark",
+    "thirdOrderId",
+    "thirdOrderSn",
+    "thirdOrderTags",
+    "thirdVerifyTime",
+    "totalFee",
+    "totalReserveAmount",
+    "useOrderBalance",
+    "userCouponDesc",
+    "userId",
+    "userRealPay",
+    "username",
+    "verifyTime"
+   ]
+  }
+ },
+ "/order/admin/listMyOrder": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "orderList",
+   "total"
+  ],
+  "lists": {
+   "orderList": [
+    "addAdminName",
+    "addOrderBalance",
+    "allDiscount",
+    "auditStage",
+    "balanceFee",
+    "campusId",
+    "campusName",
+    "cancelAdminId",
+    "cancelAdminName",
+    "cancelFlag",
+    "cancelRemark",
+    "cancelTime",
+    "cancelType",
+    "certificateImages",
+    "checkAdminName",
+    "checkRemark",
+    "checkTime",
+    "claimAdminId",
+    "claimAdminName",
+    "claimTime",
+    "content",
+    "contractFlag",
+    "couponCode",
+    "couponDesc",
+    "couponFee",
+    "createTime",
+    "delayFlag",
+    "departmentName",
+    "discount",
+    "enterAdminId",
+    "expressPrice",
+    "financeCheckAdminId",
+    "financeCheckAdminName",
+    "financeCheckRemark",
+    "financeCheckTime",
+    "flowType",
+    "followTime",
+    "goodsAmount",
+    "goodsId",
+    "goodsStatus",
+    "handlingFee",
+    "id",
+    "invalidFlag",
+    "kolFee",
+    "merchantNetProceeds",
+    "mobile",
+    "mobileTime",
+    "notReserveGoodsFlag",
+    "operationStatus",
+    "orderDate",
+    "orderDesc",
+    "orderSn",
+    "orderSource",
+    "orderType",
+    "otherThirdOrderSn",
+    "payDiscount",
+    "payFee",
+    "payTime",
+    "payType",
+    "platformDiscount",
+    "platformSubsidy",
+    "profile",
+    "realPayFee",
+    "receiptNo",
+    "receivableFee",
+    "rechargeDesc",
+    "remainFlag",
+    "remainMoney",
+    "remainReserveAmount",
+    "remark",
+    "reserveAdminName",
+    "reserveCampusName",
+    "reserveDate",
+    "reserveEndTime",
+    "reserveFlag",
+    "reserveFrom",
+    "reserveStartTime",
+    "reserveTeacherName",
+    "reserveTeacherProfile",
+    "status",
+    "storeCheckAdminId",
+    "storeCheckAdminName",
+    "storeCheckRemark",
+    "storeCheckTime",
+    "teacherId",
+    "thirdFollowRemark",
+    "thirdOrderId",
+    "thirdOrderSn",
+    "thirdOrderTags",
+    "thirdVerifyTime",
+    "totalFee",
+    "totalReserveAmount",
+    "useOrderBalance",
+    "userCouponDesc",
+    "userId",
+    "userRealPay",
+    "username",
+    "verifyTime"
+   ]
+  }
+ },
+ "/order/admin/searchToRechargeOrder": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "orderList",
+   "total"
+  ],
+  "lists": {
+   "orderList": [
+    "addAdminName",
+    "addOrderBalance",
+    "allDiscount",
+    "auditStage",
+    "balanceFee",
+    "campusId",
+    "campusName",
+    "cancelAdminId",
+    "cancelAdminName",
+    "cancelFlag",
+    "cancelRemark",
+    "cancelTime",
+    "cancelType",
+    "certificateImages",
+    "checkAdminName",
+    "checkRemark",
+    "checkTime",
+    "claimAdminId",
+    "claimAdminName",
+    "claimTime",
+    "content",
+    "contractFlag",
+    "couponCode",
+    "couponDesc",
+    "couponFee",
+    "createTime",
+    "delayFlag",
+    "departmentName",
+    "discount",
+    "enterAdminId",
+    "expressPrice",
+    "financeCheckAdminId",
+    "financeCheckAdminName",
+    "financeCheckRemark",
+    "financeCheckTime",
+    "flowType",
+    "followTime",
+    "goodsAmount",
+    "goodsId",
+    "goodsStatus",
+    "handlingFee",
+    "id",
+    "invalidFlag",
+    "kolFee",
+    "merchantNetProceeds",
+    "mobile",
+    "mobileTime",
+    "notReserveGoodsFlag",
+    "operationStatus",
+    "orderDate",
+    "orderDesc",
+    "orderSn",
+    "orderSource",
+    "orderType",
+    "otherThirdOrderSn",
+    "payDiscount",
+    "payFee",
+    "payTime",
+    "payType",
+    "platformDiscount",
+    "platformSubsidy",
+    "profile",
+    "realPayFee",
+    "receiptNo",
+    "receivableFee",
+    "rechargeDesc",
+    "remainFlag",
+    "remainMoney",
+    "remainReserveAmount",
+    "remark",
+    "reserveAdminName",
+    "reserveCampusName",
+    "reserveDate",
+    "reserveEndTime",
+    "reserveFlag",
+    "reserveFrom",
+    "reserveStartTime",
+    "reserveTeacherName",
+    "reserveTeacherProfile",
+    "status",
+    "storeCheckAdminId",
+    "storeCheckAdminName",
+    "storeCheckRemark",
+    "storeCheckTime",
+    "teacherId",
+    "thirdFollowRemark",
+    "thirdOrderId",
+    "thirdOrderSn",
+    "thirdOrderTags",
+    "thirdVerifyTime",
+    "totalFee",
+    "totalReserveAmount",
+    "useOrderBalance",
+    "userCouponDesc",
+    "userId",
+    "userRealPay",
+    "username",
+    "verifyTime"
+   ]
+  }
+ },
+ "/order/admin/searchMyRechargeOrder": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "orderList",
+   "total"
+  ],
+  "lists": {
+   "orderList": [
+    "addAdminName",
+    "addOrderBalance",
+    "allDiscount",
+    "auditStage",
+    "balanceFee",
+    "campusId",
+    "campusName",
+    "cancelAdminId",
+    "cancelAdminName",
+    "cancelFlag",
+    "cancelRemark",
+    "cancelTime",
+    "cancelType",
+    "certificateImages",
+    "checkAdminName",
+    "checkRemark",
+    "checkTime",
+    "claimAdminId",
+    "claimAdminName",
+    "claimTime",
+    "content",
+    "contractFlag",
+    "couponCode",
+    "couponDesc",
+    "couponFee",
+    "createTime",
+    "delayFlag",
+    "departmentName",
+    "discount",
+    "enterAdminId",
+    "expressPrice",
+    "financeCheckAdminId",
+    "financeCheckAdminName",
+    "financeCheckRemark",
+    "financeCheckTime",
+    "flowType",
+    "followTime",
+    "goodsAmount",
+    "goodsId",
+    "goodsStatus",
+    "handlingFee",
+    "id",
+    "invalidFlag",
+    "kolFee",
+    "merchantNetProceeds",
+    "mobile",
+    "mobileTime",
+    "notReserveGoodsFlag",
+    "operationStatus",
+    "orderDate",
+    "orderDesc",
+    "orderSn",
+    "orderSource",
+    "orderType",
+    "otherThirdOrderSn",
+    "payDiscount",
+    "payFee",
+    "payTime",
+    "payType",
+    "platformDiscount",
+    "platformSubsidy",
+    "profile",
+    "realPayFee",
+    "receiptNo",
+    "receivableFee",
+    "rechargeDesc",
+    "remainFlag",
+    "remainMoney",
+    "remainReserveAmount",
+    "remark",
+    "reserveAdminName",
+    "reserveCampusName",
+    "reserveDate",
+    "reserveEndTime",
+    "reserveFlag",
+    "reserveFrom",
+    "reserveStartTime",
+    "reserveTeacherName",
+    "reserveTeacherProfile",
+    "status",
+    "storeCheckAdminId",
+    "storeCheckAdminName",
+    "storeCheckRemark",
+    "storeCheckTime",
+    "teacherId",
+    "thirdFollowRemark",
+    "thirdOrderId",
+    "thirdOrderSn",
+    "thirdOrderTags",
+    "thirdVerifyTime",
+    "totalFee",
+    "totalReserveAmount",
+    "useOrderBalance",
+    "userCouponDesc",
+    "userId",
+    "userRealPay",
+    "username",
+    "verifyTime"
+   ]
+  }
+ },
+ "/order/admin/searchToCheckOrder": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "orderList",
+   "total"
+  ],
+  "lists": {
+   "orderList": [
+    "addAdminName",
+    "addOrderBalance",
+    "allDiscount",
+    "auditStage",
+    "balanceFee",
+    "campusId",
+    "campusName",
+    "cancelAdminId",
+    "cancelAdminName",
+    "cancelFlag",
+    "cancelRemark",
+    "cancelTime",
+    "cancelType",
+    "certificateImages",
+    "checkAdminName",
+    "checkRemark",
+    "checkTime",
+    "claimAdminId",
+    "claimAdminName",
+    "claimTime",
+    "content",
+    "contractFlag",
+    "couponCode",
+    "couponDesc",
+    "couponFee",
+    "createTime",
+    "delayFlag",
+    "departmentName",
+    "discount",
+    "enterAdminId",
+    "expressPrice",
+    "financeCheckAdminId",
+    "financeCheckAdminName",
+    "financeCheckRemark",
+    "financeCheckTime",
+    "flowType",
+    "followTime",
+    "goodsAmount",
+    "goodsId",
+    "goodsStatus",
+    "handlingFee",
+    "id",
+    "invalidFlag",
+    "kolFee",
+    "merchantNetProceeds",
+    "mobile",
+    "mobileTime",
+    "notReserveGoodsFlag",
+    "operationStatus",
+    "orderDate",
+    "orderDesc",
+    "orderSn",
+    "orderSource",
+    "orderType",
+    "otherThirdOrderSn",
+    "payDiscount",
+    "payFee",
+    "payTime",
+    "payType",
+    "platformDiscount",
+    "platformSubsidy",
+    "profile",
+    "realPayFee",
+    "receiptNo",
+    "receivableFee",
+    "rechargeDesc",
+    "remainFlag",
+    "remainMoney",
+    "remainReserveAmount",
+    "remark",
+    "reserveAdminName",
+    "reserveCampusName",
+    "reserveDate",
+    "reserveEndTime",
+    "reserveFlag",
+    "reserveFrom",
+    "reserveStartTime",
+    "reserveTeacherName",
+    "reserveTeacherProfile",
+    "status",
+    "storeCheckAdminId",
+    "storeCheckAdminName",
+    "storeCheckRemark",
+    "storeCheckTime",
+    "teacherId",
+    "thirdFollowRemark",
+    "thirdOrderId",
+    "thirdOrderSn",
+    "thirdOrderTags",
+    "thirdVerifyTime",
+    "totalFee",
+    "totalReserveAmount",
+    "useOrderBalance",
+    "userCouponDesc",
+    "userId",
+    "userRealPay",
+    "username",
+    "verifyTime"
+   ]
+  }
+ },
+ "/order/admin/searchToCheckRecharge": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "orderRechargeList",
+   "total"
+  ]
+ },
+ "/order/admin/getOrderDetail": {
+  "success": false,
+  "code": "-2",
+  "desc": "缺少参数:orderSn"
+ },
+ "/goods/listOrderCollectGoods": {
+  "success": false,
+  "code": "-2",
+  "desc": "缺少参数:userId"
+ },
+ "/order/admin/listUserOrderReserve": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "total",
+   "userOrderReserveList"
+  ],
+  "lists": {
+   "userOrderReserveList": [
+    "adminName",
+    "bindQywxFlag",
+    "cancelFlag",
+    "changeRemark",
+    "checkAdminId",
+    "checkAdminName",
+    "checkRemark",
+    "checkStatus",
+    "checkTime",
+    "couponDesc",
+    "couponFee",
+    "createTime",
+    "delayFlag",
+    "endTime",
+    "followRemark",
+    "id",
+    "mobile",
+    "nickname",
+    "orderId",
+    "orderSn",
+    "personalDeduct",
+    "personalFlag",
+    "profile",
+    "rechargeDesc",
+    "remainFee",
+    "remainReserveAmount",
+    "reserveAdminName",
+    "reserveCampusName",
+    "reserveFee",
+    "reserveFrom",
+    "reserveGoodsName",
+    "reserveTeacherName",
+    "reserveTeacherProfile",
+    "reviewImageUrl",
+    "scheduleDate",
+    "startTime",
+    "thirdOrderId",
+    "thirdOrderSn",
+    "thirdOrderStatus",
+    "thirdOrderTags",
+    "thirdVerifyTime",
+    "totalPayFee",
+    "totalReserveAmount",
+    "userCouponDesc",
+    "userId",
+    "username"
+   ]
+  }
+ },
+ "/order/admin/listUserTransferOrderLog": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "list",
+   "total"
+  ],
+  "lists": {
+   "list": [
+    "endTime",
+    "id",
+    "mobile",
+    "resOrderCampusId",
+    "resOrderCampusName",
+    "reserveFee",
+    "reserverToCampusId",
+    "reserverToCampusName",
+    "scheduleDate",
+    "startTime",
+    "userId",
+    "username"
+   ]
+  }
+ },
+ "/order/admin/getOrderReserveDetail": {
+  "success": false,
+  "code": "-2",
+  "desc": "缺少参数:id"
+ },
+ "/order/admin/listRechargeRecord": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "rechargeEnterRecordList",
+   "total"
+  ],
+  "lists": {
+   "rechargeEnterRecordList": [
+    "auditStage",
+    "campusId",
+    "campusName",
+    "checkAdminName",
+    "checkRemark",
+    "checkTime",
+    "createAdminId",
+    "createAdminName",
+    "createTime",
+    "financeCheckAdminId",
+    "financeCheckAdminName",
+    "financeCheckRemark",
+    "financeCheckTime",
+    "fromDesc",
+    "fromOrderSn",
+    "id",
+    "mobile",
+    "payStage",
+    "payTime",
+    "payType",
+    "pictures",
+    "receiptNo",
+    "rechargeMoney",
+    "serialNo",
+    "status",
+    "storeCheckAdminId",
+    "storeCheckAdminName",
+    "storeCheckRemark",
+    "storeCheckTime",
+    "username"
+   ]
+  }
+ },
+ "/order/admin/listCouponRecord": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "couponEnterRecordList",
+   "total"
+  ],
+  "lists": {
+   "couponEnterRecordList": [
+    "campusId",
+    "campusName",
+    "checkAdminName",
+    "checkRemark",
+    "checkTime",
+    "couponInfo",
+    "createAdminId",
+    "createAdminName",
+    "createTime",
+    "expireDate",
+    "fromDesc",
+    "fromOrderSn",
+    "id",
+    "mobile",
+    "pictures",
+    "remark",
+    "status",
+    "username"
+   ]
+  }
+ },
+ "/order/admin/listPersonalRecord": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "personalEnterRecordList",
+   "total"
+  ],
+  "lists": {
+   "personalEnterRecordList": [
+    "checkAdminName",
+    "checkRemark",
+    "checkTime",
+    "createAdminName",
+    "createTime",
+    "fromDesc",
+    "id",
+    "personalAmount",
+    "status",
+    "username"
+   ]
+  }
+ },
+ "/order/admin/getThirdOrderDetail": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": []
+ },
+ "/order/admin/searchThirdOrder": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "thirdOrderList",
+   "total"
+  ],
+  "lists": {
+   "thirdOrderList": [
+    "allDiscount",
+    "createTime",
+    "flowType",
+    "followAdminName",
+    "followFlag",
+    "followRemark",
+    "followTime",
+    "goodsName",
+    "handlingFee",
+    "id",
+    "kolFee",
+    "merchantNetProceeds",
+    "operationStatus",
+    "orderSn",
+    "payDiscount",
+    "payTime",
+    "platform",
+    "platformDiscount",
+    "platformSubsidy",
+    "profile",
+    "remainReserveAmount",
+    "reserveAdminName",
+    "reserveCreateTime",
+    "thirdCampusName",
+    "thirdGoodsId",
+    "thirdGoodsName",
+    "thirdOrderCreateTime",
+    "thirdOrderSn",
+    "thirdOrderStatus",
+    "thirdOrderTags",
+    "thirdOriPayFee",
+    "thirdPayFee",
+    "thirdRefundFlag",
+    "thirdRefundRemark",
+    "thirdRefundTime",
+    "thirdUserMobile",
+    "thirdUsername",
+    "thirdVerifyAdminName",
+    "thirdVerifyFlag",
+    "thirdVerifyPlatform",
+    "thirdVerifyRemark",
+    "thirdVerifyTime",
+    "totalReserveAmount",
+    "userRealPay",
+    "username"
+   ]
+  }
+ },
+ "/common/couponName/listCouponName": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "couponNameList"
+  ],
+  "lists": {
+   "couponNameList": [
+    "couponName"
+   ]
+  }
+ },
+ "/order/admin/searchUserOrderRefund": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "total",
+   "userOrderRefundList"
+  ],
+  "lists": {
+   "userOrderRefundList": [
+    "adminName",
+    "auditStage",
+    "campusId",
+    "campusName",
+    "checkAdminName",
+    "checkRemark",
+    "checkTime",
+    "createTime",
+    "financeCheckAdminId",
+    "financeCheckAdminName",
+    "financeCheckRemark",
+    "financeCheckTime",
+    "goodsInfo",
+    "id",
+    "mobile",
+    "orderSn",
+    "payType",
+    "refundAccount",
+    "refundBank",
+    "refundMoney",
+    "refundType",
+    "refundUsername",
+    "remark",
+    "status",
+    "storeCheckAdminId",
+    "storeCheckAdminName",
+    "storeCheckRemark",
+    "storeCheckTime",
+    "username"
+   ]
+  }
+ },
+ "/teach/campus/getCampusDetail": {
+  "success": false,
+  "code": "-2",
+  "desc": "缺少参数:id"
+ },
+ "/common/couponCode/listCouponCode": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "couponCodeList"
+  ],
+  "lists": {
+   "couponCodeList": [
+    "couponCode"
+   ]
+  }
+ },
+ "/user/admin/listUserRefundBalanceAndCouponRecord": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "total",
+   "userRefundBalanceAndCouponRecordList"
+  ],
+  "lists": {
+   "userRefundBalanceAndCouponRecordList": [
+    "auditStage",
+    "campusId",
+    "campusName",
+    "checkAdminName",
+    "checkRemark",
+    "createTime",
+    "enterAdminName",
+    "financeCheckAdminId",
+    "financeCheckAdminName",
+    "financeCheckRemark",
+    "financeCheckTime",
+    "id",
+    "mobile",
+    "payType",
+    "realRefundBalance",
+    "refundAccount",
+    "refundBalance",
+    "refundBank",
+    "refundUserCouponDesc",
+    "refundUsername",
+    "remark",
+    "status",
+    "storeCheckAdminId",
+    "storeCheckAdminName",
+    "storeCheckRemark",
+    "storeCheckTime",
+    "username"
+   ]
+  }
+ },
+ "/user/admin/getUserRefundBalanceAndCouponRecordDetail": {
+  "success": false,
+  "code": "-2",
+  "desc": "缺少参数:id"
+ },
+ "/user/admin/listUserRechargeStatistics": {
+  "success": false,
+  "code": "-2",
+  "desc": "缺少参数:startMonth"
+ },
+ "/order/admin/listProductOutboundDetail": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "list",
+   "total"
+  ],
+  "lists": {
+   "list": [
+    "campusId",
+    "campusName",
+    "goodsAmount",
+    "goodsCode",
+    "goodsName",
+    "mobile",
+    "orderSn",
+    "outboundAmount",
+    "outboundMonth",
+    "seqNo",
+    "status",
+    "username"
+   ]
+  }
+ },
+ "/order/admin/listStudioProductRechargeConsumeDetail": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "list",
+   "summary",
+   "total"
+  ],
+  "lists": {
+   "list": [
+    "actualOutboundAmount",
+    "birthdayCouponUseTime",
+    "campusId",
+    "campusName",
+    "campusSortOrder",
+    "consumeAmount",
+    "enterAdminName",
+    "giftCouponCodes",
+    "giftCouponDetail",
+    "giftCouponNames",
+    "lastMonthRemainAmount",
+    "mobile",
+    "notOutboundTotal",
+    "orderSn",
+    "outboundAmount",
+    "owedAmount",
+    "payMonth",
+    "payTypeName",
+    "principalBalance",
+    "rechargeAmount",
+    "refundAmount",
+    "refundOnlyAmount",
+    "refundReturnAmount",
+    "remark",
+    "seqNo",
+    "studentName",
+    "usedCouponDetail"
+   ]
+  }
+ },
+ "/order/admin/listStudioProductRechargeConsumeSummary": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "list",
+   "total"
+  ],
+  "lists": {
+   "list": [
+    "actualOutboundAmount",
+    "campusName",
+    "consumeAmount",
+    "lastMonthRemainAmount",
+    "monthName",
+    "notOutboundTotal",
+    "outboundAmount",
+    "owedAmount",
+    "principalBalance",
+    "rechargeAmount",
+    "refundAmount",
+    "refundOnlyAmount",
+    "refundReturnAmount",
+    "remark"
+   ]
+  }
+ },
+ "/order/admin/listStudioCourseRechargeConsumeDetail": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "list",
+   "summary",
+   "total"
+  ],
+  "lists": {
+   "list": [
+    "birthdayCouponUseTime",
+    "campusId",
+    "campusName",
+    "campusSortOrder",
+    "classEntryTime",
+    "consumeAmount",
+    "courseAmount",
+    "crossCampusInAmount",
+    "crossCampusOutAmount",
+    "enterAdminName",
+    "giftCouponCodes",
+    "giftCouponDetail",
+    "giftCouponNames",
+    "giftCouponTotal",
+    "lastMonthRemainCoupon",
+    "lastMonthRemainMoney",
+    "mobile",
+    "orderSn",
+    "payMonth",
+    "payTypeName",
+    "realRefundAmount",
+    "rechargeAdminName",
+    "rechargeAmount",
+    "refundAmount",
+    "remainCoupon",
+    "remainMoney",
+    "remark",
+    "reserveTeacherName",
+    "seqNo",
+    "studentName",
+    "usedCouponAmount",
+    "usedCouponDetail"
+   ]
+  }
+ },
+ "/order/admin/listStudioCourseRechargeConsumeSummary": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "list",
+   "total"
+  ],
+  "lists": {
+   "list": [
+    "campusName",
+    "consumeAmount",
+    "courseAmount",
+    "crossCampusInAmount",
+    "crossCampusOutAmount",
+    "giftCouponTotal",
+    "monthName",
+    "monthOpeningCoupon",
+    "monthOpeningMoney",
+    "realRefundAmount",
+    "rechargeAmount",
+    "refundAmount",
+    "remainCoupon",
+    "remainMoney",
+    "remark",
+    "usedCouponAmount"
+   ]
+  }
+ },
+ "/order/admin/listStudioPerformance": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "list",
+   "summary",
+   "total"
+  ],
+  "lists": {
+   "list": [
+    "campusId",
+    "campusName",
+    "classHours",
+    "cosmeticOrderCntGe1000",
+    "cosmeticReceivedAmount",
+    "courseConsumeAmount",
+    "enterAdminId",
+    "goodReviewCnt",
+    "onlineFullPriceCourseConsumeAmount",
+    "onlineFullPriceOrderAmount",
+    "onlineFullPriceOrderCnt",
+    "onlineOrderAmount",
+    "onlineSalesCnt",
+    "payMonth",
+    "rechargeAmount",
+    "rechargeCntGe1000",
+    "seqNo",
+    "teacherName"
+   ]
+  }
+ },
+ "/order/admin/listStudioPerformanceSummary": {
+  "error": "The read operation timed out"
+ },
+ "/order/admin/listTeacherPerformance": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "list",
+   "summary",
+   "total"
+  ],
+  "lists": {
+   "list": [
+    "campusId",
+    "campusName",
+    "classHours",
+    "conversionRate",
+    "convertCntGe1000",
+    "coursePerformanceAmount",
+    "enterAdminId",
+    "goodReviewCnt",
+    "onlineClassAttendeeCnt",
+    "productOutboundAmount",
+    "rechargeRefundAmount",
+    "reportDate",
+    "seqNo",
+    "teacherName"
+   ]
+  }
+ },
+ "/order/admin/listTeacherPerformanceSummary": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "list",
+   "summary",
+   "total"
+  ],
+  "lists": {
+   "list": [
+    "campusId",
+    "campusName",
+    "classHours",
+    "conversionRate",
+    "convertCntGe1000",
+    "coursePerformanceAmount",
+    "enterAdminId",
+    "goodReviewCnt",
+    "onlineClassAttendeeCnt",
+    "productOutboundAmount",
+    "rechargeRefundAmount",
+    "reportDate",
+    "seqNo",
+    "teacherName"
+   ]
+  }
+ },
+ "/order/admin/listGoodReviewDetail": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "list",
+   "total"
+  ],
+  "lists": {
+   "list": [
+    "campusName",
+    "classTime",
+    "goodsName",
+    "mobile",
+    "orderSn",
+    "reviewImageUrl",
+    "seqNo",
+    "teacherName",
+    "thirdOrderSn",
+    "username"
+   ]
+  }
+ },
+ "/order/admin/listClassHoursDetail": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "list",
+   "summary",
+   "total"
+  ],
+  "lists": {
+   "list": [
+    "campusName",
+    "classHours",
+    "classTime",
+    "goodsName",
+    "seqNo",
+    "teacherName"
+   ]
+  }
+ },
+ "/order/admin/listCoursePerformanceDetail": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "list",
+   "summary",
+   "total"
+  ],
+  "lists": {
+   "list": [
+    "campusName",
+    "firstClassDate",
+    "mobile",
+    "payTime",
+    "rechargeMoney",
+    "seqNo",
+    "teacherName",
+    "username"
+   ]
+  }
+ },
+ "/order/admin/listFulfillmentDataSummary": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "list",
+   "summary",
+   "total"
+  ],
+  "lists": {
+   "list": [
+    "actionDate",
+    "adminId",
+    "cancelReserveCount",
+    "employeeName",
+    "historyReserveCount",
+    "inboundTotal",
+    "platformName",
+    "sameDayReserveCount",
+    "seqNo",
+    "verifySalesCount"
+   ]
+  }
+ },
+ "/order/admin/listFulfillmentDataDetail": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "list",
+   "total"
+  ],
+  "lists": {
+   "list": [
+    "actionDate",
+    "adminId",
+    "eventType",
+    "id",
+    "operationTime",
+    "operatorName",
+    "orderSn",
+    "orderSource",
+    "reserveType",
+    "seqNo",
+    "thirdOrderSn"
+   ]
+  }
+ },
+ "/order/admin/listFulfillmentData": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "list",
+   "summary",
+   "total"
+  ],
+  "lists": {
+   "list": [
+    "actionDate",
+    "adminId",
+    "cancelReserveCount",
+    "employeeName",
+    "historyReserveCount",
+    "inboundTotal",
+    "platformName",
+    "sameDayReserveCount",
+    "seqNo",
+    "verifySalesCount"
+   ]
+  }
+ },
+ "/common/pageConfig/listPageConfig": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "pageConfigList",
+   "total"
+  ],
+  "lists": {
+   "pageConfigList": [
+    "adminName",
+    "createTime",
+    "id",
+    "pageName",
+    "pageType"
+   ]
+  }
+ },
+ "/common/pageConfig/getPageConfigDetail": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/user/list": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/common/expressTemplate/listExpressTemplate": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/express/listExpress": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/common/expressCompany/listExpressCompany": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/auth/listLoginAdminAccess": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "accessList",
+   "bottomAccessList",
+   "buttonList",
+   "roleIdentityList"
+  ],
+  "lists": {
+   "accessList": [
+    "accessIcon",
+    "accessName",
+    "accessUrl",
+    "id",
+    "pid",
+    "subAccessList",
+    "weight"
+   ],
+   "buttonList": [
+    "code",
+    "desc",
+    "name"
+   ]
+  }
+ },
+ "/goods/goodsCategory/listGoodsCategory": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "goodsCategoryList"
+  ],
+  "lists": {
+   "goodsCategoryList": [
+    "categoryName",
+    "id",
+    "node",
+    "parentId",
+    "sortValue",
+    "subGoodsCategoryList"
+   ]
+  }
+ },
+ "/goods/offlineGoods/listOfflineGoods": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/goods/offlineGoods/getOfflineGoodsDetail": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/department/listDepartment": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "departmentList"
+  ],
+  "lists": {
+   "departmentList": [
+    "departmentName",
+    "departmentOrder",
+    "id",
+    "leaderName",
+    "parentDepartmentId"
+   ]
+  }
+ },
+ "/auth/admin/searchAdmin": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "authAdminList",
+   "total"
+  ],
+  "lists": {
+   "authAdminList": [
+    "adminType",
+    "campusIds",
+    "campusNames",
+    "departmentName",
+    "email",
+    "id",
+    "mobile",
+    "profile",
+    "roleNames",
+    "status",
+    "username"
+   ]
+  }
+ },
+ "/auth/admin/listAdminSimpleInfo": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "authAdminList",
+   "totalCount"
+  ],
+  "lists": {
+   "authAdminList": [
+    "id",
+    "username"
+   ]
+  }
+ },
+ "/auth/role/listRole": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "roleList"
+  ],
+  "lists": {
+   "roleList": [
+    "id",
+    "roleIdentity",
+    "roleName"
+   ]
+  }
+ },
+ "/auth/role/getRoleDetail": {
+  "success": false,
+  "code": "-2",
+  "desc": "缺少参数:action"
+ },
+ "/auth/admin/getImportAdminExcelTemplate": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/auth/admin/getAdminDetail": {
+  "success": false,
+  "code": "-2",
+  "desc": "缺少参数:action"
+ },
+ "/organization/qywx/chatCode/listChatCode": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/teach/campus/listMyCampus": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "campusList",
+   "total"
+  ],
+  "lists": {
+   "campusList": [
+    "address",
+    "campusName",
+    "cityCode",
+    "cityName",
+    "districtCode",
+    "districtName",
+    "fullAddress",
+    "id",
+    "lat",
+    "lnt",
+    "payment",
+    "phone",
+    "provinceCode",
+    "provinceName",
+    "remark",
+    "sortOrder",
+    "status"
+   ]
+  }
+ },
+ "/teach/scheduleConfig/listCampusScheduleDate": {
+  "success": false,
+  "code": "-2",
+  "desc": "缺少参数:campusId"
+ },
+ "/teach/scheduleConfig/listCampusScheduleDateStat": {
+  "success": false,
+  "code": "-2",
+  "desc": "缺少参数:campusId"
+ },
+ "/common/adminAction/listAdminAction": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "adminActionDataList",
+   "total"
+  ],
+  "lists": {
+   "adminActionDataList": [
+    "actionDate",
+    "adminName",
+    "totalClaimAmount",
+    "totalFirstReserveAmount",
+    "totalHisReserveAmount",
+    "totalVerificationAmount"
+   ]
+  }
+ },
+ "/system/developerParamConfig/list": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentItemKeys": [
+   "paramGroup",
+   "paramKey",
+   "paramName",
+   "paramType",
+   "paramValue",
+   "remark",
+   "status"
+  ]
+ },
+ "/system/notification/list": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "notificationList",
+   "total"
+  ],
+  "lists": {
+   "notificationList": [
+    "channels",
+    "content",
+    "createTime",
+    "deliveredCount",
+    "deliveredFlag",
+    "id",
+    "readCount",
+    "readFlag",
+    "recipientCount",
+    "recipientId",
+    "senderAdminId",
+    "senderAdminName",
+    "status",
+    "title",
+    "type"
+   ]
+  }
+ },
+ "/marketing/informationCollection/listInformationCollection": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "informationCollectionList",
+   "total"
+  ],
+  "lists": {
+   "informationCollectionList": [
+    "collectionType",
+    "cover",
+    "createAdminName",
+    "createTime",
+    "endTime",
+    "id",
+    "increaseSetting",
+    "independentFlag",
+    "oldFlag",
+    "recordAmount",
+    "repeatFlag",
+    "shareFlag",
+    "startTime",
+    "status",
+    "title"
+   ]
+  }
+ },
+ "/marketing/informationCollection/getInformationCollectionDetail": {
+  "success": false,
+  "code": "-2",
+  "desc": "缺少参数:id"
+ },
+ "/common/banner/listBanner": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "bannerList",
+   "total"
+  ],
+  "lists": {
+   "bannerList": [
+    "bannerName",
+    "cover",
+    "jumpType",
+    "jumpUrl",
+    "param",
+    "status",
+    "weight"
+   ]
+  }
+ },
+ "/common/video/listVideo": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "total",
+   "videoList"
+  ],
+  "lists": {
+   "videoList": [
+    "cover",
+    "createTime",
+    "id",
+    "title",
+    "url",
+    "viewAmount"
+   ]
+  }
+ },
+ "/common/video/getVideoDetail": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功"
+ },
+ "/materialCategory/listMaterialCategory": {
+  "success": false,
+  "code": "-2",
+  "desc": "缺少参数:categoryType"
+ },
+ "/material/listMaterial": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "materialList",
+   "total"
+  ],
+  "lists": {
+   "materialList": [
+    "categoryDownloadFlag",
+    "categoryName",
+    "categoryShareFlag",
+    "collectAmount",
+    "content",
+    "contentType",
+    "cover",
+    "createAdminName",
+    "description",
+    "downloadFlag",
+    "id",
+    "materialName",
+    "shareFlag",
+    "status",
+    "useAmount"
+   ]
+  }
+ },
+ "/material/getMaterialDetail": {
+  "success": false,
+  "code": "-2",
+  "desc": "缺少参数:id"
+ },
+ "/goods/getGoodsMarketingInfo": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/goods/directLive/listDirectLive": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/goods/directLive/getDirectLiveDetail": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/goods/videoCourse/listVideoCourse": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/goods/videoCourse/getVideoCourseDetail": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/goods/video/listVideo": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/goods/video/getVideoDetail": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/goods/listGoodsContent": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/goods/live/listLive": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/goods/live/getLiveDetail": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/goods/liveCourse/listLiveCourse": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/goods/liveCourse/getLiveCourseDetail": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/goods/listGoodsSecKill": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/goods/getGoodsSecKillDetail": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/goods/lottery/getLotteryDetail": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/goods/directLive/getDirectLiveInteractionInfo": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/goods/getPushAndLiveUrl": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/goods/data/getOnlineUserTrendData": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/goods/data/getLiveData": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/goods/lottery/listGoodsLotteryPrizeUser": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/marketing/informationCollection/listUserInformationCollection": {
+  "success": false,
+  "code": "-2",
+  "desc": "缺少参数:informationCollectionId"
+ },
+ "/common/share/getShareInfo": {
+  "success": false,
+  "code": "-2",
+  "desc": "缺少参数:shareType"
+ },
+ "/goods/faceToFace/listFaceToFace": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/goods/faceToFace/getFaceToFaceDetail": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/goods/auth/getGoodsAuth": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/goods/auth/listGoodsWhiteList": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/goods/listGoodsByIds": {
+  "success": false,
+  "code": "-2",
+  "desc": "传入参数异常"
+ },
+ "/goods/live/getLiveInteractionInfo": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/goods/service/listService": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "serviceList",
+   "total"
+  ],
+  "lists": {
+   "serviceList": [
+    "couponFlag",
+    "cover",
+    "createTime",
+    "douyinGoodsId",
+    "drainageFlag",
+    "goodsDesc",
+    "goodsName",
+    "goodsType",
+    "hiddenFlag",
+    "id",
+    "minPrice",
+    "oriPrice",
+    "packageGoodsAmount",
+    "price",
+    "priceType",
+    "relateGoodsId",
+    "secKilLFlag",
+    "secKillId",
+    "showFlag",
+    "status",
+    "updateTime",
+    "userAmount",
+    "username",
+    "xiaoeGoodsId"
+   ]
+  }
+ },
+ "/goods/service/getServiceDetail": {
+  "success": false,
+  "code": "-2",
+  "desc": "缺少参数:goodsId"
+ },
+ "/marketing/tempUpgradePlanRecord/listTempUpgradePlanRecord": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/gpt/listMyChatTitle": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/gpt/listTitleChat": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/gpt/getChatByAiChatId": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/teach/campus/listCampus": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "campusList",
+   "total"
+  ],
+  "lists": {
+   "campusList": [
+    "address",
+    "campusName",
+    "cityCode",
+    "cityName",
+    "districtCode",
+    "districtName",
+    "fullAddress",
+    "id",
+    "lat",
+    "lnt",
+    "payment",
+    "phone",
+    "provinceCode",
+    "provinceName",
+    "remark",
+    "sortOrder",
+    "status"
+   ]
+  }
+ },
+ "/teach/campusClassroom/listCampusClassroom": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "campusClassroomList",
+   "total"
+  ]
+ },
+ "/teach/schedule/listSchedule": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "scheduleList",
+   "total"
+  ]
+ },
+ "/teach/subject/listSubject": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "subjectList",
+   "total"
+  ],
+  "lists": {
+   "subjectList": [
+    "color",
+    "cover",
+    "id",
+    "status",
+    "subjectName"
+   ]
+  }
+ },
+ "/teach/tag/listTeacherTag": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "teacherTagList",
+   "total"
+  ],
+  "lists": {
+   "teacherTagList": [
+    "id",
+    "tagName"
+   ]
+  }
+ },
+ "/teach/teacher/listTeacher": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "teacherList",
+   "total"
+  ],
+  "lists": {
+   "teacherList": [
+    "adminId",
+    "adminMobile",
+    "adminName",
+    "campusIds",
+    "campusName",
+    "campusSort",
+    "departmentName",
+    "description",
+    "id",
+    "onlineStatus",
+    "profile",
+    "status",
+    "subjectIds",
+    "subjectNames",
+    "tagIds",
+    "tagNames",
+    "teacherName",
+    "teachingModes"
+   ]
+  }
+ },
+ "/teach/teacher/getTeacherDetail": {
+  "success": false,
+  "code": "-2",
+  "desc": "缺少参数:id"
+ },
+ "/teach/qaConfig/listTeacherQaConfig": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/teach/scheduleConfig/listTeacherSchedule": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "teacherScheduleList",
+   "total"
+  ],
+  "lists": {
+   "teacherScheduleList": [
+    "campusId",
+    "campusName",
+    "classroomId",
+    "classroomName",
+    "endDate",
+    "excludeDates",
+    "fullAddress",
+    "id",
+    "integralPrice",
+    "maxToOrderDays",
+    "minToOrderDays",
+    "needChooseSeat",
+    "price",
+    "priceQaAmount",
+    "priceType",
+    "remark",
+    "scheduleTimes",
+    "seatIds",
+    "startDate",
+    "subjectIds",
+    "subjectNames",
+    "teacherIds",
+    "teacherNames",
+    "teachingMode",
+    "title",
+    "weekDays"
+   ]
+  }
+ },
+ "/teach/scheduleConfig/getTeacherScheduleDetail": {
+  "success": false,
+  "code": "-2",
+  "desc": "缺少参数:id"
+ },
+ "/subjectQa/getSubjectQaConfig": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/userQaPrice/listUserQaAmountPriceConfig": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/userQaPrice/getUserQaAmountPriceConfigDetail": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/userQa/listUserQa": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/userQa/listLastUserQaRecord": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/userQa/listUserQaRecord": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/post/listPostForAdmin": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/post/listPostAnswerForAdmin": {
+  "success": false,
+  "code": "-2",
+  "desc": "缺少参数:postId"
+ },
+ "/post/listPostAnswerCommentForAdmin": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "postAnswerCommentList",
+   "total"
+  ],
+  "lists": {
+   "postAnswerCommentList": [
+    "checkRemark",
+    "checkStatus",
+    "commentId",
+    "content",
+    "createTime",
+    "id",
+    "likeAmount",
+    "likeFlag",
+    "ownerFlag",
+    "postAnswerId",
+    "postContent",
+    "postId",
+    "replyCommentContent",
+    "replyCommentId",
+    "replyUserId",
+    "replyUserName",
+    "replyUserProfile",
+    "unLikeAmount",
+    "unlikeFlag",
+    "userId",
+    "userProfile",
+    "username"
+   ]
+  }
+ },
+ "/post/getPostAnswerByIdForAdmin": {
+  "success": false,
+  "code": "-2",
+  "desc": "缺少参数:id"
+ },
+ "/userQa/listQaAmountRecord": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/teach/scheduleConfig/listTeacherScheduleDateForCustomer": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "teacherScheduleDateList",
+   "total"
+  ],
+  "lists": {
+   "teacherScheduleDateList": [
+    "campusId",
+    "campusName",
+    "classroomName",
+    "endTime",
+    "fullAddress",
+    "id",
+    "integralPrice",
+    "maxStudentAmount",
+    "orderStatus",
+    "orderUserAmount",
+    "orderedSeatIds",
+    "personalFlag",
+    "price",
+    "priceQaAmount",
+    "priceType",
+    "remainAmount",
+    "reserveGoodsName",
+    "scheduleDate",
+    "startTime",
+    "status",
+    "subjectIds",
+    "teacherCampusFullAddress",
+    "teacherCampusName",
+    "teacherIds",
+    "teacherList",
+    "teacherName",
+    "teacherProfile",
+    "teacherScheduleConfigId",
+    "teachingMode",
+    "title",
+    "userOfflineQaId",
+    "userQaId"
+   ]
+  }
+ },
+ "/post/listPostCollectOperation": {
+  "success": false,
+  "code": "-2",
+  "desc": "缺少参数:postId"
+ },
+ "/teach/teacher/listTeacherByGoodsId": {
+  "success": false,
+  "code": "-2",
+  "desc": "缺少参数:goodsId"
+ },
+ "/teach/teacher/listTeacherGoodsAndCampus": {
+  "success": false,
+  "code": "-2",
+  "desc": "缺少参数:teacherId"
+ },
+ "/teach/scheduleConfig/listScheduleDate": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "teacherScheduleDateList",
+   "total"
+  ],
+  "lists": {
+   "teacherScheduleDateList": [
+    "campusId",
+    "campusName",
+    "classroomName",
+    "endTime",
+    "fullAddress",
+    "id",
+    "integralPrice",
+    "maxStudentAmount",
+    "orderStatus",
+    "orderUserAmount",
+    "orderedSeatIds",
+    "personalFlag",
+    "price",
+    "priceQaAmount",
+    "priceType",
+    "remainAmount",
+    "reserveGoodsName",
+    "scheduleDate",
+    "startTime",
+    "status",
+    "subjectIds",
+    "teacherCampusFullAddress",
+    "teacherCampusName",
+    "teacherIds",
+    "teacherName",
+    "teacherProfile",
+    "teacherScheduleConfigId",
+    "teachingMode",
+    "title",
+    "userOfflineQaId",
+    "userQaId"
+   ]
+  }
+ },
+ "/teach/scheduleConfig/listCampusScheduleDateForManual": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "teacherScheduleDateList",
+   "total"
+  ]
+ },
+ "/admin/access/listAccess": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/admin/access/getAccessTree": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/admin/role/listRole": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/admin/listAdmin": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/admin/role/getRoleTree": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/admin/access/listOwnerAccess": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/admin/getOtherAdminInfo": {
+  "success": false,
+  "code": "-1",
+  "desc": "系统错误,请稍后再试"
+ },
+ "/user/admin/searchUser": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "total",
+   "userList"
+  ],
+  "lists": {
+   "userList": [
+    "adminId",
+    "adminName",
+    "balance",
+    "bindQywxFlag",
+    "campusIds",
+    "campusNames",
+    "createTime",
+    "gender",
+    "id",
+    "idCard",
+    "mobile",
+    "personalAmount",
+    "profile",
+    "status",
+    "userDesc",
+    "username"
+   ]
+  }
+ },
+ "/user/admin/listUserCoupon": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "total",
+   "userCouponList"
+  ],
+  "lists": {
+   "userCouponList": [
+    "campusId",
+    "campusName",
+    "couponCode",
+    "couponMoney",
+    "couponName",
+    "createTime",
+    "enterRecordId",
+    "enterStatus",
+    "expireDate",
+    "fromDesc",
+    "id",
+    "mobile",
+    "profile",
+    "remark",
+    "status",
+    "useDesc",
+    "useMobile",
+    "useOrderSn",
+    "useProfile",
+    "useTime",
+    "useUsername",
+    "userId",
+    "username"
+   ]
+  }
+ },
+ "/user/admin/queryUserCoupon": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "total",
+   "userCouponList"
+  ],
+  "lists": {
+   "userCouponList": [
+    "campusId",
+    "campusName",
+    "couponCode",
+    "couponMoney",
+    "couponName",
+    "createTime",
+    "enterRecordId",
+    "enterStatus",
+    "expireDate",
+    "fromDesc",
+    "id",
+    "mobile",
+    "profile",
+    "remark",
+    "status",
+    "useDesc",
+    "useMobile",
+    "useOrderSn",
+    "useProfile",
+    "useTime",
+    "useUsername",
+    "userId",
+    "username"
+   ]
+  }
+ },
+ "/user/admin/listUserRechargeRecord": {
+  "success": true,
+  "code": "1",
+  "desc": "操作成功",
+  "contentKeys": [
+   "total",
+   "userRechargeRecordList"
+  ],
+  "lists": {
+   "userRechargeRecordList": [
+    "addType",
+    "adminName",
+    "auditStage",
+    "bizType",
+    "campusId",
+    "campusName",
+    "checkAdminName",
+    "checkRemark",
+    "checkTime",
+    "createTime",
+    "enterAdminName",
+    "financeCheckAdminId",
+    "financeCheckAdminName",
+    "financeCheckRemark",
+    "financeCheckTime",
+    "fromUserOrderSn",
+    "id",
+    "mobile",
+    "payType",
+    "profile",
+    "realRechargeMoney",
+    "rechargeMoney",
+    "refundAccount",
+    "refundBank",
+    "refundFlag",
+    "refundId",
+    "refundUsername",
+    "remark",
+    "status",
+    "storeCheckAdminId",
+    "storeCheckAdminName",
+    "storeCheckRemark",
+    "storeCheckTime",
+    "totalUserAddBalance",
+    "totalUserUseBalance",
+    "useDesc",
+    "useOrderDesc",
+    "useOrderSn",
+    "userId",
+    "userRemainBalance",
+    "username"
+   ]
+  }
+ },
+ "/common/adminPageField/getAdminPageFieldConfig": {
+  "success": false,
+  "code": "-2",
+  "desc": "缺少参数:pageFieldType"
+ },
+ "/user/admin/getUserDetail": {
+  "success": false,
+  "code": "-2",
+  "desc": "缺少参数:id"
+ },
+ "/user/admin/listUserMobileChangeLog": {
+  "success": false,
+  "code": "-2",
+  "desc": "缺少参数:userId"
+ }
+}

@@ -1,0 +1,197 @@
+@import "tailwindcss";
+
+/* 扫描范围：pages/ 下的页面 + 播放器模板 */
+@source "../../pages/**/*.html";
+@source "../../index.html";
+@source "../../assets/player.js";
+
+/* ============================================================
+   Tailwind v4 设计 token
+   页面与播放器共用；改这里即可整体换肤
+   ============================================================ */
+
+@theme {
+  --font-sans: "Inter", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-mono: "SF Mono", "JetBrains Mono", Menlo, monospace;
+
+  /* 主色 —— 对应 Axure 播放器的强调蓝，保持视觉连续性 */
+  --color-brand-50: #eaf0ff;
+  --color-brand-100: #dce7ff;
+  --color-brand-200: #c2d4ff;
+  --color-brand-300: #9ab7ff;
+  --color-brand-400: #6b91fc;
+  --color-brand-500: #4172f4;
+  --color-brand-600: #2f5ada;
+  --color-brand-700: #2447b0;
+  --color-brand-800: #1d3a8c;
+  --color-brand-900: #1a316e;
+
+  /* 中性色 */
+  --color-ink-50: #f8fafc;
+  --color-ink-100: #f1f5f9;
+  --color-ink-200: #e2e8f0;
+  --color-ink-300: #cbd5e1;
+  --color-ink-400: #94a3b8;
+  --color-ink-500: #64748b;
+  --color-ink-600: #475569;
+  --color-ink-700: #334155;
+  --color-ink-800: #1e293b;
+  --color-ink-900: #0f172a;
+
+  /* 语义色 */
+  --color-success: #16a34a;
+  --color-warning: #d97706;
+  --color-danger: #dc2626;
+  --color-info: #0284c7;
+
+  /* 画布基准 —— 移动端 375 / 桌面 1440 */
+  --spacing-canvas-mobile: 375px;
+  --spacing-canvas-desktop: 1440px;
+}
+
+/* ============================================================
+   基础层
+   ============================================================ */
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    color: var(--color-ink-800);
+    background: var(--color-ink-50);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* 页面画布：移动端优先，可通过容器类切换到桌面基准 */
+  .canvas {
+    width: 100%;
+    min-height: 100vh;
+    background: #fff;
+  }
+
+  @media (min-width: 768px) {
+    .canvas {
+      width: var(--spacing-canvas-desktop);
+      margin-inline: auto;
+      box-shadow: 0 1px 3px rgb(0 0 0 / 0.08);
+    }
+  }
+
+  /* 移动端画布：固定 375 基准，便于按 iPhone 宽度审阅 */
+  .canvas-mobile {
+    width: var(--spacing-canvas-mobile);
+    margin-inline: auto;
+    background: #fff;
+  }
+}
+
+/* ============================================================
+   组件层 —— 常用原型片段
+   Tailwind v4：可被 @apply 引用的类必须用 @utility 定义
+   ============================================================ */
+@utility card {
+  @apply rounded-xl border border-ink-200 bg-white;
+}
+
+@utility btn {
+  @apply inline-flex items-center justify-center gap-1.5 rounded-lg px-4 h-9
+         text-sm font-medium transition-colors select-none cursor-pointer
+         disabled:opacity-40 disabled:cursor-not-allowed;
+}
+
+/* 等宽按钮组 —— 用 grid 保证两按钮严格等分 */
+@utility btn-group {
+  @apply grid gap-2;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+}
+
+@utility field {
+  @apply w-full h-9 px-3 rounded-lg border border-ink-200 bg-white text-sm
+         text-ink-800 placeholder:text-ink-400 outline-none
+         focus:border-brand-500 focus:ring-2 focus:ring-brand-100;
+}
+
+@utility label {
+  @apply block text-sm font-medium text-ink-700;
+}
+
+@utility badge {
+  @apply inline-flex items-center gap-1 rounded-md px-2 h-6 text-xs font-medium;
+}
+
+@utility section-title {
+  @apply text-xs font-medium uppercase tracking-wide text-ink-400;
+}
+
+@utility list-item {
+  @apply flex items-center gap-3 px-4 py-3 border-b border-ink-100 last:border-b-0;
+}
+
+@utility tabbar {
+  @apply fixed bottom-0 left-0 right-0 h-14 bg-white border-t border-ink-200
+         flex items-stretch z-20;
+}
+
+@utility tabbar-item {
+  @apply flex-1 flex flex-col items-center justify-center gap-0.5
+         text-[10px] text-ink-400;
+}
+
+/* ============================================================
+   变体
+   ============================================================ */
+@utility btn-primary {
+  @apply btn bg-brand-500 text-white hover:bg-brand-600;
+}
+@utility btn-secondary {
+  @apply btn border border-ink-200 bg-white text-ink-700 hover:bg-ink-50;
+}
+@utility btn-ghost {
+  @apply btn text-ink-600 hover:bg-ink-100;
+}
+@utility btn-danger {
+  @apply btn bg-danger text-white hover:opacity-90;
+}
+
+@utility badge-brand {
+  @apply badge bg-brand-50 text-brand-700;
+}
+@utility badge-success {
+  @apply badge bg-emerald-50 text-emerald-700;
+}
+@utility badge-warning {
+  @apply badge bg-amber-50 text-amber-700;
+}
+@utility badge-danger {
+  @apply badge bg-red-50 text-red-700;
+}
+@utility badge-neutral {
+  @apply badge bg-ink-100 text-ink-600;
+}
+
+@utility tabbar-item-active {
+  @apply text-brand-500;
+}
+
+/* ============================================================
+   工具类 —— 原型常用
+   ============================================================ */
+@layer utilities {
+  /* 移动端底部留白（避开 tabbar） */
+  .pb-safe-nav {
+    padding-bottom: calc(56px + env(safe-area-inset-bottom, 0px));
+  }
+
+  /* 隐藏滚动条但保留滚动 */
+  .scrollbar-none {
+    scrollbar-width: none;
+  }
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+}

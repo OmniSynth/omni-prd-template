@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="wireframe">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>小程序登录页原型</title>
+  <link rel="stylesheet" href="/assets/app.css" />
+  <link rel="stylesheet" href="./wireframe.css" />
+  <link rel="stylesheet" href="./axure-grid.css" />
+  <link rel="stylesheet" href="./scenario.css" />
+  <link rel="stylesheet" href="/vendor/phosphor/src/regular/style.css" />
+  <style>
+    /* 小程序原型高保真：iPhone 13 Pro 390×844，场景纸外壳仍遵循线稿规范 */
+    html.wireframe body .canvas .mp-phone {
+      position: relative !important;
+      width: 390px !important;
+      height: 844px !important;
+      border: 6px solid #1c1c1e !important;
+      border-radius: 46px !important;
+      background: #fff !important;
+      overflow: hidden !important;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, .14) !important;
+    }
+    html.wireframe body .canvas .mp-notch {
+      position: absolute; top: 0; left: 50%; transform: translateX(-50%);
+      width: 164px; height: 30px; border-radius: 0 0 18px 18px;
+      background: #1c1c1e !important; z-index: 6;
+    }
+    html.wireframe body .canvas .mp-status {
+      height: 47px; padding: 0 28px 6px; display: flex; align-items: flex-end;
+      justify-content: space-between; font-size: 14px; font-weight: 600;
+      background: #fff !important; color: #111 !important;
+    }
+    html.wireframe body .canvas .mp-status i { color: #111 !important; font-size: 15px; }
+    html.wireframe body .canvas .mp-body { height: 741px; display: flex; flex-direction: column; }
+    html.wireframe body .canvas .mp-home {
+      position: absolute; bottom: 7px; left: 50%; transform: translateX(-50%);
+      width: 134px; height: 5px; border-radius: 3px; background: #111 !important; z-index: 6;
+    }
+    html.wireframe body .canvas .mp-nav {
+      height: 44px; display: flex; align-items: center; justify-content: center;
+      border-bottom: 0 !important; font-size: 15px; font-weight: 600;
+      background: #fff !important; color: #111 !important; position: relative; flex-shrink: 0;
+    }
+    html.wireframe body .canvas .mp-capsule {
+      position: absolute; right: 14px; top: 8px; height: 28px; padding: 0 10px;
+      display: flex; align-items: center; gap: 10px; border-radius: 14px;
+      border: 1px solid #e5e5e5 !important; background: #f8f8f8 !important;
+      color: #333 !important; font-size: 15px;
+    }
+    html.wireframe body .canvas .mp-capsule i { color: #333 !important; }
+    html.wireframe body .canvas .mp-field {
+      height: 42px; display: flex; align-items: center; gap: 8px; padding: 0 12px;
+      border: 1px solid #e5e5e5 !important; border-radius: 8px;
+      background: #fafafa !important; color: #999 !important; font-size: 13px;
+    }
+    html.wireframe body .canvas .mp-field-error { border-color: #666 !important; background: #fff !important; }
+    html.wireframe body .canvas .mp-primary-btn {
+      height: 44px; border-radius: 22px; border: 1px solid #fff !important;
+      background: #000 !important; color: #fff !important; font-size: 15px; font-weight: 600;
+    }
+    html.wireframe body .canvas .mp-outline-btn {
+      height: 44px; border-radius: 22px; border: 1px solid #d9d9d9 !important;
+      background: #fff !important; color: #333 !important; font-size: 15px;
+    }
+    html.wireframe body .canvas .mp-wechat-btn {
+      height: 44px; border-radius: 22px; border: 1px solid #fff !important;
+      display: flex !important; align-items: center !important; justify-content: center !important; gap: 8px;
+      background: #000 !important; color: #fff !important; font-size: 15px; font-weight: 600;
+    }
+    html.wireframe body .canvas .mp-wechat-btn i { color: #fff !important; }
+    html.wireframe body .canvas .mp-warn {
+      border: 1px solid #ccc !important; background: #f6f6f6 !important;
+      color: #333 !important; border-radius: 8px; padding: 8px; font-size: 12px; text-align: center;
+    }
+    html.wireframe body .canvas .mp-error {
+      border: 1px solid #999 !important; background: #fff !important;
+      color: #333 !important; border-radius: 8px; padding: 8px; font-size: 12px; text-align: center;
+    }
+    html.wireframe body .canvas .mp-success {
+      border: 1px solid #d9d9d9 !important; background: #f6f6f6 !important;
+      color: #333 !important; border-radius: 8px; padding: 10px; font-size: 12px;
+    }
+    html.wireframe body .canvas .mp-brand-icon { background: #fff !important; }
+    html.wireframe body .canvas .mp-brand-icon i { color: #fff !important; }
+    html.wireframe body .canvas .mp-link { color: #333 !important; }
+    html.wireframe body .canvas .mp-hero { background: #1c1c1e !important; color: #fff !important; padding: 16px; }
+    html.wireframe body .canvas .mp-hero * { color: #fff !important; }
+    html.wireframe body .canvas .mp-avatar { background: #d9d9d9 !important; }
+    html.wireframe body .canvas .mp-avatar i { color: #fff !important; }
+    html.wireframe body .canvas .mp-level { color: #333 !important; }
+    html.wireframe body .canvas .mp-hero-btn {
+      height: 26px; box-sizing: border-box; display: inline-flex; align-items: center;
+      border: 1px solid #fff !important; border-radius: 13px; padding: 0 12px;
+      font-size: 12px; line-height: 1; background: #000 !important; color: #fff !important;
+    }
+    /* 与「我的」页一致：按钮压在头像底部边框上、随头像列居中 */
+    html.wireframe body .canvas .mp-avatar-col {
+      display: flex; flex-direction: column; align-items: center; flex-shrink: 0;
+    }
+    html.wireframe body .canvas .mp-avatar-act {
+      position: relative; z-index: 2; margin-top: -13px; white-space: nowrap;
+    }
+    html.wireframe body .canvas .mp-points-icon {
+      width: 28px; height: 28px; border-radius: 50%; background: #333 !important;
+      display: inline-flex; align-items: center; justify-content: center;
+    }
+    html.wireframe body .canvas .mp-points-icon i { color: #fff !important; }
+
+    /* 员工角标：昵称旁的深色底标签 + 员工菜单左上角的浅色分组标签 */
+    html.wireframe body .canvas .mp-staff-badge {
+      display: inline-flex; align-items: center; height: 16px; padding: 0 6px;
+      border: 1px solid rgba(255, 255, 255, .55) !important; border-radius: 8px;
+      background: rgba(255, 255, 255, .18) !important; color: #fff !important;
+      font-size: 10px; font-weight: 400; line-height: 1; vertical-align: 1px;
+    }
+    html.wireframe body .canvas .mp-staff-tag {
+      display: inline-flex; align-items: center; gap: 3px; height: 18px; padding: 0 7px;
+      border: 1px solid #c9c9c9 !important; border-radius: 4px;
+      background: #efefef !important; color: #444 !important;
+      font-size: 10px; line-height: 1;
+    }
+    html.wireframe body .canvas .mp-staff-tag i { color: #777 !important; font-size: 11px; }
+
+    /* 顶部标题栏不画分割线：与「我的」页保持一致 */
+    html.wireframe body .canvas .scenario-sheet > .scenario-caption { border-bottom: 0 !important; }
+
+    /* 顶部沉浸式：与「我的」页保持一致——深色背景顶到手机上沿，状态栏与胶囊浮在背景上，不留白边 */
+    html.wireframe body .canvas .mp-phone.is-immersive .mp-body { background: #fff !important; }
+    html.wireframe body .canvas .mp-phone.is-immersive { height: auto !important; min-height: 844px !important; }
+    html.wireframe body .canvas .mp-phone.is-immersive .mp-body { height: auto !important; min-height: 741px !important; }
+    html.wireframe body .canvas .mp-phone.is-immersive .mp-status {
+      background: #1c1c1e !important; color: #fff !important;
+    }
+    html.wireframe body .canvas .mp-phone.is-immersive .mp-status i { color: #fff !important; }
+    html.wireframe body .canvas .mp-phone.is-immersive .mp-hero {
+      background: #1c1c1e !important; color: #fff !important;
+      padding: 0 16px 26px !important;
+    }
+    html.wireframe body .canvas .mp-phone.is-immersive .mp-nav {
+      background: transparent !important; color: #fff !important; margin-bottom: 6px;
+    }
+    html.wireframe body .canvas .mp-phone.is-immersive .mp-capsule {
+      right: -2px; border-color: rgba(255, 255, 255, .55) !important;
+      background: rgba(255, 255, 255, .16) !important;
+    }
+    html.wireframe body .canvas .mp-phone.is-immersive .mp-capsule i { color: #fff !important; }
+    html.wireframe body .canvas .mp-phone.is-immersive .mp-level { color: rgba(255, 255, 255, .75) !important; }
+
+    html.wireframe body .canvas .mp-dialog-overlay {
+      position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+      background: rgba(0, 0, 0, .32) !important; z-index: 8;
+    }
+    html.wireframe body .canvas .mp-dialog {
+      width: 300px; border: 1px solid #666 !important; border-radius: 12px;
+      background: #fff !important; padding: 16px; box-shadow: 0 8px 24px rgba(0, 0, 0, .18);
+    }
+    html.wireframe body .canvas .mp-dialog-actions { display: flex; gap: 8px; margin-top: 16px; }
+    html.wireframe body .canvas .mp-dialog-actions button { flex: 1; height: 36px; font-size: 13px; }
+
+    html.wireframe body .canvas .mp-row { border-bottom: 1px solid #f0f0f0 !important; }
+    html.wireframe body .canvas .mp-tabbar {
+      display: grid; grid-template-columns: repeat(5, 1fr); align-items: center;
+      height: 58px; padding-bottom: 6px; border-top: 1px solid #a8a8a8 !important; background: #fff !important;
+      margin-top: auto !important; flex-shrink: 0 !important;
+    }
+    html.wireframe body .canvas .mp-tab { color: #666 !important; font-size: 11px; text-align: center; }
+    html.wireframe body .canvas .mp-tab i { color: #666 !important; font-size: 20px; display: block; margin-bottom: 2px; }
+    html.wireframe body .canvas .mp-tab-active { color: #111 !important; font-weight: 600; }
+    html.wireframe body .canvas .mp-tab-active i { color: #111 !important; }
+  </style>
+</head>
+
+<body>
+  <div class="canvas" style="width:100%;box-shadow:none">
+    <div class="flex min-h-screen">
+
+      <!-- ===== 左：原型（小程序场景一行多列，iPhone 13 Pro 390×844） ===== -->
+      <main class="min-w-0 flex-1 axure-canvas">
+        <div class="grid grid-cols-3 items-start gap-10 bg-[#ececec] p-5">
+
+          <!-- ============ 场景 1：授权选择 ============ -->
+          <section class="scenario-sheet">
+            <div class="scenario-caption">
+              <span class="scene-no">场景 1</span>
+              <span>授权选择</span>
+              <span class="scene-desc">微信授权与手机号登录入口</span>
+            </div>
+            <div class="flex justify-center bg-[#ececec] p-5">
+              <div class="mp-phone">
+                <div class="mp-notch"></div>
+                <div class="mp-status"><span>16:20</span><span><i class="ph ph-signal-bars"></i> <i class="ph ph-wifi-high"></i> <i class="ph ph-battery-full"></i></span></div>
+                <div class="mp-body">
+                  <div class="mp-nav">登录<span class="mp-capsule"><i class="ph ph-dots-three"></i><i class="ph ph-circle"></i></span></div>
+                  <div class="flex flex-col items-center px-6 pt-16">
+                    <div class="mp-brand-icon flex h-20 w-20 items-center justify-center overflow-hidden rounded-2xl"><img src="/assets/icons/favicon.png" alt="OmniSynth" width="64" height="64" /></div>
+                    <p class="mt-3 text-base font-semibold text-ink-900">OmniSynth</p>
+                    <p class="mt-1 text-xs text-ink-500">登录以使用完整服务</p>
+                    <button class="mp-wechat-btn mt-10 flex w-full items-center justify-center gap-2"><i class="ph ph-wechat-logo text-lg"></i>微信一键登录</button>
+                    <button class="mp-outline-btn mt-3 w-full">手机号登录</button>
+                    <label class="mt-5 flex items-start gap-2 text-[11px] leading-relaxed text-ink-500">
+                      <input type="checkbox" class="mt-0.5" /><span>我已阅读并同意 <span class="mp-link">《服务协议》</span> 与 <span class="mp-link">《隐私政策》</span></span>
+                    </label>
+                  </div>
+                </div>
+                <div class="mp-home"></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- ============ 场景 2：未勾选协议 ============ -->
+          <section class="scenario-sheet">
+            <div class="scenario-caption">
+              <span class="scene-no">场景 2</span>
+              <span>未勾选协议 · 微信登录确认</span>
+              <span class="scene-desc">弹窗确认，确认后自动勾选并调用微信登录</span>
+            </div>
+            <div class="flex justify-center bg-[#ececec] p-5">
+              <div class="mp-phone">
+                <div class="mp-notch"></div>
+                <div class="mp-status"><span>16:20</span><span><i class="ph ph-signal-bars"></i> <i class="ph ph-wifi-high"></i> <i class="ph ph-battery-full"></i></span></div>
+                <div class="mp-body">
+                  <div class="mp-nav">登录<span class="mp-capsule"><i class="ph ph-dots-three"></i><i class="ph ph-circle"></i></span></div>
+                  <div class="flex flex-col items-center px-6 pt-16">
+                    <div class="mp-brand-icon flex h-20 w-20 items-center justify-center overflow-hidden rounded-2xl"><img src="/assets/icons/favicon.png" alt="OmniSynth" width="64" height="64" /></div>
+                    <div class="mp-wechat-btn mt-10 w-full opacity-60">微信一键登录</div>
+                    <button class="mp-outline-btn mt-3 w-full">手机号登录</button>
+                    <label class="mt-5 flex items-start gap-2 text-[11px] leading-relaxed text-ink-500">
+                      <input type="checkbox" class="mt-0.5" /><span>我已阅读并同意《服务协议》与《隐私政策》</span>
+                    </label>
+                  </div>
+                </div>
+                <div class="mp-dialog-overlay">
+                  <div class="mp-dialog">
+                    <div class="text-center text-sm font-semibold">请先阅读并同意协议</div>
+                    <p class="mt-2 text-center text-[11px] leading-relaxed text-ink-500">使用微信登录前，请先阅读并同意《服务协议》与《隐私政策》</p>
+                    <div class="mp-dialog-actions">
+                      <button class="mp-outline-btn">取消</button>
+                      <button class="mp-primary-btn">确认并登录</button>
+                    </div>
+                  </div>
+                </div>
+                <div class="mp-home"></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- ============ 场景 3：手机号登录协议确认 ============ -->
+          <section class="scenario-sheet">
+            <div class="scenario-caption">
+              <span class="scene-no">场景 3</span>
+              <span>手机号登录协议确认</span>
+              <span class="scene-desc">弹窗确认，确认后自动勾选并进入手机号登录微信授权与手机号登录入口</span>
+            </div>
+            <div class="flex justify-center bg-[#ececec] p-5">
+              <div class="mp-phone">
+                <div class="mp-notch"></div>
+                <div class="mp-status"><span>16:20</span><span><i class="ph ph-signal-bars"></i> <i class="ph ph-wifi-high"></i> <i class="ph ph-battery-full"></i></span></div>
+                <div class="mp-body">
+                  <div class="mp-nav">登录<span class="mp-capsule"><i class="ph ph-dots-three"></i><i class="ph ph-circle"></i></span></div>
+                  <div class="flex flex-col items-center px-6 pt-16">
+                    <div class="mp-brand-icon flex h-20 w-20 items-center justify-center overflow-hidden rounded-2xl"><img src="/assets/icons/favicon.png" alt="OmniSynth" width="64" height="64" /></div>
+                    <p class="mt-3 text-base font-semibold text-ink-900">OmniSynth</p>
+                    <p class="mt-1 text-xs text-ink-500">登录以使用完整服务</p>
+                    <button class="mp-wechat-btn mt-10 flex w-full items-center justify-center gap-2"><i class="ph ph-wechat-logo text-lg"></i>微信一键登录</button>
+                    <button class="mp-outline-btn mt-3 w-full">手机号登录</button>
+                    <label class="mt-5 flex items-start gap-2 text-[11px] leading-relaxed text-ink-500">
+                      <input type="checkbox" class="mt-0.5" /><span>我已阅读并同意 <span class="mp-link">《服务协议》</span> 与 <span class="mp-link">《隐私政策》</span></span>
+                    </label>
+                  </div>
+                </div>
+                <div class="mp-dialog-overlay">
+                  <div class="mp-dialog">
+                    <div class="text-center text-sm font-semibold">请先阅读并同意协议</div>
+                    <p class="mt-2 text-center text-[11px] leading-relaxed text-ink-500">使用手机号登录前，请先阅读并同意《服务协议》与《隐私政策》</p>
+                    <div class="mp-dialog-actions">
+                      <button class="mp-outline-btn">取消</button>
+                      <button class="mp-primary-btn">确认并继续</button>
+                    </div>
+                  </div>
+                </div>
+                <div class="mp-home"></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- ============ 场景 4：手机号验证码登录 ============ -->
+          <section class="scenario-sheet">
+            <div class="scenario-caption">
+              <span class="scene-no">场景 4</span>
+              <span>手机号验证码登录</span>
+              <span class="scene-desc">手机号加短信验证码</span>
+            </div>
+            <div class="flex justify-center bg-[#ececec] p-5">
+              <div class="mp-phone">
+                <div class="mp-notch"></div>
+                <div class="mp-status"><span>16:20</span><span><i class="ph ph-signal-bars"></i> <i class="ph ph-wifi-high"></i> <i class="ph ph-battery-full"></i></span></div>
+                <div class="mp-body">
+                  <div class="mp-nav">手机号登录<span class="mp-capsule"><i class="ph ph-dots-three"></i><i class="ph ph-circle"></i></span></div>
+                  <div class="px-6 pt-10">
+                    <div class="space-y-3">
+                      <div class="mp-field"><i class="ph ph-device-mobile text-ink-500"></i><span>请输入手机号码</span></div>
+                      <div class="flex gap-2">
+                        <div class="mp-field flex-1"><i class="ph ph-sms text-ink-500"></i><span>请输入手机验证码</span></div>
+                        <button class="mp-outline-btn shrink-0 px-3 text-xs">获取验证码</button>
+                      </div>
+                      <button class="mp-primary-btn w-full">登 录</button>
+                      <label class="flex items-start gap-2 text-[11px] leading-relaxed text-ink-500">
+                        <input type="checkbox" checked class="mt-0.5" /><span>我已阅读并同意《服务协议》与《隐私政策》</span>
+                      </label>
+                    </div>
+                    <p class="mt-5 text-center text-[11px] text-ink-500">未注册手机号验证后自动注册</p>
+                  </div>
+                </div>
+                <div class="mp-home"></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- ============ 场景 5：发送验证码前协议确认 ============ -->
+          <section class="scenario-sheet">
+            <div class="scenario-caption">
+              <span class="scene-no">场景 5</span>
+              <span>发送验证码前协议确认</span>
+              <span class="scene-desc">弹窗确认，确认后自动勾选并发送验证码手机号加短信验证码</span>
+            </div>
+            <div class="flex justify-center bg-[#ececec] p-5">
+              <div class="mp-phone">
+                <div class="mp-notch"></div>
+                <div class="mp-status"><span>16:20</span><span><i class="ph ph-signal-bars"></i> <i class="ph ph-wifi-high"></i> <i class="ph ph-battery-full"></i></span></div>
+                <div class="mp-body">
+                  <div class="mp-nav">手机号登录<span class="mp-capsule"><i class="ph ph-dots-three"></i><i class="ph ph-circle"></i></span></div>
+                  <div class="px-6 pt-10">
+                    <div class="space-y-3">
+                      <div class="mp-field"><i class="ph ph-device-mobile text-ink-500"></i>13000000001</div>
+                      <div class="flex gap-2">
+                        <div class="mp-field flex-1"><i class="ph ph-sms text-ink-500"></i><span>请输入手机验证码</span></div>
+                        <button class="mp-outline-btn shrink-0 px-3 text-xs">获取验证码</button>
+                      </div>
+                      <button class="mp-primary-btn w-full">登 录</button>
+                      <label class="flex items-start gap-2 text-[11px] leading-relaxed text-ink-500">
+                        <input type="checkbox" class="mt-0.5" /><span>我已阅读并同意《服务协议》与《隐私政策》</span>
+                      </label>
+                    </div>
+                  </div>
+                </div>
+                <div class="mp-dialog-overlay">
+                  <div class="mp-dialog">
+                    <div class="text-center text-sm font-semibold">请先阅读并同意协议</div>
+                    <p class="mt-2 text-center text-[11px] leading-relaxed text-ink-500">获取验证码前，请先阅读并同意《服务协议》与《隐私政策》</p>
+                    <div class="mp-dialog-actions">
+                      <button class="mp-outline-btn">取消</button>
+                      <button class="mp-primary-btn">确认并发送</button>
+                    </div>
+                  </div>
+                </div>                <div class="mp-home"></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- ============ 场景 6：协议确认后验证码已发送 ============ -->
+          <section class="scenario-sheet">
+            <div class="scenario-caption">
+              <span class="scene-no">场景 6</span>
+              <span>协议确认后验证码已发送</span>
+              <span class="scene-desc">协议已自动勾选，验证码已发送手机号加短信验证码</span>
+            </div>
+            <div class="flex justify-center bg-[#ececec] p-5">
+              <div class="mp-phone">
+                <div class="mp-notch"></div>
+                <div class="mp-status"><span>16:20</span><span><i class="ph ph-signal-bars"></i> <i class="ph ph-wifi-high"></i> <i class="ph ph-battery-full"></i></span></div>
+                <div class="mp-body">
+                  <div class="mp-nav">手机号登录<span class="mp-capsule"><i class="ph ph-dots-three"></i><i class="ph ph-circle"></i></span></div>
+                  <div class="px-6 pt-10">
+                    <div class="mp-success mb-3"><i class="ph ph-check-circle"></i> 验证码已发送至 130****0001</div>
+                    <div class="space-y-3">
+                      <div class="mp-field"><i class="ph ph-device-mobile text-ink-500"></i>13000000001</div>
+                      <div class="flex gap-2">
+                        <div class="mp-field flex-1"><i class="ph ph-sms text-ink-500"></i><span>请输入手机验证码</span></div>
+                        <button class="mp-outline-btn shrink-0 px-3 text-xs">59s 后重发</button>
+                      </div>
+                      <button class="mp-primary-btn w-full">登 录</button>
+                      <label class="flex items-start gap-2 text-[11px] leading-relaxed text-ink-500">
+                        <input type="checkbox" checked class="mt-0.5" /><span>我已阅读并同意《服务协议》与《隐私政策》</span>
+                      </label>
+                    </div>
+                  </div>
+                </div>                <div class="mp-home"></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- ============ 场景 7：验证码错误或过期 ============ -->
+          <section class="scenario-sheet">
+            <div class="scenario-caption">
+              <span class="scene-no">场景 7</span>
+              <span>验证码错误或过期</span>
+              <span class="scene-desc">校验失败保留手机号</span>
+            </div>
+            <div class="flex justify-center bg-[#ececec] p-5">
+              <div class="mp-phone">
+                <div class="mp-notch"></div>
+                <div class="mp-status"><span>16:20</span><span><i class="ph ph-signal-bars"></i> <i class="ph ph-wifi-high"></i> <i class="ph ph-battery-full"></i></span></div>
+                <div class="mp-body">
+                  <div class="mp-nav">手机号登录<span class="mp-capsule"><i class="ph ph-dots-three"></i><i class="ph ph-circle"></i></span></div>
+                  <div class="px-6 pt-8">
+                    <div class="mp-error mb-3"><i class="ph ph-warning-circle"></i> 验证码错误或已过期，请重新获取</div>
+                    <div class="space-y-3">
+                      <div class="mp-field"><i class="ph ph-device-mobile text-ink-500"></i>13000000001</div>
+                      <div class="flex gap-2">
+                        <div class="mp-field mp-field-error flex-1"><i class="ph ph-sms text-ink-500"></i>000000</div>
+                        <button class="mp-outline-btn shrink-0 px-3 text-xs">重新获取</button>
+                      </div>
+                      <button class="mp-primary-btn w-full">登 录</button>
+                      <label class="flex items-start gap-2 text-[11px] leading-relaxed text-ink-500">
+                        <input type="checkbox" checked class="mt-0.5" /><span>我已阅读并同意《服务协议》与《隐私政策》</span>
+                      </label>
+                    </div>
+                  </div>
+                </div>
+                <div class="mp-home"></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- ============ 场景 8：登录成功后 · 我的 ============ -->
+          <section class="scenario-sheet">
+            <div class="scenario-caption">
+              <span class="scene-no">场景 8</span>
+              <span>登录成功后 · 我的</span>
+              <span class="scene-desc">进入我的页面，展示用户资料与功能入口</span>
+            </div>
+            <div class="flex justify-center bg-[#ececec] p-5">
+              <div class="mp-phone is-immersive">
+                <div class="mp-notch"></div>
+                <div class="mp-status"><span>16:20</span><span><i class="ph ph-signal-bars"></i> <i class="ph ph-wifi-high"></i> <i class="ph ph-battery-full"></i></span></div>
+                <div class="mp-body">
+                  <div class="mp-hero">
+                    <div class="mp-nav"><span class="mp-capsule"><i class="ph ph-dots-three"></i><i class="ph ph-circle"></i></span></div>
+                    <div class="flex items-center gap-3">
+                      <div class="mp-avatar-col">
+                        <div class="mp-avatar flex h-20 w-20 items-center justify-center rounded-full"><i class="ph ph-user text-4xl"></i></div>
+                        <div class="mp-avatar-act"><span class="mp-hero-btn">查看资料</span></div>
+                      </div>
+                      <div class="min-w-0">
+                        <div class="text-[15px] font-semibold">崽崽是只猫 <span class="mp-staff-badge">员工</span></div>
+                        <div class="mt-1 text-xs">余额：¥353</div>
+                        <div class="text-xs">ID：15301</div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="px-4">
+                    <div class="mp-row flex items-center gap-3 py-3.5 text-[15px]"><i class="ph ph-receipt text-ink-700"></i><span class="flex-1">我的订单</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                    <div class="mp-row flex items-center gap-3 py-3.5 text-[15px]"><i class="ph ph-calendar-check text-ink-700"></i><span class="flex-1">我的预约</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  </div>
+                  <div class="mt-1 px-4 pt-1">
+                    <div class="mb-1"><span class="mp-staff-tag"><i class="ph ph-identification-badge"></i>员工</span></div>
+                    <div class="mp-row flex items-center gap-3 py-3.5 text-[15px]"><i class="ph ph-calendar text-ink-700"></i><span class="flex-1">我的排班</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                    <div class="mp-row flex items-center gap-3 py-3.5 text-[15px]"><i class="ph ph-check-circle text-ink-700"></i><span class="flex-1">订单审核</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                    <div class="mp-row flex items-center gap-3 py-3.5 text-[15px]"><i class="ph ph-bookmark text-ink-700"></i><span class="flex-1">预约列表</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                    <div class="mp-row flex items-center gap-3 py-3.5 text-[15px]"><i class="ph ph-list-bullets text-ink-700"></i><span class="flex-1">订单列表</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                    <div class="mp-row flex items-center gap-3 py-3.5 text-[15px]"><i class="ph ph-tray text-ink-700"></i><span class="flex-1">未认领订单</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                    <div class="mp-row flex items-center gap-3 py-3.5 text-[15px]"><i class="ph ph-users-three text-ink-700"></i><span class="flex-1">客户列表</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  </div>
+                  <div class="flex-1"></div>
+                  <div class="px-4 pb-8">
+                    <div class="mp-row flex items-center gap-3 py-3.5 text-[15px]"><i class="ph ph-file-text text-ink-700"></i><span class="flex-1">隐私声明</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  </div>
+                  <div class="mp-tabbar">
+                    <div class="mp-tab"><i class="ph ph-house"></i><div>首页</div></div>
+                    <div class="mp-tab"><i class="ph ph-calendar"></i><div>预约</div></div>
+                    <div class="mp-tab"><i class="ph ph-storefront"></i><div>商城</div></div>
+                    <div class="mp-tab"><i class="ph ph-chat-circle-dots"></i><div>消息</div></div>
+                    <div class="mp-tab mp-tab-active"><i class="ph ph-user"></i><div>我的</div></div>
+                  </div>
+                </div>
+                <div class="mp-home"></div>
+              </div>
+            </div>
+          </section>
+
+        </div>
+      </main>
+
+      <!-- ===== 右：原型说明 ===== -->
+      <aside class="w-105 shrink-0 border-l border-ink-200 bg-white">
+        <div class="p-5">
+          <div class="mb-4 flex items-center gap-2">
+            <i class="ph ph-note text-brand-500 text-lg"></i>
+            <h2 class="text-base font-semibold text-ink-900">原型说明</h2>
+          </div>
+
+          <div class="rounded-lg border border-brand-100 bg-brand-50 p-3 text-xs leading-relaxed text-brand-800">
+            小程序的登录入口，支持<strong>微信授权</strong>与<strong>手机号验证码</strong>两种方式。同意协议是微信授权的前置条件，登录成功后进入「我的」页面。下方依次展示八个场景：授权选择、微信登录协议确认、手机号登录协议确认、手机号验证码、发送验证码前协议确认、协议确认后验证码已发送、验证码错误、登录成功后页面。微信一键登录与手机号登录均需协议确认。未勾选协议时弹窗确认，确认后自动勾选并执行当前动作。
+          </div>
+
+          <div class="mt-5">
+            <div class="section-title mb-2">字段</div>
+            <table class="w-full text-xs">
+              <thead><tr class="border-b border-ink-200 text-left text-ink-400"><th class="py-1.5">字段</th><th>类型</th><th>是否必填</th><th>备注</th></tr></thead>
+              <tbody class="text-ink-600">
+                <tr class="border-b border-ink-100"><td class="py-1.5">登录方式</td><td>枚举</td><td>是</td><td>微信授权 / 手机号验证码</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">手机号</td><td>文本</td><td>是</td><td>手机号登录时必填</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">短信验证码</td><td>文本</td><td>是</td><td>手机号登录时必填</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">协议勾选</td><td>枚举</td><td>是</td><td>是=已勾选，否=未勾选；勾选后才能微信授权</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">昵称</td><td>文本</td><td>否</td><td>登录后在我的页面展示</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">余额</td><td>小数</td><td>否</td><td>登录后在我的页面展示</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">用户编号</td><td>文本</td><td>否</td><td>登录后在我的页面展示</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="mt-5">
+            <div class="section-title mb-2">关键约束</div>
+            <p class="text-xs leading-relaxed text-ink-600">同意协议后才能微信授权，未勾选时只提示、不发起授权。手机号未注册时，验证码通过即自动注册。验证码错误或过期时保留手机号，清空验证码让用户重新获取。登录成功后记录当前用户身份并进入「我的」页面，展示昵称、余额与用户编号（不展示积分与会员等级）；我的排班、订单审核、预约列表、隐私声明等功能入口按用户身份加载。底部入口统一为首页、预约、商城、消息、我的，当前所在页高亮；各入口的图标、字号与选中态保持一致，导航高度按登录页原型收紧为 58px。登录成功后的「我的」场景遵循同一套规范：顶部不显示页面标题，深色背景区顶到屏幕最上沿，状态栏与胶囊浮在背景之上，不出现白边；资料区头像为 80px 圆形，查看资料按钮为 26px 高胶囊、纯黑底 + 白描边 + 白字，压在头像底部边框上并与头像水平居中。所有主按钮（微信一键登录、确认并登录、查看资料）统一为纯黑底 + 白描边 + 白字，不用灰色底或透明底。</p>
+          </div>
+
+          <div class="mt-5">
+            <div class="section-title mb-2">页面用途</div>
+            <ul class="space-y-2 text-xs leading-relaxed text-ink-600"><li class="flex gap-2"><span class="font-medium text-ink-700">1.</span>授权选择：微信一键登录与手机号登录两个入口</li>
+              <li class="flex gap-2"><span class="font-medium text-ink-700">2.</span>微信登录协议确认：弹窗确认，确认后自动勾选并调用微信登录</li>
+              <li class="flex gap-2"><span class="font-medium text-ink-700">3.</span>手机号登录协议确认：确认后自动勾选并进入手机号登录</li>
+              <li class="flex gap-2"><span class="font-medium text-ink-700">4.</span>手机号验证码登录：手机号加短信验证码</li>
+              <li class="flex gap-2"><span class="font-medium text-ink-700">5.</span>发送验证码前协议确认：确认后自动勾选并发送验证码</li>
+              <li class="flex gap-2"><span class="font-medium text-ink-700">6.</span>验证码已发送：协议已自动勾选，按钮进入倒计时</li>
+              <li class="flex gap-2"><span class="font-medium text-ink-700">7.</span>验证码错误或过期：校验失败保留手机号</li>
+              <li class="flex gap-2"><span class="font-medium text-ink-700">8.</span>登录成功后：进入「我的」页面</li>
+              </ul>
+          </div>
+
+          <div class="mt-5">
+            <div class="section-title mb-2">操作权限</div>
+            <p class="text-xs leading-relaxed text-ink-600">登录页对所有人开放。登录成功后能看到哪些功能入口，由当前用户身份决定。</p>
+          </div>
+
+          <div class="mt-5">
+            <div class="section-title mb-2">验收标准</div>
+            <ul class="space-y-2 text-xs leading-relaxed text-ink-600">
+              <li class="flex gap-2"><i class="ph ph-check text-ink-500 mt-0.5"></i>未勾选协议时点击微信登录，提示先同意协议且不发起授权</li>
+              <li class="flex gap-2"><i class="ph ph-check text-ink-500 mt-0.5"></i>手机号与验证码都填写后才能提交登录</li>
+              <li class="flex gap-2"><i class="ph ph-check text-ink-500 mt-0.5"></i>未注册手机号验证码通过后自动注册</li>
+              <li class="flex gap-2"><i class="ph ph-check text-ink-500 mt-0.5"></i>验证码错误或过期时提示重新获取，手机号保留、验证码清空</li>
+              <li class="flex gap-2"><i class="ph ph-check text-ink-500 mt-0.5"></i>登录成功后进入「我的」页面，展示用户资料（不含积分与会员等级）并加载可用功能入口</li>
+              <li class="flex gap-2"><i class="ph ph-check text-ink-500 mt-0.5"></i>底部入口为首页、预约、商城、消息、我的，当前所在页高亮</li>
+            </ul>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</body>
+
+</html>

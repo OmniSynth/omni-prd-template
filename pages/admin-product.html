@@ -1,0 +1,1073 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="wireframe">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>商品管理原型</title>
+  <link rel="stylesheet" href="/assets/app.css" />
+  <link rel="stylesheet" href="./wireframe.css" />
+  <link rel="stylesheet" href="./axure-grid.css" />
+  <link rel="stylesheet" href="./scenario.css" />
+  <link rel="stylesheet" href="/vendor/phosphor/src/regular/style.css" />
+</head>
+
+<body>
+  <div class="canvas" style="width:100%;box-shadow:none">
+    <div class="flex min-h-screen">
+
+      <main class="min-w-0 flex-1 axure-canvas">
+        <div class="scenario-stack">
+
+<!-- ============ 场景 1：商品列表 ============ -->
+          <section class="scenario-sheet">
+            <div class="scenario-caption">
+              <span class="scene-no">场景 1</span>
+              <span>商品列表</span>
+              <span class="scene-desc">完整后台框架 + 查询区 + 商品表格 + 分页</span>
+            </div>
+            <div class="app-shell">
+              <div class="app-header">
+                <div class="flex items-center gap-2 text-xs"><img src="/assets/icons/favicon-32x32.png" alt="" width="16" height="16" class="rounded-sm" /><span>OmniSynth</span><span class="text-ink-400">/</span><span class="text-ink-400">交易 / 商品与券 / 商品管理</span></div>
+                <div class="flex items-center gap-3 text-xs"><i class="ph ph-magnifying-glass"></i><i class="ph ph-bell"></i><span>管理员</span></div>
+              </div>
+              <div class="app-body">
+                <aside class="app-sidebar">
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-chart-bar"></i>概览</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1 active"><span class="flex items-center gap-2"><i class="ph ph-shopping-cart"></i>交易</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                  <div class="app-menu-l2 active"><span>商品与券</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                  <div class="app-menu-l3">商品分类</div>
+                  <div class="app-menu-l3 active">商品管理</div>
+                  <div class="app-menu-l3">券类型管理</div>
+                  <div class="app-menu-l3">优惠券申领</div>
+                  <div class="app-menu-l3">优惠券列表</div>
+                  <div class="app-menu-l2"><span>订单管理</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l2"><span>预约</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l2"><span>退款</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-users"></i>客户</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-megaphone"></i>营销</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-chart-line"></i>报表</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-gear"></i>设置</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                </aside>
+                <div class="app-content">
+                  <div class="page-tabs">
+                    <div class="page-tab active">产品商品</div>
+                    <div class="page-tab">产品套餐</div>
+                    <div class="page-tab">课程商品</div>
+                  </div>
+                  <div class="page-toolbar">
+                    <div class="field w-36"><span class="text-ink-400">商品名称</span></div>
+                    <div class="field w-28 flex items-center justify-between"><span class="text-ink-400">类型</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                    <div class="field w-28 flex items-center justify-between"><span class="text-ink-400">状态</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                    <div class="field w-32 flex items-center justify-between"><span class="text-ink-400">适用门店</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                    <button class="btn-primary"><i class="ph ph-magnifying-glass"></i>查询</button>
+                    <button class="btn-secondary">重置</button>
+                    <div class="ml-auto flex gap-2">
+                      <button class="btn-secondary"><i class="ph ph-export"></i>导出</button>
+                      <button class="btn-primary"><i class="ph ph-plus"></i>新增商品</button>
+                    </div>
+                  </div>
+                  <div class="page-table-wrap" style="overflow-x:auto">
+                      <table class="data-table" style="min-width:1010px">
+                      <thead><tr>
+                        <th style="width:36px"><input type="checkbox" /></th>
+                        <th style="width:48px">封面</th><th style="width:150px">名称</th><th style="width:76px">一级分类</th><th style="width:76px">二级分类</th><th style="width:76px">三级分类</th><th style="width:70px">规格</th><th style="width:52px">类型</th><th style="width:80px">售价</th><th style="width:52px">状态</th><th style="width:100px">适用门店</th><th style="width:106px">更新时间</th><th style="width:96px">操作</th>
+                      </tr></thead>
+                      <tbody>
+                        <tr><td><input type="checkbox" /></td><td><span class="flex h-9 w-9 items-center justify-center rounded border border-ink-300 bg-ink-100"><i class="ph ph-image text-ink-400"></i></span></td><td>保湿精华套装</td><td>护肤</td><td>面部护理</td><td>精华</td><td>毫升 50</td><td>产品</td><td>¥1,280.00</td><td>上架</td><td>全部门店</td><td>2023-12-01 10:24</td><td class="leading-relaxed text-brand-600">编辑　下架<br />复制</td></tr>
+                                                <tr><td><input type="checkbox" /></td><td><span class="flex h-9 w-9 items-center justify-center rounded border border-ink-300 bg-ink-100"><i class="ph ph-image text-ink-400"></i></span></td><td>口红礼盒</td><td>彩妆</td><td>唇部</td><td>口红</td><td>克 100</td><td>产品</td><td>¥520.00</td><td>下架</td><td>全部门店</td><td>2023-11-28 16:08</td><td class="leading-relaxed text-brand-600">编辑　上架<br />复制</td></tr>
+                                              </tbody>
+                    </table>
+                  </div>
+                  <div class="page-pager"><span>共 2 条</span><span>每页 20 条</span><span class="pager-link disabled">‹ 上一页</span><span class="pager-page">1</span><span class="pager-link">下一页 ›</span></div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- ============ 场景 2：新增产品商品 ============ -->
+          <section class="scenario-sheet">
+            <div class="scenario-caption">
+              <span class="scene-no">场景 2</span>
+              <span>新增产品商品</span>
+              <span class="scene-desc">产品类型不显示课时设置</span>
+            </div>
+            <div class="app-shell">
+              <div class="app-header">
+                <div class="flex items-center gap-2 text-xs"><img src="/assets/icons/favicon-32x32.png" alt="" width="16" height="16" class="rounded-sm" /><span>OmniSynth</span><span class="text-ink-400">/</span><span class="text-ink-400">交易 / 商品与券 / 商品管理</span></div>
+                <div class="flex items-center gap-3 text-xs"><i class="ph ph-magnifying-glass"></i><i class="ph ph-bell"></i><span>管理员</span></div>
+              </div>
+              <div class="app-body">
+                <aside class="app-sidebar">
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-chart-bar"></i>概览</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1 active"><span class="flex items-center gap-2"><i class="ph ph-shopping-cart"></i>交易</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                  <div class="app-menu-l2 active"><span>商品与券</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                  <div class="app-menu-l3">商品分类</div>
+                  <div class="app-menu-l3 active">商品管理</div>
+                  <div class="app-menu-l3">券类型管理</div>
+                  <div class="app-menu-l3">优惠券申领</div>
+                  <div class="app-menu-l3">优惠券列表</div>
+                  <div class="app-menu-l2"><span>订单管理</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l2"><span>预约</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l2"><span>退款</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-users"></i>客户</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-megaphone"></i>营销</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-chart-line"></i>报表</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-gear"></i>设置</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                </aside>
+                <div class="app-content">
+                  <div class="page-tabs">
+                    <div class="page-tab active">产品商品</div>
+                    <div class="page-tab">产品套餐</div>
+                    <div class="page-tab">课程商品</div>
+                  </div>
+                  <div class="page-toolbar">
+                    <div class="field w-36"><span class="text-ink-400">商品名称</span></div>
+                    <button class="btn-primary"><i class="ph ph-magnifying-glass"></i>查询</button>
+                    <div class="ml-auto flex gap-2"><button class="btn-primary"><i class="ph ph-plus"></i>新增商品</button></div>
+                  </div>
+                  <div class="page-table-wrap">
+                    <table class="data-table">
+                      <thead><tr><th style="width:36px"><input type="checkbox" /></th><th>名称</th><th style="width:52px">类型</th><th style="width:52px">状态</th><th style="width:110px">更新时间</th><th style="width:96px">操作</th></tr></thead>
+                      <tbody>
+                        <tr><td><input type="checkbox" /></td><td>保湿精华套装</td><td>产品</td><td>上架</td><td>2023-12-01 10:24</td><td class="leading-relaxed text-brand-600">编辑　下架<br />复制</td></tr>
+                        <tr><td><input type="checkbox" /></td><td>日常妆容课</td><td>课程</td><td>上架</td><td>2023-11-30 09:15</td><td class="leading-relaxed text-brand-600">编辑　下架<br />复制</td></tr>
+                        <tr><td><input type="checkbox" /></td><td>口红礼盒</td><td>产品</td><td>下架</td><td>2023-11-28 16:08</td><td class="leading-relaxed text-brand-600">编辑　上架<br />复制</td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="drawer-full-overlay">
+              <div class="drawer-full-panel">
+                <div class="flex items-center gap-3 border-b border-ink-200 px-5 py-3">
+                  <i class="ph ph-arrow-left text-ink-600"></i>
+                  <span class="text-sm font-semibold">新增商品</span>
+                  <span class="text-[11px] text-ink-500">保存后默认为草稿，需要手动上架</span>
+                  <i class="ph ph-x ml-auto text-ink-400"></i>
+                </div>
+                <div class="flex-1 overflow-y-auto p-5">
+                  <div class="text-xs font-semibold text-ink-700">基本信息</div>
+                  <div class="mt-2 grid grid-cols-2 gap-4">
+                    <div><label class="label mb-1">商品名称 <span class="text-danger">*</span></label><div class="field"><span class="text-ink-400">请输入商品名称</span></div></div>
+                    <div><label class="label mb-1">类型 <span class="text-danger">*</span></label><div class="field flex items-center justify-between"><span>产品</span><i class="ph ph-caret-down text-ink-400"></i></div><p class="mt-1 text-[11px] text-ink-400">创建时选择，编辑时只读</p></div>
+                                          <div class="col-span-2">
+                        <label class="label mb-1">商品分类 <span class="text-danger">*</span></label>
+                      <div class="field flex items-center justify-between"><span class="text-ink-400">请选择三级分类</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                      <div class="mt-1 grid grid-cols-3 overflow-hidden rounded border border-ink-300 bg-white text-xs">
+                        <div class="border-r border-ink-200 py-1">
+                        <div class="bg-ink-50 text-ink-800 px-3 py-1.5">护肤</div>
+                        <div class="text-ink-600 px-3 py-1.5">彩妆</div>
+                        <div class="text-ink-600 px-3 py-1.5">礼盒</div>
+                        </div>
+                        <div class="border-r border-ink-200 py-1">
+                        <div class="bg-ink-50 text-ink-800 px-3 py-1.5">面部护理</div>
+                        <div class="text-ink-600 px-3 py-1.5">清洁</div>
+                        </div>
+                        <div class="py-1">
+                        <div class="text-ink-600 px-3 py-1.5">精华</div>
+                        <div class="text-ink-600 px-3 py-1.5">面霜</div>
+                        </div>
+                      </div>
+                      <p class="mt-1 text-[11px] text-ink-400">三级联动：先选一级、再选二级、最后选三级，<strong>必须选到三级分类</strong>才能保存；仅显示产品类型分类</p>
+                      </div>
+                    <div class="col-span-2">
+                      <label class="label mb-1">封面</label>
+                      <div class="flex items-center gap-4">
+                        <div class="flex h-24 w-40 flex-col items-center justify-center rounded border border-dashed border-ink-400 text-[11px] text-ink-400"><i class="ph ph-image text-2xl"></i><span class="mt-1">上传封面</span></div>
+                        <div class="text-[11px] leading-relaxed text-ink-500"><div>建议 1:1，JPG / PNG</div><div>用于商品列表、商城与小程序</div></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="mt-5 text-xs font-semibold text-ink-700">规格</div>
+                  <div class="mt-2 grid grid-cols-2 gap-4">
+                    <div>
+                      <label class="label mb-1">规格</label>
+                      <div class="field flex items-center justify-between"><span>毫升（ml）</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                      <p class="mt-1 text-[11px] text-ink-400">可选毫升、升、克、千克（ml、L、g、KG）</p>
+                    </div>
+                    <div>
+                      <label class="label mb-1">规格数量</label>
+                      <div class="field">50</div>
+                      <p class="mt-1 text-[11px] text-ink-400">按 50、100、200、250 等档位填写</p>
+                    </div>
+                  </div>
+                  <div class="mt-5 text-xs font-semibold text-ink-700">价格与展示</div>
+                  <div class="mt-2 grid grid-cols-2 gap-4">
+                    <div><label class="label mb-1">售价 <span class="text-danger">*</span></label><div class="field">0.00</div></div>
+                    <div><label class="label mb-1">三方商品ID</label><div class="field"><span class="text-ink-400">多个 ID 用英文逗号分隔</span></div></div>
+                    <div class="col-span-2">
+                      <label class="label mb-1">适用门店</label>
+                      <div class="rounded border border-ink-300">
+                        <div class="flex flex-wrap items-center gap-1.5 border-b border-ink-200 p-2">
+                          <span class="inline-flex items-center gap-1 rounded border border-ink-300 bg-ink-50 px-1.5 py-0.5 text-[11px]">总部旗舰店<i class="ph ph-x text-ink-400"></i></span>
+                          <div class="flex min-w-[130px] flex-1 items-center gap-1 px-1"><i class="ph ph-magnifying-glass text-ink-400"></i><span class="text-[11px] text-ink-400">搜索门店名称或编号</span></div>
+                        </div>
+                        <div class="max-h-32 overflow-y-auto">
+                          <label class="flex items-center gap-2 border-b border-ink-100 px-2 py-1.5 text-xs"><input type="checkbox" checked /><span>总部旗舰店</span></label>
+                          <label class="flex items-center gap-2 px-2 py-1.5 text-xs"><input type="checkbox" /><span>杭州西湖店</span></label>
+                        </div>
+                      </div>
+                      <p class="mt-1 text-[11px] text-ink-400">可多选；<strong>不选表示全部门店通用</strong></p>
+                    </div>
+                  </div>
+                  <p class="mt-4 text-[11px] text-ink-500">创建时间和最后修改时间由系统自动记录</p>
+                  <div class="mt-5 text-xs font-semibold text-ink-700">介绍与详情</div>
+                  <div class="mt-2 grid grid-cols-2 gap-4">
+                    <div class="col-span-2">
+                      <label class="label mb-1">产品简介</label>
+                      <div class="field items-start h-20 py-2"><span class="text-ink-400">请输入产品简介，200 字以内</span></div>
+                    </div>
+                    <div class="col-span-2">
+                      <label class="label mb-1">详情</label>
+                      <div class="rounded border border-ink-300">
+                        <div class="flex items-center gap-3 border-b border-ink-200 px-2 py-1.5 text-xs text-ink-600"><i class="ph ph-text-bolder"></i><i class="ph ph-text-italic"></i><i class="ph ph-text-underline"></i><i class="ph ph-list-bullets"></i><i class="ph ph-link"></i><i class="ph ph-image"></i></div>
+                        <div class="min-h-24 p-2 text-sm text-ink-400">请输入商品详情，支持图文混排</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="flex items-center justify-between border-t border-ink-200 bg-ink-50 px-5 py-3">
+                  <span class="text-[11px] text-ink-500">创建时间和最后修改时间由系统自动记录</span>
+                  <div class="flex gap-2"><button class="btn-secondary">取消</button><button class="btn-primary">保存</button></div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- ============ 场景 3：编辑商品 ============ -->
+          <section class="scenario-sheet">
+            <div class="scenario-caption">
+              <span class="scene-no">场景 3</span>
+              <span>编辑商品</span>
+              <span class="scene-desc">全屏抽屉回显，含时间字段与全部门店配置</span>
+            </div>
+            <div class="app-shell">
+              <div class="app-header">
+                <div class="flex items-center gap-2 text-xs"><img src="/assets/icons/favicon-32x32.png" alt="" width="16" height="16" class="rounded-sm" /><span>OmniSynth</span><span class="text-ink-400">/</span><span class="text-ink-400">交易 / 商品与券 / 商品管理</span></div>
+                <div class="flex items-center gap-3 text-xs"><i class="ph ph-magnifying-glass"></i><i class="ph ph-bell"></i><span>管理员</span></div>
+              </div>
+              <div class="app-body">
+                <aside class="app-sidebar">
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-chart-bar"></i>概览</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1 active"><span class="flex items-center gap-2"><i class="ph ph-shopping-cart"></i>交易</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                  <div class="app-menu-l2 active"><span>商品与券</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                  <div class="app-menu-l3">商品分类</div>
+                  <div class="app-menu-l3 active">商品管理</div>
+                  <div class="app-menu-l3">券类型管理</div>
+                  <div class="app-menu-l3">优惠券申领</div>
+                  <div class="app-menu-l3">优惠券列表</div>
+                  <div class="app-menu-l2"><span>订单管理</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l2"><span>预约</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l2"><span>退款</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-users"></i>客户</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-megaphone"></i>营销</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-chart-line"></i>报表</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-gear"></i>设置</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                </aside>
+                <div class="app-content">
+                  <div class="page-tabs">
+                    <div class="page-tab active">产品商品</div>
+                    <div class="page-tab">产品套餐</div>
+                    <div class="page-tab">课程商品</div>
+                  </div>
+                  <div class="page-toolbar">
+                    <div class="field w-36"><span class="text-ink-400">商品名称</span></div>
+                    <button class="btn-primary"><i class="ph ph-magnifying-glass"></i>查询</button>
+                    <div class="ml-auto flex gap-2"><button class="btn-primary"><i class="ph ph-plus"></i>新增商品</button></div>
+                  </div>
+                  <div class="page-table-wrap">
+                    <table class="data-table">
+                      <thead><tr><th style="width:36px"><input type="checkbox" /></th><th>名称</th><th style="width:52px">类型</th><th style="width:52px">状态</th><th style="width:110px">更新时间</th><th style="width:96px">操作</th></tr></thead>
+                      <tbody>
+                        <tr><td><input type="checkbox" /></td><td>保湿精华套装</td><td>产品</td><td>上架</td><td>2023-12-01 10:24</td><td class="leading-relaxed text-brand-600">编辑　下架<br />复制</td></tr>
+                        <tr><td><input type="checkbox" /></td><td>日常妆容课</td><td>课程</td><td>上架</td><td>2023-11-30 09:15</td><td class="leading-relaxed text-brand-600">编辑　下架<br />复制</td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="drawer-full-overlay">
+              <div class="drawer-full-panel">
+                <div class="flex items-center gap-3 border-b border-ink-200 px-5 py-3">
+                  <i class="ph ph-arrow-left text-ink-600"></i>
+                  <span class="text-sm font-semibold">编辑商品 · 保湿精华套装</span>
+                  <span class="text-[11px] text-ink-500">创建于 2023-11-01 10:24　·　最后修改 2023-11-24 16:08</span>
+                  <i class="ph ph-x ml-auto text-ink-400"></i>
+                </div>
+                                <div class="flex-1 overflow-y-auto p-5">
+                  <div class="text-xs font-semibold text-ink-700">基本信息</div>
+                  <div class="mt-2 grid grid-cols-2 gap-4">
+                    <div><label class="label mb-1">商品名称 <span class="text-danger">*</span></label><div class="field">保湿精华套装</div></div>
+                    <div><label class="label mb-1">类型 <span class="text-danger">*</span></label><div class="field flex items-center justify-between"><span>产品</span><i class="ph ph-caret-down text-ink-400"></i></div><p class="mt-1 text-[11px] text-ink-400">创建时选择，编辑时只读</p></div>
+                                          <div class="col-span-2">
+                        <label class="label mb-1">商品分类 <span class="text-danger">*</span></label>
+                      <div class="field flex items-center justify-between"><span class="text-ink-800">护肤 / 面部护理 / 精华</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                      <p class="mt-1 text-[11px] text-ink-400">三级联动：先选一级、再选二级、最后选三级，<strong>必须选到三级分类</strong>才能保存；仅显示产品类型分类</p>
+                      </div>
+                    <div class="col-span-2">
+                      <label class="label mb-1">封面</label>
+                      <div class="flex items-center gap-4">
+                        <div class="flex h-24 w-40 flex-col items-center justify-center rounded border border-dashed border-ink-400 text-[11px] text-ink-400"><i class="ph ph-image text-2xl"></i><span class="mt-1">上传封面</span></div>
+                        <div class="text-[11px] leading-relaxed text-ink-500"><div>建议 1:1，JPG / PNG</div><div>用于商品列表、商城与小程序</div></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="mt-5 text-xs font-semibold text-ink-700">规格</div>
+                  <div class="mt-2 grid grid-cols-2 gap-4">
+                    <div>
+                      <label class="label mb-1">规格</label>
+                      <div class="field flex items-center justify-between"><span>毫升（ml）</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                      <p class="mt-1 text-[11px] text-ink-400">可选毫升、升、克、千克（ml、L、g、KG）</p>
+                    </div>
+                    <div>
+                      <label class="label mb-1">规格数量</label>
+                      <div class="field">50</div>
+                      <p class="mt-1 text-[11px] text-ink-400">按 50、100、200、250 等档位填写</p>
+                    </div>
+                  </div>
+                  <div class="mt-5 text-xs font-semibold text-ink-700">价格与展示</div>
+                  <div class="mt-2 grid grid-cols-2 gap-4">
+                    <div><label class="label mb-1">售价 <span class="text-danger">*</span></label><div class="field">1,280.00</div></div>
+                    <div><label class="label mb-1">三方商品ID</label><div class="field"><span class="text-ink-400">多个 ID 用英文逗号分隔</span></div></div>
+                    <div class="col-span-2">
+                      <label class="label mb-1">适用门店</label>
+                      <div class="rounded border border-ink-300">
+                        <div class="flex flex-wrap items-center gap-1.5 border-b border-ink-200 p-2">
+                          <span class="inline-flex items-center gap-1 rounded border border-ink-300 bg-ink-50 px-1.5 py-0.5 text-[11px]">总部旗舰店<i class="ph ph-x text-ink-400"></i></span>
+                          <div class="flex min-w-[130px] flex-1 items-center gap-1 px-1"><i class="ph ph-magnifying-glass text-ink-400"></i><span class="text-[11px] text-ink-400">搜索门店名称或编号</span></div>
+                        </div>
+                        <div class="max-h-32 overflow-y-auto">
+                          <label class="flex items-center gap-2 border-b border-ink-100 px-2 py-1.5 text-xs"><input type="checkbox" checked /><span>总部旗舰店</span></label>
+                          <label class="flex items-center gap-2 px-2 py-1.5 text-xs"><input type="checkbox" /><span>杭州西湖店</span></label>
+                        </div>
+                      </div>
+                      <p class="mt-1 text-[11px] text-ink-400">可多选；<strong>不选表示全部门店通用</strong></p>
+                    </div>
+                  </div>
+                  <p class="mt-4 text-[11px] text-ink-500">创建时间和最后修改时间由系统自动记录</p>
+                  <div class="mt-5 text-xs font-semibold text-ink-700">介绍与详情</div>
+                  <div class="mt-2 grid grid-cols-2 gap-4">
+                    <div class="col-span-2">
+                      <label class="label mb-1">产品简介</label>
+                      <div class="field items-start h-20 py-2"><span class="text-ink-400">请输入产品简介，200 字以内</span></div>
+                    </div>
+                    <div class="col-span-2">
+                      <label class="label mb-1">详情</label>
+                      <div class="rounded border border-ink-300">
+                        <div class="flex items-center gap-3 border-b border-ink-200 px-2 py-1.5 text-xs text-ink-600"><i class="ph ph-text-bolder"></i><i class="ph ph-text-italic"></i><i class="ph ph-text-underline"></i><i class="ph ph-list-bullets"></i><i class="ph ph-link"></i><i class="ph ph-image"></i></div>
+                        <div class="min-h-24 p-2 text-sm text-ink-400">请输入商品详情，支持图文混排</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="flex items-center justify-between border-t border-ink-200 bg-ink-50 px-5 py-3">
+                  <span class="text-[11px] text-ink-500">创建时间 2023-11-01 10:24　·　最后修改 2023-11-24 16:08</span>
+                  <div class="flex gap-2"><button class="btn-secondary">取消</button><button class="btn-primary">保存</button></div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- ============ 场景 4：复制商品 ============ -->
+          <section class="scenario-sheet">
+            <div class="scenario-caption">
+              <span class="scene-no">场景 4</span>
+              <span>复制商品</span>
+              <span class="scene-desc">自动填充被复制商品数据，提交后创建为新商品</span>
+            </div>
+            <div class="app-shell">
+              <div class="app-header">
+                <div class="flex items-center gap-2 text-xs"><img src="/assets/icons/favicon-32x32.png" alt="" width="16" height="16" class="rounded-sm" /><span>OmniSynth</span><span class="text-ink-400">/</span><span class="text-ink-400">交易 / 商品与券 / 商品管理</span></div>
+                <div class="flex items-center gap-3 text-xs"><i class="ph ph-magnifying-glass"></i><i class="ph ph-bell"></i><span>管理员</span></div>
+              </div>
+              <div class="app-body">
+                <aside class="app-sidebar">
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-chart-bar"></i>概览</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1 active"><span class="flex items-center gap-2"><i class="ph ph-shopping-cart"></i>交易</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                  <div class="app-menu-l2 active"><span>商品与券</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                  <div class="app-menu-l3">商品分类</div>
+                  <div class="app-menu-l3 active">商品管理</div>
+                  <div class="app-menu-l3">券类型管理</div>
+                  <div class="app-menu-l3">优惠券申领</div>
+                  <div class="app-menu-l3">优惠券列表</div>
+                  <div class="app-menu-l2"><span>订单管理</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l2"><span>预约</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l2"><span>退款</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-users"></i>客户</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-megaphone"></i>营销</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-chart-line"></i>报表</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-gear"></i>设置</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                </aside>
+                <div class="app-content">
+                  <div class="page-tabs">
+                    <div class="page-tab active">产品商品</div>
+                    <div class="page-tab">产品套餐</div>
+                    <div class="page-tab">课程商品</div>
+                  </div>
+                  <div class="page-toolbar">
+                    <div class="field w-36"><span class="text-ink-400">商品名称</span></div>
+                    <button class="btn-primary"><i class="ph ph-magnifying-glass"></i>查询</button>
+                    <div class="ml-auto flex gap-2"><button class="btn-primary"><i class="ph ph-plus"></i>新增商品</button></div>
+                  </div>
+                  <div class="page-table-wrap">
+                    <table class="data-table">
+                      <thead><tr><th style="width:36px"><input type="checkbox" /></th><th>名称</th><th style="width:52px">类型</th><th style="width:52px">状态</th><th style="width:110px">更新时间</th><th style="width:96px">操作</th></tr></thead>
+                      <tbody>
+                        <tr><td><input type="checkbox" /></td><td>保湿精华套装</td><td>产品</td><td>上架</td><td>2023-12-01 10:24</td><td class="leading-relaxed text-brand-600">编辑　下架<br />复制</td></tr>
+                        <tr><td><input type="checkbox" /></td><td>日常妆容课</td><td>课程</td><td>上架</td><td>2023-11-30 09:15</td><td class="leading-relaxed text-brand-600">编辑　下架<br />复制</td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="drawer-full-overlay">
+              <div class="drawer-full-panel">
+                <div class="flex items-center gap-3 border-b border-ink-200 px-5 py-3">
+                  <i class="ph ph-arrow-left text-ink-600"></i>
+                  <span class="text-sm font-semibold">复制商品</span>
+                  <span class="text-[11px] text-ink-500">已带入「保湿精华套装」的全部配置</span>
+                  <i class="ph ph-x ml-auto text-ink-400"></i>
+                </div>
+                                <div class="flex-1 overflow-y-auto p-5">
+                  <div class="text-xs font-semibold text-ink-700">基本信息</div>
+                  <div class="mt-2 grid grid-cols-2 gap-4">
+                    <div><label class="label mb-1">商品名称 <span class="text-danger">*</span></label><div class="field">保湿精华套装</div></div>
+                    <div><label class="label mb-1">类型 <span class="text-danger">*</span></label><div class="field flex items-center justify-between"><span>产品</span><i class="ph ph-caret-down text-ink-400"></i></div><p class="mt-1 text-[11px] text-ink-400">创建时选择，编辑时只读</p></div>
+                                          <div class="col-span-2">
+                        <label class="label mb-1">商品分类 <span class="text-danger">*</span></label>
+                      <div class="field flex items-center justify-between"><span class="text-ink-800">护肤 / 面部护理 / 精华</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                      <p class="mt-1 text-[11px] text-ink-400">三级联动：先选一级、再选二级、最后选三级，<strong>必须选到三级分类</strong>才能保存；仅显示产品类型分类</p>
+                      </div>
+                    <div class="col-span-2">
+                      <label class="label mb-1">封面</label>
+                      <div class="flex items-center gap-4">
+                        <div class="flex h-24 w-40 flex-col items-center justify-center rounded border border-dashed border-ink-400 text-[11px] text-ink-400"><i class="ph ph-image text-2xl"></i><span class="mt-1">上传封面</span></div>
+                        <div class="text-[11px] leading-relaxed text-ink-500"><div>建议 1:1，JPG / PNG</div><div>用于商品列表、商城与小程序</div></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="mt-5 text-xs font-semibold text-ink-700">规格</div>
+                  <div class="mt-2 grid grid-cols-2 gap-4">
+                    <div>
+                      <label class="label mb-1">规格</label>
+                      <div class="field flex items-center justify-between"><span>毫升（ml）</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                      <p class="mt-1 text-[11px] text-ink-400">可选毫升、升、克、千克（ml、L、g、KG）</p>
+                    </div>
+                    <div>
+                      <label class="label mb-1">规格数量</label>
+                      <div class="field">50</div>
+                      <p class="mt-1 text-[11px] text-ink-400">按 50、100、200、250 等档位填写</p>
+                    </div>
+                  </div>
+                  <div class="mt-5 text-xs font-semibold text-ink-700">价格与展示</div>
+                  <div class="mt-2 grid grid-cols-2 gap-4">
+                    <div><label class="label mb-1">售价 <span class="text-danger">*</span></label><div class="field">1,280.00</div></div>
+                    <div><label class="label mb-1">三方商品ID</label><div class="field"><span class="text-ink-400">多个 ID 用英文逗号分隔</span></div></div>
+                    <div class="col-span-2">
+                      <label class="label mb-1">适用门店</label>
+                      <div class="rounded border border-ink-300">
+                        <div class="flex flex-wrap items-center gap-1.5 border-b border-ink-200 p-2">
+                          <span class="inline-flex items-center gap-1 rounded border border-ink-300 bg-ink-50 px-1.5 py-0.5 text-[11px]">总部旗舰店<i class="ph ph-x text-ink-400"></i></span>
+                          <div class="flex min-w-[130px] flex-1 items-center gap-1 px-1"><i class="ph ph-magnifying-glass text-ink-400"></i><span class="text-[11px] text-ink-400">搜索门店名称或编号</span></div>
+                        </div>
+                        <div class="max-h-32 overflow-y-auto">
+                          <label class="flex items-center gap-2 border-b border-ink-100 px-2 py-1.5 text-xs"><input type="checkbox" checked /><span>总部旗舰店</span></label>
+                          <label class="flex items-center gap-2 px-2 py-1.5 text-xs"><input type="checkbox" /><span>杭州西湖店</span></label>
+                        </div>
+                      </div>
+                      <p class="mt-1 text-[11px] text-ink-400">可多选；<strong>不选表示全部门店通用</strong></p>
+                    </div>
+                  </div>
+                  <p class="mt-4 text-[11px] text-ink-500">创建时间和最后修改时间由系统自动记录</p>
+                  <div class="mt-5 text-xs font-semibold text-ink-700">介绍与详情</div>
+                  <div class="mt-2 grid grid-cols-2 gap-4">
+                    <div class="col-span-2">
+                      <label class="label mb-1">产品简介</label>
+                      <div class="field items-start h-20 py-2"><span class="text-ink-400">请输入产品简介，200 字以内</span></div>
+                    </div>
+                    <div class="col-span-2">
+                      <label class="label mb-1">详情</label>
+                      <div class="rounded border border-ink-300">
+                        <div class="flex items-center gap-3 border-b border-ink-200 px-2 py-1.5 text-xs text-ink-600"><i class="ph ph-text-bolder"></i><i class="ph ph-text-italic"></i><i class="ph ph-text-underline"></i><i class="ph ph-list-bullets"></i><i class="ph ph-link"></i><i class="ph ph-image"></i></div>
+                        <div class="min-h-24 p-2 text-sm text-ink-400">请输入商品详情，支持图文混排</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="flex items-center justify-between border-t border-ink-200 bg-ink-50 px-5 py-3">
+                  <span class="text-[11px] text-ink-500">提交后新建商品，原商品「保湿精华套装」不受影响</span>
+                  <div class="flex gap-2"><button class="btn-secondary">取消</button><button class="btn-primary">保存为新商品</button></div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- ============ 场景 5：上下架确认 ============ -->
+          <section class="scenario-sheet">
+            <div class="scenario-caption">
+              <span class="scene-no">场景 5</span>
+              <span>下架确认</span>
+              <span class="scene-desc">上下架影响前端可购状态，二次确认</span>
+            </div>
+            <div class="app-shell">
+              <div class="app-header">
+                <div class="flex items-center gap-2 text-xs"><img src="/assets/icons/favicon-32x32.png" alt="" width="16" height="16" class="rounded-sm" /><span>OmniSynth</span><span class="text-ink-400">/</span><span class="text-ink-400">交易 / 商品与券 / 商品管理</span></div>
+                <div class="flex items-center gap-3 text-xs"><i class="ph ph-magnifying-glass"></i><i class="ph ph-bell"></i><span>管理员</span></div>
+              </div>
+              <div class="app-body">
+                <aside class="app-sidebar">
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-chart-bar"></i>概览</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1 active"><span class="flex items-center gap-2"><i class="ph ph-shopping-cart"></i>交易</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                  <div class="app-menu-l2 active"><span>商品与券</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                  <div class="app-menu-l3">商品分类</div>
+                  <div class="app-menu-l3 active">商品管理</div>
+                  <div class="app-menu-l3">券类型管理</div>
+                  <div class="app-menu-l3">优惠券申领</div>
+                  <div class="app-menu-l3">优惠券列表</div>
+                  <div class="app-menu-l2"><span>订单管理</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l2"><span>预约</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l2"><span>退款</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-users"></i>客户</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-megaphone"></i>营销</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-chart-line"></i>报表</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-gear"></i>设置</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                </aside>
+                <div class="app-content">
+                  <div class="page-tabs">
+                    <div class="page-tab active">产品商品</div>
+                    <div class="page-tab">产品套餐</div>
+                    <div class="page-tab">课程商品</div>
+                  </div>
+                  <div class="page-toolbar">
+                    <div class="field w-36"><span class="text-ink-400">商品名称</span></div>
+                    <button class="btn-primary"><i class="ph ph-magnifying-glass"></i>查询</button>
+                  </div>
+                  <div class="page-table-wrap">
+                    <table class="data-table">
+                      <thead><tr><th style="width:36px"><input type="checkbox" /></th><th>名称</th><th style="width:52px">类型</th><th style="width:52px">状态</th><th style="width:110px">更新时间</th><th style="width:96px">操作</th></tr></thead>
+                      <tbody>
+                        <tr><td><input type="checkbox" /></td><td>保湿精华套装</td><td>产品</td><td>上架</td><td>2023-12-01 10:24</td><td class="leading-relaxed text-brand-600">编辑　下架<br />复制</td></tr>
+                        <tr><td><input type="checkbox" /></td><td>日常妆容课</td><td>课程</td><td>上架</td><td>2023-11-30 09:15</td><td class="leading-relaxed text-brand-600">编辑　下架<br />复制</td></tr>
+                        <tr><td><input type="checkbox" /></td><td>口红礼盒</td><td>产品</td><td>下架</td><td>2023-11-28 16:08</td><td class="leading-relaxed text-brand-600">编辑　上架<br />复制</td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="modal-overlay">
+              <div class="modal-dialog small">
+                <div class="p-5">
+                  <div class="flex items-center gap-2">
+                    <span class="flex h-8 w-8 items-center justify-center rounded-full border border-ink-400"><i class="ph ph-pause-circle text-base"></i></span>
+                    <h3 class="text-sm font-semibold">确认下架商品「保湿精华套装」？</h3>
+                  </div>
+                  <p class="mt-2 text-xs leading-relaxed text-ink-600">下架后该商品在商城和小程序中不可购买，已产生的订单不受影响，可随时重新上架。</p>
+                </div>
+                <div class="modal-footer"><button class="btn-secondary">取消</button><button class="btn-primary">确认下架</button></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- ============ 场景 6：产品套餐列表 ============ -->
+          <section class="scenario-sheet">
+            <div class="scenario-caption">
+              <span class="scene-no">场景 6</span>
+              <span>产品套餐列表</span>
+              <span class="scene-desc">完整后台框架 + 三类页签 + 套餐列表</span>
+            </div>
+            <div class="app-shell">
+              <div class="app-header">
+                <div class="flex items-center gap-2 text-xs"><img src="/assets/icons/favicon-32x32.png" alt="" width="16" height="16" class="rounded-sm" /><span>OmniSynth</span><span class="text-ink-400">/</span><span class="text-ink-400">交易 / 商品与券 / 商品管理</span></div>
+                <div class="flex items-center gap-3 text-xs"><i class="ph ph-magnifying-glass"></i><i class="ph ph-bell"></i><span>管理员</span></div>
+              </div>
+              <div class="app-body">
+                <aside class="app-sidebar">
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-chart-bar"></i>概览</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1 active"><span class="flex items-center gap-2"><i class="ph ph-shopping-cart"></i>交易</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                  <div class="app-menu-l2 active"><span>商品与券</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                  <div class="app-menu-l3">商品分类</div>
+                  <div class="app-menu-l3 active">商品管理</div>
+                  <div class="app-menu-l3">券类型管理</div>
+                  <div class="app-menu-l3">优惠券申领</div>
+                  <div class="app-menu-l3">优惠券列表</div>
+                  <div class="app-menu-l2"><span>订单管理</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l2"><span>预约</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l2"><span>退款</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-users"></i>客户</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-megaphone"></i>营销</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-chart-line"></i>报表</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-gear"></i>设置</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                </aside>
+                <div class="app-content">
+                  <div class="page-tabs">
+                    <div class="page-tab">产品商品</div>
+                    <div class="page-tab active">产品套餐</div>
+                    <div class="page-tab">课程商品</div>
+                  </div>
+                  <div class="page-toolbar">
+                    <div class="field w-36"><span class="text-ink-400">套餐名称</span></div>
+                    <div class="field w-28 flex items-center justify-between"><span class="text-ink-400">状态</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                    <div class="field w-32 flex items-center justify-between"><span class="text-ink-400">适用门店</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                    <button class="btn-primary"><i class="ph ph-magnifying-glass"></i>查询</button>
+                    <button class="btn-secondary">重置</button>
+                    <div class="ml-auto flex gap-2"><button class="btn-secondary"><i class="ph ph-export"></i>导出</button><button class="btn-primary"><i class="ph ph-plus"></i>新增套餐</button></div>
+                  </div>
+                  <div class="page-table-wrap" style="overflow-x:auto">
+                      <table class="data-table" style="min-width:1010px">
+                      <thead><tr>
+                        <th style="width:48px">封面</th><th style="width:170px">套餐名称</th><th style="width:76px">一级分类</th><th style="width:76px">二级分类</th><th style="width:76px">三级分类</th><th style="width:170px">打包商品</th><th style="width:72px">商品件数</th><th style="width:88px">套餐售价</th><th style="width:52px">状态</th><th style="width:100px">适用门店</th><th style="width:106px">更新时间</th><th style="width:120px">操作</th>
+                      </tr></thead>
+                      <tbody>
+                        <tr><td><span class="flex h-9 w-9 items-center justify-center rounded border border-ink-300 bg-ink-100"><i class="ph ph-image text-ink-400"></i></span></td><td>妆容入门组合</td><td>彩妆</td><td>眼妆</td><td>眼影</td><td>保湿精华套装*1;口红礼盒*1</td><td>2 件</td><td>¥1,800.00</td><td>上架</td><td>全部门店</td><td>2023-12-01 10:24</td><td class="leading-relaxed text-brand-600">编辑　下架</td></tr>
+                        <tr><td><span class="flex h-9 w-9 items-center justify-center rounded border border-ink-300 bg-ink-100"><i class="ph ph-image text-ink-400"></i></span></td><td>约会妆套装</td><td>彩妆</td><td>唇部</td><td>口红</td><td>粉底液套装*1;眼影彩妆*1</td><td>2 件</td><td>¥980.00</td><td>草稿</td><td>总部旗舰店 等 2 家</td><td>2023-11-26 15:40</td><td class="leading-relaxed text-brand-600">编辑　上架</td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+                  <div class="page-pager"><span>共 2 条</span><span>每页 20 条</span><span class="pager-link disabled">‹ 上一页</span><span class="pager-page">1</span><span class="pager-link">下一页 ›</span></div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- ============ 场景 7：新增产品套餐 ============ -->
+          <section class="scenario-sheet">
+            <div class="scenario-caption">
+              <span class="scene-no">场景 7</span>
+              <span>新增产品套餐</span>
+              <span class="scene-desc">复制列表页 + 全屏抽屉，设置打包商品数量与单价，套餐售价自动汇总</span>
+            </div>
+            <div class="app-shell">
+              <div class="app-header">
+                <div class="flex items-center gap-2 text-xs"><img src="/assets/icons/favicon-32x32.png" alt="" width="16" height="16" class="rounded-sm" /><span>OmniSynth</span><span class="text-ink-400">/</span><span class="text-ink-400">交易 / 商品与券 / 商品管理</span></div>
+                <div class="flex items-center gap-3 text-xs"><i class="ph ph-magnifying-glass"></i><i class="ph ph-bell"></i><span>管理员</span></div>
+              </div>
+              <div class="app-body">
+                <aside class="app-sidebar">
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-chart-bar"></i>概览</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1 active"><span class="flex items-center gap-2"><i class="ph ph-shopping-cart"></i>交易</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                  <div class="app-menu-l2 active"><span>商品与券</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                  <div class="app-menu-l3">商品分类</div>
+                  <div class="app-menu-l3 active">商品管理</div>
+                  <div class="app-menu-l3">券类型管理</div>
+                  <div class="app-menu-l3">优惠券申领</div>
+                  <div class="app-menu-l3">优惠券列表</div>
+                  <div class="app-menu-l2"><span>订单管理</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l2"><span>预约</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l2"><span>退款</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-users"></i>客户</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-megaphone"></i>营销</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-chart-line"></i>报表</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-gear"></i>设置</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                </aside>
+                <div class="app-content">
+                  <div class="page-tabs">
+                    <div class="page-tab">产品商品</div>
+                    <div class="page-tab active">产品套餐</div>
+                    <div class="page-tab">课程商品</div>
+                  </div>
+                  <div class="page-toolbar">
+                    <div class="field w-36"><span class="text-ink-400">套餐名称</span></div>
+                    <div class="field w-28 flex items-center justify-between"><span class="text-ink-400">状态</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                    <div class="field w-32 flex items-center justify-between"><span class="text-ink-400">适用门店</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                    <button class="btn-primary"><i class="ph ph-magnifying-glass"></i>查询</button>
+                    <button class="btn-secondary">重置</button>
+                    <div class="ml-auto flex gap-2"><button class="btn-secondary"><i class="ph ph-export"></i>导出</button><button class="btn-primary"><i class="ph ph-plus"></i>新增套餐</button></div>
+                  </div>
+                  <div class="page-table-wrap" style="overflow-x:auto">
+                      <table class="data-table" style="min-width:1010px">
+                      <thead><tr>
+                        <th style="width:48px">封面</th><th style="width:170px">套餐名称</th><th style="width:76px">一级分类</th><th style="width:76px">二级分类</th><th style="width:76px">三级分类</th><th style="width:170px">打包商品</th><th style="width:72px">商品件数</th><th style="width:88px">套餐售价</th><th style="width:52px">状态</th><th style="width:100px">适用门店</th><th style="width:106px">更新时间</th><th style="width:120px">操作</th>
+                      </tr></thead>
+                      <tbody>
+                        <tr><td><span class="flex h-9 w-9 items-center justify-center rounded border border-ink-300 bg-ink-100"><i class="ph ph-image text-ink-400"></i></span></td><td>妆容入门组合</td><td>彩妆</td><td>眼妆</td><td>眼影</td><td>保湿精华套装*1;口红礼盒*1</td><td>2 件</td><td>¥1,800.00</td><td>上架</td><td>全部门店</td><td>2023-12-01 10:24</td><td class="leading-relaxed text-brand-600">编辑　下架</td></tr>
+                        <tr><td><span class="flex h-9 w-9 items-center justify-center rounded border border-ink-300 bg-ink-100"><i class="ph ph-image text-ink-400"></i></span></td><td>约会妆套装</td><td>彩妆</td><td>唇部</td><td>口红</td><td>粉底液套装*1;眼影彩妆*1</td><td>2 件</td><td>¥980.00</td><td>草稿</td><td>总部旗舰店 等 2 家</td><td>2023-11-26 15:40</td><td class="leading-relaxed text-brand-600">编辑　上架</td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+                  <div class="page-pager"><span>共 2 条</span><span>每页 20 条</span><span class="pager-link disabled">‹ 上一页</span><span class="pager-page">1</span><span class="pager-link">下一页 ›</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="drawer-full-overlay">
+              <div class="drawer-full-panel">
+                <div class="flex items-center gap-3 border-b border-ink-200 px-5 py-3">
+                  <i class="ph ph-arrow-left text-ink-600"></i>
+                  <span class="text-sm font-semibold">新增产品套餐</span>
+                  <i class="ph ph-x ml-auto text-ink-400"></i>
+                </div>
+                <div class="flex-1 p-5">
+                  <div class="mx-auto max-w-4xl space-y-6">
+                    <section>
+                      <div class="mb-3 flex items-center gap-2 text-sm font-semibold text-ink-900"><span class="h-3.5 w-0.5 bg-ink-800"></span>套餐信息</div>
+                      <div class="grid grid-cols-2 gap-4">
+                        <div><label class="label mb-1">套餐名称 <span class="text-danger">*</span></label><div class="field"><span class="text-ink-400">请输入套餐名称</span></div></div>
+                        <div><label class="label mb-1">套餐封面</label><div class="flex h-9 items-center gap-3"><span class="flex h-9 w-12 items-center justify-center rounded border border-dashed border-ink-400 text-[11px] text-ink-400"><i class="ph ph-image"></i></span><span class="text-[11px] text-ink-500">上传图片，建议 1:1</span></div></div>
+                                                  <div class="col-span-2">
+                            <label class="label mb-1">商品分类 <span class="text-danger">*</span></label>
+                          <div class="field flex items-center justify-between"><span class="text-ink-400">请选择三级分类</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                          <p class="mt-1 text-[11px] text-ink-400">三级联动：先选一级、再选二级、最后选三级，<strong>必须选到三级分类</strong>；产品套餐只使用产品类型分类</p>
+                          </div>
+                      </div>
+                    </section>
+                    <section>
+                      <div class="mb-3 flex items-center gap-2 text-sm font-semibold text-ink-900"><span class="h-3.5 w-0.5 bg-ink-800"></span>打包商品</div>
+                      <div class="mb-3 flex justify-end text-xs"><button class="btn-secondary"><i class="ph ph-plus"></i>添加商品</button></div>
+                      <table class="data-table">
+                        <thead><tr><th style="width:36%">商品名称</th><th style="width:12%">原售价</th><th style="width:14%">商品数量</th><th style="width:16%">单价</th><th style="width:12%">小计</th><th style="width:10%">操作</th></tr></thead>
+                        <tbody>
+                          <tr><td>保湿精华套装</td><td><span class="text-ink-400 line-through">1,680.00</span></td><td><div class="field field-sm w-20">1</div></td><td><div class="field field-sm">1,280.00</div></td><td>1,280.00</td><td class="text-brand-600">移除</td></tr>
+                          <tr><td>口红礼盒</td><td><span class="text-ink-400 line-through">680.00</span></td><td><div class="field field-sm w-20">2</div></td><td><div class="field field-sm">520.00</div></td><td>1,040.00</td><td class="text-brand-600">移除</td></tr>
+                        </tbody>
+                      </table>
+                      <p class="mt-2 text-[11px] text-ink-500">原售价从产品商品带出，仅展示不可修改；商品数量与单价可分别设置，小计为商品数量 × 单价，套餐售价为各件小计之和、自动计算不可修改；仅选择产品商品打包。</p>
+                    </section>
+                    <section>
+                      <div class="mb-3 flex items-center gap-2 text-sm font-semibold text-ink-900"><span class="h-3.5 w-0.5 bg-ink-800"></span>销售信息</div>
+                      <div class="grid grid-cols-2 gap-4">
+                        <div>
+                          <label class="label mb-1">套餐售价</label>
+                          <div class="field flex items-center justify-between bg-ink-50">
+                            <span class="font-medium text-ink-900">¥2,320.00</span><i class="ph ph-lock-simple text-ink-400"></i>
+                          </div>
+                          <p class="mt-1 text-[11px] text-ink-400"><i class="ph ph-info"></i> 由打包商品「单价 × 商品数量」自动汇总，不可修改</p>
+                        </div>
+                        <div><label class="label mb-1">适用门店</label><div class="field flex items-center justify-between"><span class="text-ink-400">不填 = 全部门店通用</span><i class="ph ph-caret-down text-ink-400"></i></div></div>
+                      </div>
+                    </section>
+                    <section>
+                      <div class="mb-3 flex items-center gap-2 text-sm font-semibold text-ink-900"><span class="h-3.5 w-0.5 bg-ink-800"></span>介绍与详情</div>
+                      <div class="grid grid-cols-2 gap-4">
+                        <div class="col-span-2">
+                          <label class="label mb-1">产品简介</label>
+                          <div class="field items-start h-20 py-2"><span class="text-ink-400">请输入产品简介，200 字以内</span></div>
+                        </div>
+                        <div class="col-span-2">
+                          <label class="label mb-1">详情</label>
+                          <div class="rounded border border-ink-300">
+                            <div class="flex items-center gap-3 border-b border-ink-200 px-2 py-1.5 text-xs text-ink-600"><i class="ph ph-text-bolder"></i><i class="ph ph-text-italic"></i><i class="ph ph-text-underline"></i><i class="ph ph-list-bullets"></i><i class="ph ph-link"></i><i class="ph ph-image"></i></div>
+                            <div class="min-h-24 p-2 text-sm text-ink-400">请输入商品详情，支持图文混排</div>
+                          </div>
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </div>
+                <div class="drawer-footer"><button class="btn-secondary">取消</button><button class="btn-primary">保存套餐</button></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- ============ 场景 8：课程商品列表 ============ -->
+          <section class="scenario-sheet">
+            <div class="scenario-caption">
+              <span class="scene-no">场景 8</span>
+              <span>课程商品列表</span>
+              <span class="scene-desc">完整后台框架 + 课程商品页签 + 含最大可预约人数的课程商品表格</span>
+            </div>
+            <div class="app-shell">
+              <div class="app-header">
+                <div class="flex items-center gap-2 text-xs"><img src="/assets/icons/favicon-32x32.png" alt="" width="16" height="16" class="rounded-sm" /><span>OmniSynth</span><span class="text-ink-400">/</span><span class="text-ink-400">交易 / 商品与券 / 商品管理</span></div>
+                <div class="flex items-center gap-3 text-xs"><i class="ph ph-magnifying-glass"></i><i class="ph ph-bell"></i><span>管理员</span></div>
+              </div>
+              <div class="app-body">
+                <aside class="app-sidebar">
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-chart-bar"></i>概览</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1 active"><span class="flex items-center gap-2"><i class="ph ph-shopping-cart"></i>交易</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                  <div class="app-menu-l2 active"><span>商品与券</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                  <div class="app-menu-l3">商品分类</div>
+                  <div class="app-menu-l3 active">商品管理</div>
+                  <div class="app-menu-l3">券类型管理</div>
+                  <div class="app-menu-l3">优惠券申领</div>
+                  <div class="app-menu-l3">优惠券列表</div>
+                  <div class="app-menu-l2"><span>订单管理</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l2"><span>预约</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l2"><span>退款</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-users"></i>客户</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-megaphone"></i>营销</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-chart-line"></i>报表</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-gear"></i>设置</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                </aside>
+                <div class="app-content">
+                  <div class="page-tabs">
+                    <div class="page-tab">产品商品</div>
+                    <div class="page-tab">产品套餐</div>
+                    <div class="page-tab active">课程商品</div>
+                  </div>
+                  <div class="page-toolbar">
+                    <div class="field w-36"><span class="text-ink-400">商品名称</span></div>
+                    <div class="field w-28 flex items-center justify-between"><span class="text-ink-400">课程类型</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                    <div class="field w-28 flex items-center justify-between"><span class="text-ink-400">状态</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                    <div class="field w-32 flex items-center justify-between"><span class="text-ink-400">适用门店</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                    <button class="btn-primary"><i class="ph ph-magnifying-glass"></i>查询</button>
+                    <button class="btn-secondary">重置</button>
+                    <div class="ml-auto flex gap-2">
+                      <button class="btn-secondary"><i class="ph ph-export"></i>导出</button>
+                      <button class="btn-primary"><i class="ph ph-plus"></i>新增课程商品</button>
+                    </div>
+                  </div>
+                  <div class="page-table-wrap" style="overflow-x:auto">
+                      <table class="data-table" style="min-width:1110px">
+                      <thead><tr>
+                        <th style="width:36px"><input type="checkbox" /></th>
+                        <th style="width:48px">封面</th><th style="width:150px">名称</th><th style="width:76px">一级分类</th><th style="width:76px">二级分类</th><th style="width:76px">三级分类</th><th style="width:52px">类型</th><th style="width:72px">课程类型</th><th style="width:96px">最大可预约人数</th><th style="width:88px">售价</th><th style="width:52px">状态</th><th style="width:100px">适用门店</th><th style="width:106px">更新时间</th><th style="width:96px">操作</th>
+                      </tr></thead>
+                      <tbody>
+                        <tr><td><input type="checkbox" /></td><td><span class="flex h-9 w-9 items-center justify-center rounded border border-ink-300 bg-ink-100"><i class="ph ph-image text-ink-400"></i></span></td><td>妆容造型服务</td><td>课程</td><td>造型课</td><td>新娘造型</td><td>课程</td><td>其他服务</td><td>-</td><td>¥680.00</td><td>上架</td><td>杭州西湖店</td><td>2023-12-02 11:20</td><td class="leading-relaxed text-brand-600">编辑　下架<br />复制</td></tr>
+                        <tr><td><input type="checkbox" /></td><td><span class="flex h-9 w-9 items-center justify-center rounded border border-ink-300 bg-ink-100"><i class="ph ph-image text-ink-400"></i></span></td><td>日常妆容课</td><td>课程</td><td>妆容课</td><td>日常妆容</td><td>课程</td><td>团课</td><td>3 人</td><td>¥3,600.00</td><td>上架</td><td>总部旗舰店 等 3 家</td><td>2023-11-30 09:15</td><td class="leading-relaxed text-brand-600">编辑　下架<br />复制</td></tr>
+                        <tr><td><input type="checkbox" /></td><td><span class="flex h-9 w-9 items-center justify-center rounded border border-ink-300 bg-ink-100"><i class="ph ph-image text-ink-400"></i></span></td><td>新人体验课</td><td>课程</td><td>妆容课</td><td>日常妆容</td><td>课程</td><td>私教课</td><td>1 人</td><td>¥99.00</td><td>草稿</td><td>全部门店</td><td>2023-11-27 14:30</td><td class="leading-relaxed text-brand-600">编辑　上架<br />复制</td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+                  <div class="page-pager"><span>共 3 条</span><span>每页 20 条</span><span class="pager-link disabled">‹ 上一页</span><span class="pager-page">1</span><span class="pager-link">下一页 ›</span></div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+<!-- ============ 场景 9：新增课程商品 ============ -->
+          <section class="scenario-sheet">
+            <div class="scenario-caption">
+              <span class="scene-no">场景 9</span>
+              <span>新增课程商品</span>
+              <span class="scene-desc">课程类型显示单次课时、预约次数与最大可预约人数</span>
+            </div>
+            <div class="app-shell">
+              <div class="app-header">
+                <div class="flex items-center gap-2 text-xs"><img src="/assets/icons/favicon-32x32.png" alt="" width="16" height="16" class="rounded-sm" /><span>OmniSynth</span><span class="text-ink-400">/</span><span class="text-ink-400">交易 / 商品与券 / 商品管理</span></div>
+                <div class="flex items-center gap-3 text-xs"><i class="ph ph-magnifying-glass"></i><i class="ph ph-bell"></i><span>管理员</span></div>
+              </div>
+              <div class="app-body">
+                <aside class="app-sidebar">
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-chart-bar"></i>概览</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1 active"><span class="flex items-center gap-2"><i class="ph ph-shopping-cart"></i>交易</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                  <div class="app-menu-l2 active"><span>商品与券</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                  <div class="app-menu-l3">商品分类</div>
+                  <div class="app-menu-l3 active">商品管理</div>
+                  <div class="app-menu-l3">券类型管理</div>
+                  <div class="app-menu-l3">优惠券申领</div>
+                  <div class="app-menu-l3">优惠券列表</div>
+                  <div class="app-menu-l2"><span>订单管理</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l2"><span>预约</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l2"><span>退款</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-users"></i>客户</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-megaphone"></i>营销</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-chart-line"></i>报表</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-gear"></i>设置</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                </aside>
+                <div class="app-content">
+                  <div class="page-tabs">
+                    <div class="page-tab">产品商品</div>
+                    <div class="page-tab">产品套餐</div>
+                    <div class="page-tab active">课程商品</div>
+                  </div>
+                  <div class="page-toolbar">
+                    <div class="field w-36"><span class="text-ink-400">商品名称</span></div>
+                    <button class="btn-primary"><i class="ph ph-magnifying-glass"></i>查询</button>
+                    <div class="ml-auto flex gap-2"><button class="btn-primary"><i class="ph ph-plus"></i>新增商品</button></div>
+                  </div>
+                  <div class="page-table-wrap">
+                    <table class="data-table">
+                      <thead><tr><th style="width:36px"><input type="checkbox" /></th><th>名称</th><th style="width:52px">类型</th><th style="width:72px">课程类型</th><th style="width:52px">状态</th><th style="width:110px">更新时间</th><th style="width:96px">操作</th></tr></thead>
+                      <tbody>
+                        <tr><td><input type="checkbox" /></td><td>保湿精华套装</td><td>产品</td><td>-</td><td>上架</td><td>2023-12-01 10:24</td><td class="leading-relaxed text-brand-600">编辑　下架<br />复制</td></tr>
+                        <tr><td><input type="checkbox" /></td><td>口红礼盒</td><td>产品</td><td>-</td><td>下架</td><td>2023-11-28 16:08</td><td class="leading-relaxed text-brand-600">编辑　上架<br />复制</td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="drawer-full-overlay">
+              <div class="drawer-full-panel">
+                <div class="flex items-center gap-3 border-b border-ink-200 px-5 py-3">
+                  <i class="ph ph-arrow-left text-ink-600"></i>
+                  <span class="text-sm font-semibold">新增课程商品</span>
+                  <span class="text-[11px] text-ink-500">保存后默认为草稿，需要手动上架</span>
+                  <i class="ph ph-x ml-auto text-ink-400"></i>
+                </div>
+                                <div class="flex-1 overflow-y-auto p-5">
+                  <div class="text-xs font-semibold text-ink-700">基本信息</div>
+                  <div class="mt-2 grid grid-cols-2 gap-4">
+                    <div><label class="label mb-1">商品名称 <span class="text-danger">*</span></label><div class="field">日常妆容课</div></div>
+                    <div><label class="label mb-1">类型 <span class="text-danger">*</span></label><div class="field flex items-center justify-between"><span>课程</span><i class="ph ph-caret-down text-ink-400"></i></div><p class="mt-1 text-[11px] text-ink-400">创建时选择，编辑时只读</p></div>
+                    <div><label class="label mb-1">课程类型 <span class="text-danger">*</span></label><div class="field flex items-center justify-between"><span>团课</span><i class="ph ph-caret-down text-ink-400"></i></div><p class="mt-1 text-[11px] text-ink-400">私教课 / 团课 / 其他服务</p></div>
+                    <div><label class="label mb-1">引流产品</label><div class="field flex items-center justify-between"><span>正价</span><i class="ph ph-caret-down text-ink-400"></i></div></div>
+                                          <div class="col-span-2">
+                        <label class="label mb-1">商品分类 <span class="text-danger">*</span></label>
+                      <div class="field flex items-center justify-between"><span class="text-ink-400">请选择三级分类</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                      <p class="mt-1 text-[11px] text-ink-400">三级联动：先选一级、再选二级、最后选三级，<strong>必须选到三级分类</strong>才能保存；仅显示课程类型分类</p>
+                      </div>
+                    <div class="col-span-2">
+                      <label class="label mb-1">封面</label>
+                      <div class="flex items-center gap-4">
+                        <div class="flex h-24 w-40 flex-col items-center justify-center rounded border border-dashed border-ink-400 text-[11px] text-ink-400"><i class="ph ph-image text-2xl"></i><span class="mt-1">上传封面</span></div>
+                        <div class="text-[11px] leading-relaxed text-ink-500"><div>建议 1:1，JPG / PNG</div><div>用于商品列表、商城与小程序</div></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="mt-5 text-xs font-semibold text-ink-700">价格与展示</div>
+                  <div class="mt-2 grid grid-cols-2 gap-4">
+                    <div><label class="label mb-1">售价 <span class="text-danger">*</span></label><div class="field">3,600.00</div></div>
+                    <div><label class="label mb-1">是否可用优惠券</label><div class="field flex items-center justify-between"><span>是</span><i class="ph ph-caret-down text-ink-400"></i></div></div>
+                    <div><label class="label mb-1">三方商品ID</label><div class="field"><span class="text-ink-400">多个 ID 用英文逗号分隔</span></div></div>
+                    <div class="col-span-2">
+                      <div class="text-xs font-semibold text-ink-700">课程设置</div>
+                      <div class="mt-2 grid grid-cols-2 gap-4">
+                        <div><label class="label mb-1">单次课时</label><div class="field">1.5</div></div>
+                        <div><label class="label mb-1">预约次数</label><div class="field">8</div></div>
+                        <div><label class="label mb-1">最大可预约人数</label><div class="field">3</div></div>
+                        <div class="flex items-end"><p class="pb-1 text-[11px] leading-relaxed text-ink-400">团课取该值与排班最大接待数较小值；私教课取该值；其他服务不填</p></div>
+                      </div>
+                    </div>
+                    <div class="col-span-2">
+                      <label class="label mb-1">适用门店</label>
+                      <div class="rounded border border-ink-300">
+                        <div class="flex flex-wrap items-center gap-1.5 border-b border-ink-200 p-2">
+                          <span class="inline-flex items-center gap-1 rounded border border-ink-300 bg-ink-50 px-1.5 py-0.5 text-[11px]">总部旗舰店<i class="ph ph-x text-ink-400"></i></span>
+                          <div class="flex min-w-[130px] flex-1 items-center gap-1 px-1"><i class="ph ph-magnifying-glass text-ink-400"></i><span class="text-[11px] text-ink-400">搜索门店名称或编号</span></div>
+                        </div>
+                        <div class="max-h-32 overflow-y-auto">
+                          <label class="flex items-center gap-2 border-b border-ink-100 px-2 py-1.5 text-xs"><input type="checkbox" checked /><span>总部旗舰店</span></label>
+                          <label class="flex items-center gap-2 px-2 py-1.5 text-xs"><input type="checkbox" /><span>杭州西湖店</span></label>
+                        </div>
+                      </div>
+                      <p class="mt-1 text-[11px] text-ink-400">可多选；<strong>不选表示全部门店通用</strong></p>
+                    </div>
+                  </div>
+                  <p class="mt-4 text-[11px] text-ink-500">创建时间和最后修改时间由系统自动记录</p>
+                  <div class="mt-5 text-xs font-semibold text-ink-700">介绍与详情</div>
+                  <div class="mt-2 grid grid-cols-2 gap-4">
+                    <div class="col-span-2">
+                      <label class="label mb-1">产品简介</label>
+                      <div class="field items-start h-20 py-2"><span class="text-ink-400">请输入产品简介，200 字以内</span></div>
+                    </div>
+                    <div class="col-span-2">
+                      <label class="label mb-1">详情</label>
+                      <div class="rounded border border-ink-300">
+                        <div class="flex items-center gap-3 border-b border-ink-200 px-2 py-1.5 text-xs text-ink-600"><i class="ph ph-text-bolder"></i><i class="ph ph-text-italic"></i><i class="ph ph-text-underline"></i><i class="ph ph-list-bullets"></i><i class="ph ph-link"></i><i class="ph ph-image"></i></div>
+                        <div class="min-h-24 p-2 text-sm text-ink-400">请输入商品详情，支持图文混排</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="flex items-center justify-between border-t border-ink-200 bg-ink-50 px-5 py-3">
+                  <span class="text-[11px] text-ink-500">创建时间和最后修改时间由系统自动记录</span>
+                  <div class="flex gap-2"><button class="btn-secondary">取消</button><button class="btn-primary">保存</button></div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+        </div>
+      </main>
+
+      <aside class="w-[420px] shrink-0 border-l border-ink-200 bg-white">
+        <div class="p-5">
+          <div class="mb-4 flex items-center gap-2">
+            <i class="ph ph-note text-brand-500 text-lg"></i>
+            <h2 class="text-base font-semibold text-ink-900">原型说明</h2>
+          </div>
+
+          <div class="rounded-lg border border-brand-100 bg-brand-50 p-3 text-xs leading-relaxed text-brand-800">
+            <strong>商品管理</strong>用于维护产品商品、产品套餐与课程商品，页面顶部按这三类切换；新增与编辑商品时通过一个三级联动组件选择商品分类（点开为一级 / 二级 / 三级三列，逐列选择），必须选到三级分类，产品商品与产品套餐只能用产品类型分类，课程商品只能用课程类型分类。下方依次展示九个场景：商品列表、新增产品商品、编辑商品、复制商品、下架确认、产品套餐列表、新增产品套餐、课程商品列表、新增课程商品。产品商品没有课时设置，也不设置原价、引流、是否隐藏、业绩统计与是否可用优惠券，按规格维护可售数量（毫升、升、克、千克，ml、L、g、KG，数量 50、100、200、250）；产品商品、产品套餐与课程商品均可填写 200 字以内的产品简介与富文本详情；课程商品维护课程类型（私教课 / 团课 / 其他服务）、单次课时、预约次数与最大可预约人数，不设置原价、是否隐藏与业绩统计；团课最大可约取课程最大可预约人数与排班最大接待数较小值，私教课最大可约取商品管理中的最大可预约人数；产品套餐把多件产品商品打包，显示商品原售价并逐件设置商品数量与单价，套餐售价按「单价 × 商品数量」自动汇总，不支持手动修改。商品类型创建时选择、编辑时只读；状态仅在列表显示并通过上下架操作维护，新增/编辑不显示。产品简介最多 200 字，详情用富文本编辑器维护，支持图文混排。
+          </div>
+
+          <div class="mt-5">
+            <div class="section-title mb-2">字段</div>
+            <table class="w-full text-xs">
+              <thead><tr class="border-b border-ink-200 text-left text-ink-400"><th class="py-1.5">字段</th><th>类型</th><th>是否必填</th><th>备注</th></tr></thead>
+              <tbody class="text-ink-600">
+                <tr class="border-b border-ink-100"><td class="py-1.5">名称</td><td>文本</td><td>是</td><td>-</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">封面</td><td>文本</td><td>否</td><td>上传图片，建议 1:1</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">规格</td><td>文本</td><td>否</td><td>毫升、升、克、千克（ml、L、g、KG）；单组规格，不支持多行；仅产品商品显示</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">规格数量</td><td>整数</td><td>否</td><td>按 50、100、200、250 等档位填写；仅产品商品显示</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">产品简介</td><td>文本</td><td>否</td><td>200 字以内；产品商品、产品套餐与课程商品均可维护</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">详情</td><td>文本</td><td>否</td><td>富文本编辑器，支持图文混排</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">售价</td><td>小数</td><td>是</td><td>实际销售价</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">类型</td><td>枚举</td><td>是</td><td>产品 / 课程；创建时选择，编辑时只读</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">引流产品</td><td>枚举</td><td>是</td><td>引流 / 正价；仅课程商品显示</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">状态</td><td>枚举</td><td>否</td><td>仅列表显示，通过上下架操作维护；新增/编辑不显示</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">课程类型</td><td>枚举</td><td>否</td><td>私教课 / 团课 / 其他服务；仅课程商品显示</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">单次课时</td><td>小数</td><td>否</td><td>仅课程商品显示并填写，产品商品无此设置</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">预约次数</td><td>整数</td><td>否</td><td>仅课程商品显示并填写，产品商品无此设置</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">最大可预约人数</td><td>整数</td><td>否</td><td>仅课程商品显示；团课、私教课必填，其他服务不填；团课最大可约取该值与排班最大接待数较小值，私教课最大可约取该值</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">三方商品ID</td><td>文本</td><td>否</td><td>一对多，英文逗号分隔</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">适用门店</td><td>文本</td><td>否</td><td>可搜索多选；空 = 全部门店通用</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">是否可用优惠券</td><td>枚举</td><td>是</td><td>是 / 否；仅课程商品显示</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">创建时间</td><td>文本</td><td>否</td><td>只读，系统记录</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">更新时间</td><td>文本</td><td>否</td><td>只读，系统记录；列表按更新时间倒序</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">套餐名称</td><td>文本</td><td>是</td><td>仅产品套餐显示</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">套餐封面</td><td>文本</td><td>否</td><td>上传图片，建议 1:1</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">打包商品</td><td>枚举</td><td>是</td><td>从产品商品中选择，至少 1 件</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">原售价</td><td>小数</td><td>否</td><td>从打包的产品商品带出，仅展示不可修改</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">商品数量</td><td>整数</td><td>是</td><td>打包商品逐件设置，至少 1</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">单价</td><td>小数</td><td>是</td><td>打包商品逐件设置，用于计算小计</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">套餐售价</td><td>小数</td><td>否</td><td>只读，按打包商品单价 × 商品数量自动汇总，不可修改</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">最后修改时间</td><td>文本</td><td>否</td><td>只读，系统记录</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="mt-5">
+            <div class="section-title mb-2">关键约束</div>
+            <p class="text-xs leading-relaxed text-ink-600">上架前必须有名称、售价和封面；适用门店不选表示全部门店通用。复制商品会带入全部配置，提交后生成新商品（名称默认加「- 副本」、状态为草稿），原商品不受影响。不提供删除入口；下架与草稿商品排在列表末尾，上架商品优先，同组内按更新时间倒序排列。产品套餐只打包产品商品，不打包课程商品；打包商品至少 1 件，原售价从产品商品带出只读、不参与小计计算，逐件设置商品数量与单价，小计为数量乘以单价，套餐售价为各件小计之和，只读显示、不提供手动修改入口，列表与详情显示同一金额。商品分类为必填项，用单个三级联动组件选择（三列逐级联动），必须选到三级分类才能保存（一级、二级仅用于逐级筛选）；产品商品与产品套餐只显示产品类型分类，课程商品只显示课程类型分类。课程商品的最大可预约人数用于预约人数上限：团课取该值与排班最大接待数较小值，私教课取该值，其他服务不参与预约。</p>
+          </div>
+
+          <div class="mt-5">
+            <div class="section-title mb-2">页面用途</div>
+            <ul class="space-y-2 text-xs leading-relaxed text-ink-600"><li class="flex gap-2"><span class="font-medium text-ink-700">1.</span>商品列表：按名称、类型、状态、门店筛选</li>
+              <li class="flex gap-2"><span class="font-medium text-ink-700">2.</span>新增产品商品：产品类型，不显示课时设置</li>
+              <li class="flex gap-2"><span class="font-medium text-ink-700">3.</span>编辑商品：修改配置并查看创建/修改时间</li>
+              <li class="flex gap-2"><span class="font-medium text-ink-700">4.</span>复制商品：带入原配置，保存即新建</li>
+              <li class="flex gap-2"><span class="font-medium text-ink-700">5.</span>上下架：控制商城与小程序的购买状态</li>
+              <li class="flex gap-2"><span class="font-medium text-ink-700">6.</span>产品套餐列表：按套餐名称、状态与门店筛选套餐</li>
+              <li class="flex gap-2"><span class="font-medium text-ink-700">7.</span>新增产品套餐：选择多件产品商品，查看原售价并逐件设置数量与单价，售价自动汇总</li>
+              <li class="flex gap-2"><span class="font-medium text-ink-700">8.</span>课程商品列表：按课程类型、状态与门店筛选课程商品</li>
+              <li class="flex gap-2"><span class="font-medium text-ink-700">9.</span>新增课程商品：选择私教课 / 团课 / 其他服务，维护单次课时、预约次数与最大可预约人数</li>
+              </ul>
+          </div>
+
+          <div class="mt-5">
+            <div class="section-title mb-2">验收标准</div>
+            <ul class="space-y-2 text-xs leading-relaxed text-ink-600">
+              <li class="flex gap-2"><i class="ph ph-check text-ink-500 mt-0.5"></i>名称、售价、类型必填，缺一项不能保存</li>
+              <li class="flex gap-2"><i class="ph ph-check text-ink-500 mt-0.5"></i>产品商品不显示课程类型、课时设置、原价、引流、是否隐藏、业绩统计与是否可用优惠券，仅维护单组规格与规格数量（毫升、升、克、千克，ml、L、g、KG，数量 50、100、200、250）</li>
+              <li class="flex gap-2"><i class="ph ph-check text-ink-500 mt-0.5"></i>是否可用优惠券仅课程商品可用，产品商品与产品套餐均不显示该字段</li>
+              <li class="flex gap-2"><i class="ph ph-check text-ink-500 mt-0.5"></i>课程商品不显示原价、是否隐藏与业绩统计，保留课程类型（私教课 / 团课 / 其他服务）、单次课时、预约次数与最大可预约人数</li>
+              <li class="flex gap-2"><i class="ph ph-check text-ink-500 mt-0.5"></i>课程商品可填写最大可预约人数，课程商品列表在课程类型后展示该人数；产品商品与产品套餐不显示该字段</li>
+              <li class="flex gap-2"><i class="ph ph-check text-ink-500 mt-0.5"></i>团课最大可约取课程最大可预约人数与排班最大接待数较小值，私教课最大可约取商品管理中的最大可预约人数</li>
+              <li class="flex gap-2"><i class="ph ph-check text-ink-500 mt-0.5"></i>产品商品、产品套餐与课程商品均可填写 200 字以内的产品简介与富文本详情</li>
+              <li class="flex gap-2"><i class="ph ph-check text-ink-500 mt-0.5"></i>商品类型创建时选择，编辑时只读不可修改</li>
+              <li class="flex gap-2"><i class="ph ph-check text-ink-500 mt-0.5"></i>新增 / 编辑商品用单个三级联动组件选择分类，必须选到三级分类；产品商品与产品套餐只显示产品类型分类，课程商品只显示课程类型分类</li>
+              <li class="flex gap-2"><i class="ph ph-check text-ink-500 mt-0.5"></i>状态仅在列表显示，新增/编辑抽屉不显示状态字段</li>
+              <li class="flex gap-2"><i class="ph ph-check text-ink-500 mt-0.5"></i>适用门店支持搜索多选，为空时显示「全部门店」</li>
+              <li class="flex gap-2"><i class="ph ph-check text-ink-500 mt-0.5"></i>复制后保存，列表新增一条「- 副本」草稿商品</li>
+              <li class="flex gap-2"><i class="ph ph-check text-ink-500 mt-0.5"></i>下架后商城与小程序不可购买，可重新上架</li>
+              <li class="flex gap-2"><i class="ph ph-check text-ink-500 mt-0.5"></i>不提供删除入口，商品只能下架</li>
+              <li class="flex gap-2"><i class="ph ph-check text-ink-500 mt-0.5"></i>下架与草稿商品排在列表末尾，上架商品优先，同组内按更新时间倒序排列</li>
+              <li class="flex gap-2"><i class="ph ph-check text-ink-500 mt-0.5"></i>各商品列表均显示更新时间</li>
+              <li class="flex gap-2"><i class="ph ph-check text-ink-500 mt-0.5"></i>页面顶部三个页签分别为产品商品、产品套餐与课程商品，当前页签高亮，列表只显示对应类型商品</li>
+              <li class="flex gap-2"><i class="ph ph-check text-ink-500 mt-0.5"></i>产品套餐可打包多件产品商品，显示原售价并逐件设置商品数量与单价</li>
+              <li class="flex gap-2"><i class="ph ph-check text-ink-500 mt-0.5"></i>原售价从产品商品带出只读，不参与套餐小计计算</li>
+              <li class="flex gap-2"><i class="ph ph-check text-ink-500 mt-0.5"></i>套餐售价只读，由打包商品单价 × 商品数量自动汇总，不提供手动修改入口</li>
+              <li class="flex gap-2"><i class="ph ph-check text-ink-500 mt-0.5"></i>调整打包商品数量或单价后，套餐售价立即刷新为新的汇总金额，且与列表显示一致</li>
+            </ul>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</body>
+
+</html>

@@ -1,0 +1,57 @@
+# ===== AI 本地数据（项目记忆 / 会话记录，不入库） =====
+.AI/
+
+# ===== 运行时数据（全局变量等） =====
+.data/
+
+# ===== 依赖与构建产物 =====
+node_modules/
+*.tsbuildinfo
+
+# 构建产物：由 `bun run build:css` / `bun run build:js` 生成
+assets/app.css
+assets/player.js
+
+# Python 编译缓存
+__pycache__/
+*.py[cod]
+
+# ===== 环境与密钥 =====
+.env
+.env.*
+!.env.example
+
+# ===== 日志 =====
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+bun-debug.log*
+
+# ===== 编辑器 / IDE =====
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+
+# ===== 操作系统 =====
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ===== 临时文件 =====
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+.cache/
+tmp/
+temp/

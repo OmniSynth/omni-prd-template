@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="wireframe">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>概览原型</title>
+  <link rel="stylesheet" href="/assets/app.css" />
+  <link rel="stylesheet" href="./wireframe.css" />
+  <link rel="stylesheet" href="./axure-grid.css" />
+  <link rel="stylesheet" href="./scenario.css" />
+  <link rel="stylesheet" href="/vendor/phosphor/src/regular/style.css" />
+</head>
+
+<body>
+  <div class="canvas" style="width:100%;box-shadow:none">
+    <div class="flex min-h-screen">
+
+      <!-- ===== 左：原型 ===== -->
+      <main class="min-w-0 flex-1 axure-canvas">
+        <div class="scenario-stack">
+
+          <!-- ============ 场景 1：概览默认 ============ -->
+          <section class="scenario-sheet">
+            <div class="scenario-caption">
+              <span class="scene-no">场景 1</span>
+              <span>概览默认</span>
+              <span class="scene-desc">完整后台框架 + 8 项经营指标 + 待办审核列表</span>
+            </div>
+            <div class="app-shell">
+              <div class="app-header">
+                <div class="flex items-center gap-2 text-xs"><img src="/assets/icons/favicon-32x32.png" alt="" width="16" height="16" class="rounded-sm" /><span>OmniSynth</span><span class="text-ink-400">/</span><span class="text-ink-400">概览 / 概览 / 概览</span></div>
+                <div class="flex items-center gap-3 text-xs"><i class="ph ph-magnifying-glass"></i><i class="ph ph-bell"></i><span>管理员</span></div>
+              </div>
+              <div class="app-body">
+                <aside class="app-sidebar">
+                  <div class="app-menu-l1 active"><span class="flex items-center gap-2"><i class="ph ph-chart-bar"></i>概览</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                  <div class="app-menu-l2 active"><span>概览</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                  <div class="app-menu-l3 active">概览</div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-shopping-cart"></i>交易</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-users"></i>客户</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-megaphone"></i>营销</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-chart-line"></i>报表</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-gear"></i>设置</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                </aside>
+                <div class="app-content">
+                  <div class="p-4">
+                    <!-- KPI 指标：一行 4 个，共 8 个 -->
+                    <div class="grid grid-cols-4 gap-3">
+                      <div class="rounded border border-ink-300 p-3">
+                        <div class="flex items-center gap-1 text-[11px] text-ink-600"><span>线上订单</span><i class="ph ph-info text-ink-400"></i></div>
+                        <div class="mt-2 flex gap-1 text-[10px]">
+                          <span class="rounded-sm border border-ink-300 px-1.5 py-0.5 text-ink-500">昨日</span>
+                          <span class="rounded-sm border border-ink-800 bg-ink-800 px-1.5 py-0.5 text-white">今日</span>
+                          <span class="rounded-sm border border-ink-300 px-1.5 py-0.5 text-ink-500">本周</span>
+                          <span class="rounded-sm border border-ink-300 px-1.5 py-0.5 text-ink-500">本月</span>
+                        </div>
+                        <div class="mt-2 text-xl font-semibold">128</div>
+                        <div class="text-[10px] text-ink-500">环比 <span class="text-ink-800">+12%</span></div>
+                      </div>
+                      <div class="rounded border border-ink-300 p-3">
+                        <div class="flex items-center gap-1 text-[11px] text-ink-600"><span>线上订单金额</span><i class="ph ph-info text-ink-400"></i></div>
+                        <div class="mt-2 flex gap-1 text-[10px]">
+                          <span class="rounded-sm border border-ink-300 px-1.5 py-0.5 text-ink-500">昨日</span>
+                          <span class="rounded-sm border border-ink-800 bg-ink-800 px-1.5 py-0.5 text-white">今日</span>
+                          <span class="rounded-sm border border-ink-300 px-1.5 py-0.5 text-ink-500">本周</span>
+                          <span class="rounded-sm border border-ink-300 px-1.5 py-0.5 text-ink-500">本月</span>
+                        </div>
+                        <div class="mt-2 text-xl font-semibold">128,400</div>
+                        <div class="text-[10px] text-ink-500">环比 <span class="text-ink-800">+8%</span></div>
+                      </div>
+                      <div class="rounded border border-ink-300 p-3">
+                        <div class="flex items-center gap-1 text-[11px] text-ink-600"><span>线上客单价</span><i class="ph ph-info text-ink-400"></i></div>
+                        <div class="mt-2 flex gap-1 text-[10px]">
+                          <span class="rounded-sm border border-ink-300 px-1.5 py-0.5 text-ink-500">昨日</span>
+                          <span class="rounded-sm border border-ink-800 bg-ink-800 px-1.5 py-0.5 text-white">今日</span>
+                          <span class="rounded-sm border border-ink-300 px-1.5 py-0.5 text-ink-500">本周</span>
+                          <span class="rounded-sm border border-ink-300 px-1.5 py-0.5 text-ink-500">本月</span>
+                        </div>
+                        <div class="mt-2 text-xl font-semibold">1,003</div>
+                        <div class="text-[10px] text-ink-500">环比 <span class="text-ink-800">-3%</span></div>
+                      </div>
+                      <div class="rounded border border-ink-300 p-3">
+                        <div class="flex items-center gap-1 text-[11px] text-ink-600"><span>化妆品实收</span><i class="ph ph-info text-ink-400"></i></div>
+                        <div class="mt-2 flex gap-1 text-[10px]">
+                          <span class="rounded-sm border border-ink-300 px-1.5 py-0.5 text-ink-500">昨日</span>
+                          <span class="rounded-sm border border-ink-800 bg-ink-800 px-1.5 py-0.5 text-white">今日</span>
+                          <span class="rounded-sm border border-ink-300 px-1.5 py-0.5 text-ink-500">本周</span>
+                          <span class="rounded-sm border border-ink-300 px-1.5 py-0.5 text-ink-500">本月</span>
+                        </div>
+                        <div class="mt-2 text-xl font-semibold">56,200</div>
+                        <div class="text-[10px] text-ink-500">环比 <span class="text-ink-800">+5%</span></div>
+                      </div>
+                      <div class="rounded border border-ink-300 p-3">
+                        <div class="flex items-center gap-1 text-[11px] text-ink-600"><span>二转充值金</span><i class="ph ph-info text-ink-400"></i></div>
+                        <div class="mt-2 flex gap-1 text-[10px]">
+                          <span class="rounded-sm border border-ink-300 px-1.5 py-0.5 text-ink-500">昨日</span>
+                          <span class="rounded-sm border border-ink-800 bg-ink-800 px-1.5 py-0.5 text-white">今日</span>
+                          <span class="rounded-sm border border-ink-300 px-1.5 py-0.5 text-ink-500">本周</span>
+                          <span class="rounded-sm border border-ink-300 px-1.5 py-0.5 text-ink-500">本月</span>
+                        </div>
+                        <div class="mt-2 text-xl font-semibold">32,800</div>
+                        <div class="text-[10px] text-ink-500">环比 <span class="text-ink-800">+9%</span></div>
+                      </div>
+                      <div class="rounded border border-ink-300 p-3">
+                        <div class="flex items-center gap-1 text-[11px] text-ink-600"><span>课程消费</span><i class="ph ph-info text-ink-400"></i></div>
+                        <div class="mt-2 flex gap-1 text-[10px]">
+                          <span class="rounded-sm border border-ink-300 px-1.5 py-0.5 text-ink-500">昨日</span>
+                          <span class="rounded-sm border border-ink-800 bg-ink-800 px-1.5 py-0.5 text-white">今日</span>
+                          <span class="rounded-sm border border-ink-300 px-1.5 py-0.5 text-ink-500">本周</span>
+                          <span class="rounded-sm border border-ink-300 px-1.5 py-0.5 text-ink-500">本月</span>
+                        </div>
+                        <div class="mt-2 text-xl font-semibold">39,400</div>
+                        <div class="text-[10px] text-ink-500">环比 <span class="text-ink-800">+2%</span></div>
+                      </div>
+                      <div class="rounded border border-ink-300 p-3">
+                        <div class="flex items-center gap-1 text-[11px] text-ink-600"><span>好评数</span><i class="ph ph-info text-ink-400"></i></div>
+                        <div class="mt-2 flex gap-1 text-[10px]">
+                          <span class="rounded-sm border border-ink-300 px-1.5 py-0.5 text-ink-500">昨日</span>
+                          <span class="rounded-sm border border-ink-800 bg-ink-800 px-1.5 py-0.5 text-white">今日</span>
+                          <span class="rounded-sm border border-ink-300 px-1.5 py-0.5 text-ink-500">本周</span>
+                          <span class="rounded-sm border border-ink-300 px-1.5 py-0.5 text-ink-500">本月</span>
+                        </div>
+                        <div class="mt-2 text-xl font-semibold">42</div>
+                        <div class="text-[10px] text-ink-500">环比 <span class="text-ink-800">+6%</span></div>
+                      </div>
+                      <div class="rounded border border-ink-300 p-3">
+                        <div class="flex items-center gap-1 text-[11px] text-ink-600"><span>课时数</span><i class="ph ph-info text-ink-400"></i></div>
+                        <div class="mt-2 flex gap-1 text-[10px]">
+                          <span class="rounded-sm border border-ink-300 px-1.5 py-0.5 text-ink-500">昨日</span>
+                          <span class="rounded-sm border border-ink-800 bg-ink-800 px-1.5 py-0.5 text-white">今日</span>
+                          <span class="rounded-sm border border-ink-300 px-1.5 py-0.5 text-ink-500">本周</span>
+                          <span class="rounded-sm border border-ink-300 px-1.5 py-0.5 text-ink-500">本月</span>
+                        </div>
+                        <div class="mt-2 text-xl font-semibold">186</div>
+                        <div class="text-[10px] text-ink-500">环比 <span class="text-ink-800">-1%</span></div>
+                      </div>
+                    </div>
+
+                    <!-- 待办审核 -->
+                    <div class="mt-4 overflow-hidden rounded border border-ink-300">
+                      <div class="flex items-center gap-2 border-b border-ink-200 px-3 py-2.5">
+                        <span class="text-xs font-semibold">待办审核</span>
+                        <div class="field field-sm ml-2 w-32 flex items-center justify-between"><span class="text-ink-400">全部类型</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                        <button class="btn-secondary btn-sm"><i class="ph ph-arrows-clockwise"></i>刷新</button>
+                        <span class="ml-auto text-[11px] text-ink-500">共 4 条待办</span>
+                      </div>
+                      <div class="page-table-wrap pt-0">
+                        <table class="data-table">
+                          <thead><tr>
+                            <th>类型</th><th>审核阶段</th><th>单号</th><th>门店</th><th>客户</th><th>金额</th><th>发起人</th><th>发起时间</th><th style="width:70px">操作</th>
+                          </tr></thead>
+                          <tbody>
+                            <tr><td>订单录入</td><td>待复核</td><td>DD202311250001</td><td>总部旗舰店</td><td>张女士</td><td>3,280</td><td>李四</td><td>2023-11-25 10:12</td><td class="text-brand-600">去审核</td></tr>
+                            <tr><td>充值录入</td><td>待复核</td><td>CZ202311250002</td><td>杭州西湖店</td><td>王先生</td><td>5,000</td><td>张三</td><td>2023-11-25 09:48</td><td class="text-brand-600">去审核</td></tr>
+                            <tr><td>订单退款</td><td>待复核</td><td>TK202311250003</td><td>上海南京店</td><td>刘女士</td><td>1,280</td><td>王五</td><td>2023-11-25 09:20</td><td class="text-brand-600">去审核</td></tr>
+                            <tr><td>余额/券退款</td><td>待复核</td><td>TK202311250004</td><td>北京国贸店</td><td>陈女士</td><td>600</td><td>赵六</td><td>2023-11-24 18:05</td><td class="text-brand-600">去审核</td></tr>
+                          </tbody>
+                        </table>
+                      </div>
+                      <div class="page-pager"><span>共 4 条</span><span>每页 20 条</span><span class="pager-link disabled">‹ 上一页</span><span class="pager-page">1</span><span class="pager-link">下一页 ›</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- ============ 场景 2：按类型筛选 ============ -->
+          <section class="scenario-sheet">
+            <div class="scenario-caption">
+              <span class="scene-no">场景 2</span>
+              <span>按类型筛选待办</span>
+              <span class="scene-desc">待办类型选择「订单退款」，列表只显示退款单</span>
+            </div>
+            <div class="app-shell">
+              <div class="app-header">
+                <div class="flex items-center gap-2 text-xs"><img src="/assets/icons/favicon-32x32.png" alt="" width="16" height="16" class="rounded-sm" /><span>OmniSynth</span><span class="text-ink-400">/</span><span class="text-ink-400">概览 / 概览 / 概览</span></div>
+                <div class="flex items-center gap-3 text-xs"><i class="ph ph-magnifying-glass"></i><i class="ph ph-bell"></i><span>管理员</span></div>
+              </div>
+              <div class="app-body">
+                <aside class="app-sidebar">
+                  <div class="app-menu-l1 active"><span class="flex items-center gap-2"><i class="ph ph-chart-bar"></i>概览</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                  <div class="app-menu-l2 active"><span>概览</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                  <div class="app-menu-l3 active">概览</div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-shopping-cart"></i>交易</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-users"></i>客户</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-megaphone"></i>营销</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-chart-line"></i>报表</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-gear"></i>设置</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                </aside>
+                <div class="app-content">
+                  <div class="p-4">
+                    <!-- 筛选后 KPI 保留，压缩为一行摘要 -->
+                    <div class="rounded border border-ink-300 p-3">
+                      <div class="grid grid-cols-8 gap-2 text-center text-[11px]">
+                        <div><div class="text-ink-500">线上订单</div><div class="mt-1 text-sm font-semibold">128</div></div>
+                        <div><div class="text-ink-500">订单金额</div><div class="mt-1 text-sm font-semibold">128,400</div></div>
+                        <div><div class="text-ink-500">客单价</div><div class="mt-1 text-sm font-semibold">1,003</div></div>
+                        <div><div class="text-ink-500">化妆品实收</div><div class="mt-1 text-sm font-semibold">56,200</div></div>
+                        <div><div class="text-ink-500">二转充值金</div><div class="mt-1 text-sm font-semibold">32,800</div></div>
+                        <div><div class="text-ink-500">课程消费</div><div class="mt-1 text-sm font-semibold">39,400</div></div>
+                        <div><div class="text-ink-500">好评数</div><div class="mt-1 text-sm font-semibold">42</div></div>
+                        <div><div class="text-ink-500">课时数</div><div class="mt-1 text-sm font-semibold">186</div></div>
+                      </div>
+                    </div>
+
+                    <div class="mt-4 overflow-hidden rounded border border-ink-300">
+                      <div class="flex items-center gap-2 border-b border-ink-200 px-3 py-2.5">
+                        <span class="text-xs font-semibold">待办审核</span>
+                        <div class="field field-sm ml-2 w-32 flex items-center justify-between"><span>订单退款</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                        <button class="btn-secondary btn-sm"><i class="ph ph-arrows-clockwise"></i>刷新</button>
+                        <span class="ml-auto text-[11px] text-ink-500">筛选后 2 条</span>
+                      </div>
+                      <div class="page-table-wrap pt-0">
+                        <table class="data-table">
+                          <thead><tr>
+                            <th>类型</th><th>审核阶段</th><th>单号</th><th>门店</th><th>客户</th><th>金额</th><th>发起人</th><th>发起时间</th><th style="width:70px">操作</th>
+                          </tr></thead>
+                          <tbody>
+                            <tr><td>订单退款</td><td>待复核</td><td>TK202311250003</td><td>上海南京店</td><td>刘女士</td><td>1,280</td><td>王五</td><td>2023-11-25 09:20</td><td class="text-brand-600">去审核</td></tr>
+                            <tr><td>订单退款</td><td>待复核</td><td>TK202311240018</td><td>杭州西湖店</td><td>周女士</td><td>880</td><td>李四</td><td>2023-11-24 16:32</td><td class="text-brand-600">去审核</td></tr>
+                          </tbody>
+                        </table>
+                      </div>
+                      <div class="page-pager"><span>共 2 条</span><span>每页 20 条</span><span class="pager-link disabled">‹ 上一页</span><span class="pager-page">1</span><span class="pager-link">下一页 ›</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- ============ 场景 3：待办为空 ============ -->
+          <section class="scenario-sheet">
+            <div class="scenario-caption">
+              <span class="scene-no">场景 3</span>
+              <span>待办为空</span>
+              <span class="scene-desc">没有待审核单据时显示「暂无待办」空状态</span>
+            </div>
+            <div class="app-shell">
+              <div class="app-header">
+                <div class="flex items-center gap-2 text-xs"><img src="/assets/icons/favicon-32x32.png" alt="" width="16" height="16" class="rounded-sm" /><span>OmniSynth</span><span class="text-ink-400">/</span><span class="text-ink-400">概览 / 概览 / 概览</span></div>
+                <div class="flex items-center gap-3 text-xs"><i class="ph ph-magnifying-glass"></i><i class="ph ph-bell"></i><span>管理员</span></div>
+              </div>
+              <div class="app-body">
+                <aside class="app-sidebar">
+                  <div class="app-menu-l1 active"><span class="flex items-center gap-2"><i class="ph ph-chart-bar"></i>概览</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                  <div class="app-menu-l2 active"><span>概览</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                  <div class="app-menu-l3 active">概览</div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-shopping-cart"></i>交易</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-users"></i>客户</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-megaphone"></i>营销</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-chart-line"></i>报表</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                  <div class="app-menu-l1"><span class="flex items-center gap-2"><i class="ph ph-gear"></i>设置</span><i class="ph ph-caret-right text-ink-400"></i></div>
+                </aside>
+                <div class="app-content">
+                  <div class="p-4">
+                    <div class="rounded border border-ink-300 p-3">
+                      <div class="grid grid-cols-8 gap-2 text-center text-[11px]">
+                        <div><div class="text-ink-500">线上订单</div><div class="mt-1 text-sm font-semibold">128</div></div>
+                        <div><div class="text-ink-500">订单金额</div><div class="mt-1 text-sm font-semibold">128,400</div></div>
+                        <div><div class="text-ink-500">客单价</div><div class="mt-1 text-sm font-semibold">1,003</div></div>
+                        <div><div class="text-ink-500">化妆品实收</div><div class="mt-1 text-sm font-semibold">56,200</div></div>
+                        <div><div class="text-ink-500">二转充值金</div><div class="mt-1 text-sm font-semibold">32,800</div></div>
+                        <div><div class="text-ink-500">课程消费</div><div class="mt-1 text-sm font-semibold">39,400</div></div>
+                        <div><div class="text-ink-500">好评数</div><div class="mt-1 text-sm font-semibold">42</div></div>
+                        <div><div class="text-ink-500">课时数</div><div class="mt-1 text-sm font-semibold">186</div></div>
+                      </div>
+                    </div>
+
+                    <div class="mt-4 overflow-hidden rounded border border-ink-300">
+                      <div class="flex items-center gap-2 border-b border-ink-200 px-3 py-2.5">
+                        <span class="text-xs font-semibold">待办审核</span>
+                        <div class="field field-sm ml-2 w-32 flex items-center justify-between"><span class="text-ink-400">全部类型</span><i class="ph ph-caret-down text-ink-400"></i></div>
+                        <button class="btn-secondary btn-sm"><i class="ph ph-arrows-clockwise"></i>刷新</button>
+                        <span class="ml-auto text-[11px] text-ink-500">共 0 条待办</span>
+                      </div>
+                      <div class="flex flex-col items-center justify-center py-14 text-ink-400">
+                        <i class="ph ph-tray text-4xl"></i>
+                        <div class="mt-2 text-xs">暂无待办</div>
+                        <div class="mt-1 text-[11px]">审核完成后，新的待办会出现在这里</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+        </div>
+      </main>
+
+      <!-- ===== 右：原型说明 ===== -->
+      <aside class="w-105 shrink-0 border-l border-ink-200 bg-white">
+        <div class="p-5">
+          <div class="mb-4 flex items-center gap-2">
+            <i class="ph ph-note text-brand-500 text-lg"></i>
+            <h2 class="text-base font-semibold text-ink-900">原型说明</h2>
+          </div>
+
+          <div class="rounded-lg border border-brand-100 bg-brand-50 p-3 text-xs leading-relaxed text-brand-800">
+            <strong>概览</strong>是登录后的首页，展示经营指标和待办审核。下方依次展示三个场景：概览默认、按类型筛选待办、待办为空。
+          </div>
+
+          <div class="mt-5">
+            <div class="section-title mb-2">字段</div>
+            <table class="w-full text-xs">
+              <thead><tr class="border-b border-ink-200 text-left text-ink-400"><th class="py-1.5">字段</th><th>类型</th><th>是否必填</th><th>备注</th></tr></thead>
+              <tbody class="text-ink-600">
+                <tr class="border-b border-ink-100"><td class="py-1.5">统计周期</td><td>枚举</td><td>是</td><td>昨日 / 今日 / 本周 / 本月</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">线上订单</td><td>整数</td><td>否</td><td>抖音 + 美团总订单数</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">线上订单金额</td><td>小数</td><td>否</td><td>抖音 + 美团订单总金额</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">线上客单价</td><td>小数</td><td>否</td><td>订单总金额 ÷ 总订单数</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">化妆品实收</td><td>小数</td><td>否</td><td>按门店统计</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">二转充值金</td><td>小数</td><td>否</td><td>按门店统计</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">课程消费</td><td>小数</td><td>否</td><td>按门店统计</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">好评数</td><td>整数</td><td>否</td><td>有评价图订单，按上课日一单一计</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">课时数</td><td>整数</td><td>否</td><td>与老师业绩同口径</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">待办类型</td><td>枚举</td><td>否</td><td>订单录入 / 充值录入 / 订单退款 / 余额券退款</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">审核阶段</td><td>枚举</td><td>否</td><td>待复核 / 已复核</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">待办金额</td><td>小数</td><td>否</td><td>单据涉及金额</td></tr>
+                <tr class="border-b border-ink-100"><td class="py-1.5">发起时间</td><td>文本</td><td>否</td><td>月-日 时:分</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="mt-5">
+            <div class="section-title mb-2">关键约束</div>
+            <p class="text-xs leading-relaxed text-ink-600">经营指标按所选统计周期展示，并显示与上一周期的环比；待办只显示当前账号有审核权限的单据；点「去审核」跳转到对应审核页面并自动带入单号。</p>
+          </div>
+
+          <div class="mt-5">
+            <div class="section-title mb-2">页面用途</div>
+            <ul class="space-y-2 text-xs leading-relaxed text-ink-600">
+              <li class="flex gap-2"><span class="font-medium text-ink-700">1.</span>概览默认：查看今日经营指标和全部待办</li>
+              <li class="flex gap-2"><span class="font-medium text-ink-700">2.</span>筛选待办：按类型只看某一类待办</li>
+              <li class="flex gap-2"><span class="font-medium text-ink-700">3.</span>待办为空：没有待审核单据时显示空状态</li>
+            </ul>
+          </div>
+
+          <div class="mt-5">
+            <div class="section-title mb-2">操作权限</div>
+            <p class="text-xs leading-relaxed text-ink-600">概览指标按账号的数据范围统计（全部门店或指定门店）；待办「去审核」需要对应类型的审核权限，无权限的待办不显示。</p>
+          </div>
+
+          <div class="mt-5">
+            <div class="section-title mb-2">验收标准</div>
+            <ul class="space-y-2 text-xs leading-relaxed text-ink-600">
+              <li class="flex gap-2"><i class="ph ph-check text-ink-500 mt-0.5"></i>8 项经营指标按统计周期正确展示，含环比</li>
+              <li class="flex gap-2"><i class="ph ph-check text-ink-500 mt-0.5"></i>待办按类型筛选后只显示对应单据</li>
+              <li class="flex gap-2"><i class="ph ph-check text-ink-500 mt-0.5"></i>没有待办时显示「暂无待办」空状态</li>
+              <li class="flex gap-2"><i class="ph ph-check text-ink-500 mt-0.5"></i>点「去审核」能跳转到对应审核页并带入单号</li>
+              <li class="flex gap-2"><i class="ph ph-check text-ink-500 mt-0.5"></i>指标只统计当前账号数据范围内的门店</li>
+            </ul>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</body>
+
+</html>

@@ -1,0 +1,27 @@
+{
+  "name": "prototype-workbench",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AI 驱动的原型工作台 —— bun 服务 + Tailwind 样式",
+  "scripts": {
+    "dev": "bun run --parallel dev:css dev:js dev:server",
+    "dev:css": "tailwindcss -i ./src/styles/app.css -o ./assets/app.css --watch=always",
+    "dev:js": "bun build src/player.ts --outfile assets/player.js --target browser --format esm --watch > /dev/null",
+    "dev:server": "bun run server.ts",
+    "build": "bun run build:css && bun run build:js",
+    "build:css": "tailwindcss -i ./src/styles/app.css -o ./assets/app.css --minify",
+    "build:js": "bun build src/player.ts --outfile assets/player.js --target browser --format esm",
+    "typecheck": "tsc -p tsconfig.json",
+    "start": "bun run build && bun run server.ts"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "@types/bun": "^1.4.5",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@phosphor-icons/web": "^2.1.2"
+  }
+}

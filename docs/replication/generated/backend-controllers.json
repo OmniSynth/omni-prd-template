@@ -1,0 +1,2980 @@
+[
+  {
+    "endpoint": "/sync/workec/batchFullFlow",
+    "http": "POST",
+    "class": "WorkEcSyncController",
+    "method": "batchFullFlow",
+    "types": [
+      "AppWorkEcBatchFullFlowRequest",
+      "AppWorkEcBatchFullFlowResponse",
+      "BaseResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/async/WorkEcSyncController.java"
+  },
+  {
+    "endpoint": "/auth/admin/listAdminSimpleInfo",
+    "http": "GET",
+    "class": "AuthAdminController",
+    "method": "listAdminSimpleInfo",
+    "types": [
+      "AppListAuthAdminSimpleInfoResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/auth/AuthAdminController.java"
+  },
+  {
+    "endpoint": "/auth/admin/searchAdmin",
+    "http": "GET",
+    "class": "AuthAdminController",
+    "method": "searchAdmin",
+    "types": [
+      "AppSearchAuthAdminResponse",
+      "BaseResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/auth/AuthAdminController.java"
+  },
+  {
+    "endpoint": "/auth/admin/exportAdmin",
+    "http": "POST",
+    "class": "AuthAdminController",
+    "method": "exportAdmin",
+    "types": [
+      "AppExportAuthAdminRequest",
+      "BaseFileUrlResponse",
+      "BaseResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/auth/AuthAdminController.java"
+  },
+  {
+    "endpoint": "/auth/admin/getAdminDetail",
+    "http": "GET",
+    "class": "AuthAdminController",
+    "method": "getAdminDetail",
+    "types": [
+      "AppAuthAdminDetailResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/auth/AuthAdminController.java"
+  },
+  {
+    "endpoint": "/auth/admin/insertAuthAdmin",
+    "http": "POST",
+    "class": "AuthAdminController",
+    "method": "insertAuthAdmin",
+    "types": [
+      "AppSaveAuthAdminRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/auth/AuthAdminController.java"
+  },
+  {
+    "endpoint": "/auth/admin/updateAuthAdmin",
+    "http": "POST",
+    "class": "AuthAdminController",
+    "method": "updateAuthAdmin",
+    "types": [
+      "AppSaveAuthAdminRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/auth/AuthAdminController.java"
+  },
+  {
+    "endpoint": "/auth/admin/updateSelfInfo",
+    "http": "POST",
+    "class": "AuthAdminController",
+    "method": "updateSelfInfo",
+    "types": [
+      "AppSaveAuthAdminRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/auth/AuthAdminController.java"
+  },
+  {
+    "endpoint": "/auth/admin/disableAdmin",
+    "http": "POST",
+    "class": "AuthAdminController",
+    "method": "disableAdmin",
+    "types": [
+      "AppChangeAuthAdminRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/auth/AuthAdminController.java"
+  },
+  {
+    "endpoint": "/auth/admin/enableAdmin",
+    "http": "POST",
+    "class": "AuthAdminController",
+    "method": "enableAdmin",
+    "types": [
+      "AppChangeAuthAdminRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/auth/AuthAdminController.java"
+  },
+  {
+    "endpoint": "/auth/admin/getMyInfo",
+    "http": "GET",
+    "class": "AuthAdminController",
+    "method": "getMyInfo",
+    "types": [
+      "AppAuthAdminInfoResponse",
+      "BaseResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/auth/AuthAdminController.java"
+  },
+  {
+    "endpoint": "/auth/admin/checkAdminInfo",
+    "http": "GET",
+    "class": "AuthAdminController",
+    "method": "checkAdminInfo",
+    "types": [
+      "AppAuthAdminDetailResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/auth/AuthAdminController.java"
+  },
+  {
+    "endpoint": "/auth/admin/setPushId",
+    "http": "POST",
+    "class": "AuthAdminController",
+    "method": "setPushId",
+    "types": [
+      "AppAuthAdminSetPushIdRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/auth/AuthAdminController.java"
+  },
+  {
+    "endpoint": "/auth/role/listRole",
+    "http": "GET",
+    "class": "AuthRoleController",
+    "method": "listRole",
+    "types": [
+      "AppAuthRoleListResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/auth/AuthRoleController.java"
+  },
+  {
+    "endpoint": "/auth/role/insertAuthRole",
+    "http": "POST",
+    "class": "AuthRoleController",
+    "method": "insertAuthRole",
+    "types": [
+      "AppSaveAuthRoleRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/auth/AuthRoleController.java"
+  },
+  {
+    "endpoint": "/auth/role/updateAuthRole",
+    "http": "POST",
+    "class": "AuthRoleController",
+    "method": "updateAuthRole",
+    "types": [
+      "AppSaveAuthRoleRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/auth/AuthRoleController.java"
+  },
+  {
+    "endpoint": "/auth/role/deleteAuthRole",
+    "http": "POST",
+    "class": "AuthRoleController",
+    "method": "deleteAuthRole",
+    "types": [
+      "AppDeleteAuthRoleRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/auth/AuthRoleController.java"
+  },
+  {
+    "endpoint": "/auth/role/getRoleDetail",
+    "http": "GET",
+    "class": "AuthRoleController",
+    "method": "getRoleDetail",
+    "types": [
+      "AppAuthRoleDetailResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/auth/AuthRoleController.java"
+  },
+  {
+    "endpoint": "/auth/role/deleteRoleAdmin",
+    "http": "POST",
+    "class": "AuthRoleController",
+    "method": "deleteRoleAdmin",
+    "types": [
+      "AppDeleteRoleAdminRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/auth/AuthRoleController.java"
+  },
+  {
+    "endpoint": "/department/listDepartment",
+    "http": "GET",
+    "class": "DepartmentController",
+    "method": "listDepartment",
+    "types": [
+      "AppDepartmentResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/auth/DepartmentController.java"
+  },
+  {
+    "endpoint": "/department/insertDepartment",
+    "http": "POST",
+    "class": "DepartmentController",
+    "method": "insertDepartment",
+    "types": [
+      "AppInsertDepartmentRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/auth/DepartmentController.java"
+  },
+  {
+    "endpoint": "/department/updateDepartment",
+    "http": "POST",
+    "class": "DepartmentController",
+    "method": "updateDepartment",
+    "types": [
+      "AppUpdateDepartmentRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/auth/DepartmentController.java"
+  },
+  {
+    "endpoint": "/department/deleteDepartment",
+    "http": "POST",
+    "class": "DepartmentController",
+    "method": "deleteDepartment",
+    "types": [
+      "AppDeleteDepartmentRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/auth/DepartmentController.java"
+  },
+  {
+    "endpoint": "/auth/loginByVerification",
+    "http": "POST",
+    "class": "IndexController",
+    "method": "loginByVerification",
+    "types": [
+      "AppAdminLoginResponse",
+      "AppLoginRequest",
+      "BaseResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/auth/IndexController.java"
+  },
+  {
+    "endpoint": "/auth/loginByPassword",
+    "http": "POST",
+    "class": "IndexController",
+    "method": "loginByPassword",
+    "types": [
+      "AppAdminLoginResponse",
+      "AppLoginRequest",
+      "BaseResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/auth/IndexController.java"
+  },
+  {
+    "endpoint": "/auth/resetPassword",
+    "http": "POST",
+    "class": "IndexController",
+    "method": "resetPassword",
+    "types": [
+      "AppResetPasswordRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/auth/IndexController.java"
+  },
+  {
+    "endpoint": "/auth/resetAdminPassword",
+    "http": "POST",
+    "class": "IndexController",
+    "method": "resetAdminPassword",
+    "types": [
+      "AppResetPasswordRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/auth/IndexController.java"
+  },
+  {
+    "endpoint": "/auth/loginOut",
+    "http": "POST",
+    "class": "IndexController",
+    "method": "loginOut",
+    "types": [
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/auth/IndexController.java"
+  },
+  {
+    "endpoint": "/auth/listLoginAdminAccess",
+    "http": "GET",
+    "class": "IndexController",
+    "method": "listLoginAdminAccess",
+    "types": [
+      "AppLoginAdminAccessResponse",
+      "BaseResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/auth/IndexController.java"
+  },
+  {
+    "endpoint": "/auth/miniListLoginAdminAccess",
+    "http": "GET",
+    "class": "IndexController",
+    "method": "miniListLoginAdminAccess",
+    "types": [
+      "BaseResponse",
+      "HttpServletRequest",
+      "MiniAppLoginAdminAccessResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/auth/IndexController.java"
+  },
+  {
+    "endpoint": "/common/adminAction/listAdminAction",
+    "http": "GET",
+    "class": "AdminActionController",
+    "method": "listAdminAction",
+    "types": [
+      "AppListAdminActionDataResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/common/AdminActionController.java"
+  },
+  {
+    "endpoint": "/common/adminPageField/saveAdminPageFieldConfig",
+    "http": "POST",
+    "class": "AdminPageFieldConfigController",
+    "method": "saveAdminPageFieldConfig",
+    "types": [
+      "AppSaveAdminPageFieldConfigRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/common/AdminPageFieldConfigController.java"
+  },
+  {
+    "endpoint": "/common/adminPageField/resetAdminPageFieldConfig",
+    "http": "POST",
+    "class": "AdminPageFieldConfigController",
+    "method": "resetAdminPageFieldConfig",
+    "types": [
+      "AppResetAdminPageFieldConfigRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/common/AdminPageFieldConfigController.java"
+  },
+  {
+    "endpoint": "/common/adminPageField/getAdminPageFieldConfig",
+    "http": "GET",
+    "class": "AdminPageFieldConfigController",
+    "method": "getAdminPageFieldConfig",
+    "types": [
+      "AppAdminPageFieldConfigResponse",
+      "BaseResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/common/AdminPageFieldConfigController.java"
+  },
+  {
+    "endpoint": "/common/banner/saveBanner",
+    "http": "POST",
+    "class": "BannerController",
+    "method": "saveBanner",
+    "types": [
+      "AppBatchSaveBannerRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/common/BannerController.java"
+  },
+  {
+    "endpoint": "/common/banner/listBanner",
+    "http": "GET",
+    "class": "BannerController",
+    "method": "listBanner",
+    "types": [
+      "AppBannerListResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/common/BannerController.java"
+  },
+  {
+    "endpoint": "/common/couponCode/listCouponCode",
+    "http": "GET",
+    "class": "CouponCodeController",
+    "method": "listCouponCode",
+    "types": [
+      "AppCouponCodeResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/common/CouponCodeController.java"
+  },
+  {
+    "endpoint": "/common/couponName/listCouponName",
+    "http": "GET",
+    "class": "CouponNameController",
+    "method": "listCouponName",
+    "types": [
+      "AppCouponNameResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/common/CouponNameController.java"
+  },
+  {
+    "endpoint": "/materialCategory/listMaterialCategory",
+    "http": "GET",
+    "class": "MaterialCategoryController",
+    "method": "listMaterialCategory",
+    "types": [
+      "AppMaterialCategoryListResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/common/MaterialCategoryController.java"
+  },
+  {
+    "endpoint": "/materialCategory/listMaterialCategoryByParentId",
+    "http": "GET",
+    "class": "MaterialCategoryController",
+    "method": "listMaterialCategoryByParentId",
+    "types": [
+      "AppMaterialCategoryListResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/common/MaterialCategoryController.java"
+  },
+  {
+    "endpoint": "/materialCategory/insertMaterialCategory",
+    "http": "POST",
+    "class": "MaterialCategoryController",
+    "method": "insertMaterialCategory",
+    "types": [
+      "AppInsertMaterialCategoryRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/common/MaterialCategoryController.java"
+  },
+  {
+    "endpoint": "/materialCategory/dropMaterialCategory",
+    "http": "POST",
+    "class": "MaterialCategoryController",
+    "method": "dropMaterialCategory",
+    "types": [
+      "AppDragMaterialCategoryRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/common/MaterialCategoryController.java"
+  },
+  {
+    "endpoint": "/materialCategory/updateMaterialCategory",
+    "http": "POST",
+    "class": "MaterialCategoryController",
+    "method": "updateMaterialCategory",
+    "types": [
+      "AppUpdateMaterialCategoryRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/common/MaterialCategoryController.java"
+  },
+  {
+    "endpoint": "/materialCategory/deleteMaterialCategory",
+    "http": "POST",
+    "class": "MaterialCategoryController",
+    "method": "deleteMaterialCategory",
+    "types": [
+      "AppDeleteMaterialCategoryRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/common/MaterialCategoryController.java"
+  },
+  {
+    "endpoint": "/material/listMaterial",
+    "http": "GET",
+    "class": "MaterialController",
+    "method": "listMaterial",
+    "types": [
+      "AppMaterialListResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/common/MaterialController.java"
+  },
+  {
+    "endpoint": "/material/checkViewMaterial",
+    "http": "GET",
+    "class": "MaterialController",
+    "method": "checkViewMaterial",
+    "types": [
+      "AppCheckViewMaterialDetailResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/common/MaterialController.java"
+  },
+  {
+    "endpoint": "/material/getMaterialDetail",
+    "http": "GET",
+    "class": "MaterialController",
+    "method": "getMaterialDetail",
+    "types": [
+      "AppMaterialDetailResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/common/MaterialController.java"
+  },
+  {
+    "endpoint": "/material/insertMaterial",
+    "http": "POST",
+    "class": "MaterialController",
+    "method": "insertMaterial",
+    "types": [
+      "AppInsertMaterialRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/common/MaterialController.java"
+  },
+  {
+    "endpoint": "/material/updateMaterial",
+    "http": "POST",
+    "class": "MaterialController",
+    "method": "updateMaterial",
+    "types": [
+      "AppUpdateMaterialRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/common/MaterialController.java"
+  },
+  {
+    "endpoint": "/material/changeMaterialStatus",
+    "http": "POST",
+    "class": "MaterialController",
+    "method": "changeMaterialStatus",
+    "types": [
+      "AppChangeMaterialStatusRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/common/MaterialController.java"
+  },
+  {
+    "endpoint": "/material/downloadMaterial",
+    "http": "POST",
+    "class": "MaterialController",
+    "method": "downloadMaterial",
+    "types": [
+      "AppDownloadMaterialRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/common/MaterialController.java"
+  },
+  {
+    "endpoint": "/material/listCommonActionMaterial",
+    "http": "GET",
+    "class": "MaterialController",
+    "method": "listCommonActionMaterial",
+    "types": [
+      "AppMaterialListResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/common/MaterialController.java"
+  },
+  {
+    "endpoint": "/common/pageConfig/listPageConfig",
+    "http": "GET",
+    "class": "PageConfigController",
+    "method": "listPageConfig",
+    "types": [
+      "AppPageConfigListResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/common/PageConfigController.java"
+  },
+  {
+    "endpoint": "/common/pageConfig/getPageConfigDetail",
+    "http": "GET",
+    "class": "PageConfigController",
+    "method": "getPageConfigDetail",
+    "types": [
+      "AppPageConfigDetailResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/common/PageConfigController.java"
+  },
+  {
+    "endpoint": "/common/pageConfig/savePageConfig",
+    "http": "POST",
+    "class": "PageConfigController",
+    "method": "savePageConfig",
+    "types": [
+      "AppSavePageConfigRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/common/PageConfigController.java"
+  },
+  {
+    "endpoint": "/common/pageConfig/getPageConfigDetailForUser",
+    "http": "GET",
+    "class": "PageConfigController",
+    "method": "getPageConfigDetailForUser",
+    "types": [
+      "AppPageConfigDetailResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/common/PageConfigController.java"
+  },
+  {
+    "endpoint": "/common/pageConfig/removePageConfig",
+    "http": "POST",
+    "class": "PageConfigController",
+    "method": "removePcPageConfig",
+    "types": [
+      "AppRemovePageConfigRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/common/PageConfigController.java"
+  },
+  {
+    "endpoint": "/common/video/listVideo",
+    "http": "GET",
+    "class": "VideoController",
+    "method": "listVideo",
+    "types": [
+      "AppVideoListResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/common/VideoController.java"
+  },
+  {
+    "endpoint": "/common/video/getVideoDetail",
+    "http": "GET",
+    "class": "VideoController",
+    "method": "getVideoDetail",
+    "types": [
+      "AppVideoDetailResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/common/VideoController.java"
+  },
+  {
+    "endpoint": "/common/video/saveVideo",
+    "http": "POST",
+    "class": "VideoController",
+    "method": "saveVideo",
+    "types": [
+      "AppSaveVideoRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/common/VideoController.java"
+  },
+  {
+    "endpoint": "/common/video/getVideoDetailForUser",
+    "http": "GET",
+    "class": "VideoController",
+    "method": "getVideoDetailForUser",
+    "types": [
+      "AppVideoDetailResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/common/VideoController.java"
+  },
+  {
+    "endpoint": "/common/video/listVideoForUser",
+    "http": "GET",
+    "class": "VideoController",
+    "method": "listVideoForUser",
+    "types": [
+      "AppVideoListResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/common/VideoController.java"
+  },
+  {
+    "endpoint": "/common/video/removeVideo",
+    "http": "POST",
+    "class": "VideoController",
+    "method": "removePcVideo",
+    "types": [
+      "AppRemoveVideoRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/common/VideoController.java"
+  },
+  {
+    "endpoint": "/xiaoke/project/templat/douyin/test/getDouyinOrderInfo",
+    "http": "GET",
+    "class": "DouyinTestController",
+    "method": "getDouyinOrderInfo",
+    "types": [
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/douyin/DouyinTestController.java"
+  },
+  {
+    "endpoint": "/douyin/webhook/receiveWebhook",
+    "http": "POST",
+    "class": "DouyinWebhookController",
+    "method": "receiveWebhook",
+    "types": [
+      "AppDouyinWebhookRequest",
+      "HttpServletRequest",
+      "HttpServletResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/douyin/DouyinWebhookController.java"
+  },
+  {
+    "endpoint": "/douyin/webhook/selfSyncDouyinOrder",
+    "http": "POST",
+    "class": "DouyinWebhookController",
+    "method": "selfSyncDouyinOrder",
+    "types": [
+      "AppDouyinSelfSyncOrderRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/douyin/DouyinWebhookController.java"
+  },
+  {
+    "endpoint": "/goods/goodsCategory/listGoodsCategory",
+    "http": "GET",
+    "class": "GoodsCategoryController",
+    "method": "listGoodsCategory",
+    "types": [
+      "AppGoodsCategoryListResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/goods/GoodsCategoryController.java"
+  },
+  {
+    "endpoint": "/goods/goodsCategory/insertGoodsCategory",
+    "http": "POST",
+    "class": "GoodsCategoryController",
+    "method": "insertGoodsCategory",
+    "types": [
+      "AppInsertGoodsCategoryRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/goods/GoodsCategoryController.java"
+  },
+  {
+    "endpoint": "/goods/goodsCategory/updateGoodsCategory",
+    "http": "POST",
+    "class": "GoodsCategoryController",
+    "method": "updateGoodsCategory",
+    "types": [
+      "AppUpdateGoodsCategoryRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/goods/GoodsCategoryController.java"
+  },
+  {
+    "endpoint": "/goods/goodsCategory/deleteGoodsCategory",
+    "http": "POST",
+    "class": "GoodsCategoryController",
+    "method": "deleteGoodsCategory",
+    "types": [
+      "AppDeleteGoodsCategoryRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/goods/GoodsCategoryController.java"
+  },
+  {
+    "endpoint": "/goods/checkRemoveGoods",
+    "http": "POST",
+    "class": "GoodsController",
+    "method": "checkRemoveGoods",
+    "types": [
+      "AppCheckRemoveSkuAndGoodsRequest",
+      "AppGoodsRemoveCheckResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/goods/GoodsController.java"
+  },
+  {
+    "endpoint": "/goods/getOnlyGoodsDetail",
+    "http": "GET",
+    "class": "GoodsController",
+    "method": "getGoodsDetail",
+    "types": [
+      "AppGoodsDetailResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/goods/GoodsController.java"
+  },
+  {
+    "endpoint": "/goods/editGoodsPrice",
+    "http": "POST",
+    "class": "GoodsController",
+    "method": "editGoodsPrice",
+    "types": [
+      "AppGoodsEditPriceRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/goods/GoodsController.java"
+  },
+  {
+    "endpoint": "/goods/listGoodsByIds",
+    "http": "GET",
+    "class": "GoodsController",
+    "method": "listGoods",
+    "types": [
+      "AppGoodsResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/goods/GoodsController.java"
+  },
+  {
+    "endpoint": "/goods/service/saveService",
+    "http": "POST",
+    "class": "GoodsServiceController",
+    "method": "saveService",
+    "types": [
+      "AppSaveGoodsServiceRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/goods/GoodsServiceController.java"
+  },
+  {
+    "endpoint": "/goods/service/deleteServiceGoods",
+    "http": "POST",
+    "class": "GoodsServiceController",
+    "method": "deleteService",
+    "types": [
+      "AppDeleteGoodsServiceRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/goods/GoodsServiceController.java"
+  },
+  {
+    "endpoint": "/goods/service/upServiceGoods",
+    "http": "POST",
+    "class": "GoodsServiceController",
+    "method": "upServiceGoods",
+    "types": [
+      "AppChangeGoodsServiceStatusRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/goods/GoodsServiceController.java"
+  },
+  {
+    "endpoint": "/goods/service/downServiceGoods",
+    "http": "POST",
+    "class": "GoodsServiceController",
+    "method": "downServiceGoods",
+    "types": [
+      "AppChangeGoodsServiceStatusRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/goods/GoodsServiceController.java"
+  },
+  {
+    "endpoint": "/goods/service/batchUpdateServiceTeacher",
+    "http": "POST",
+    "class": "GoodsServiceController",
+    "method": "batchUpdateServiceTeacher",
+    "types": [
+      "AppBatchUpdateServiceTeacherRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/goods/GoodsServiceController.java"
+  },
+  {
+    "endpoint": "/goods/service/listService",
+    "http": "GET",
+    "class": "GoodsServiceController",
+    "method": "listService",
+    "types": [
+      "AppGoodsServiceListResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/goods/GoodsServiceController.java"
+  },
+  {
+    "endpoint": "/goods/service/getServiceDetail",
+    "http": "GET",
+    "class": "GoodsServiceController",
+    "method": "getServiceDetail",
+    "types": [
+      "AppGoodsServiceDetailResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/goods/GoodsServiceController.java"
+  },
+  {
+    "endpoint": "/user/goods/listGoods",
+    "http": "GET",
+    "class": "UserGoodsController",
+    "method": "listGoods",
+    "types": [
+      "AppUserGoodsListResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/goods/UserGoodsController.java"
+  },
+  {
+    "endpoint": "/user/goods/getGoodsDetail",
+    "http": "GET",
+    "class": "UserGoodsController",
+    "method": "getGoodsDetail",
+    "types": [
+      "AppGoodsDetailResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/goods/UserGoodsController.java"
+  },
+  {
+    "endpoint": "/user/goods/viewGoods",
+    "http": "POST",
+    "class": "UserGoodsController",
+    "method": "viewGoods",
+    "types": [
+      "AppViewGoodsRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/goods/UserGoodsController.java"
+  },
+  {
+    "endpoint": "/user/goods/listGoodsByIds",
+    "http": "GET",
+    "class": "UserGoodsController",
+    "method": "listGoodsByIds",
+    "types": [
+      "AppUserGoodsListResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/goods/UserGoodsController.java"
+  },
+  {
+    "endpoint": "/user/goods/listLastGoods",
+    "http": "GET",
+    "class": "UserGoodsController",
+    "method": "listLastGoods",
+    "types": [
+      "AppUserGoodsListResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/goods/UserGoodsController.java"
+  },
+  {
+    "endpoint": "/user/goods/collectGoods",
+    "http": "POST",
+    "class": "UserGoodsController",
+    "method": "collectGoods",
+    "types": [
+      "AppCollectOrCancelGoodsCodeCheckRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/goods/UserGoodsController.java"
+  },
+  {
+    "endpoint": "/user/goods/cancelCollectGoods",
+    "http": "POST",
+    "class": "UserGoodsController",
+    "method": "cancelCollectGoods",
+    "types": [
+      "AppCollectOrCancelGoodsCodeCheckRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/goods/UserGoodsController.java"
+  },
+  {
+    "endpoint": "/user/goods/listGoodsByGoodsRecommended",
+    "http": "GET",
+    "class": "UserGoodsController",
+    "method": "listGoodsByGoodsRecommended",
+    "types": [
+      "AppGoodsResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/goods/UserGoodsController.java"
+  },
+  {
+    "endpoint": "/marketing/informationCollection/insertInformationCollection",
+    "http": "POST",
+    "class": "InformationCollectionController",
+    "method": "insertInformationCollection",
+    "types": [
+      "AppSaveInformationCollectionRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/marketing/InformationCollectionController.java"
+  },
+  {
+    "endpoint": "/marketing/informationCollection/deleteInformationCollection",
+    "http": "POST",
+    "class": "InformationCollectionController",
+    "method": "deleteInformationCollection",
+    "types": [
+      "AppDeleteInformationCollectionRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/marketing/InformationCollectionController.java"
+  },
+  {
+    "endpoint": "/marketing/informationCollection/updateInformationCollection",
+    "http": "POST",
+    "class": "InformationCollectionController",
+    "method": "updateInformationCollection",
+    "types": [
+      "AppSaveInformationCollectionRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/marketing/InformationCollectionController.java"
+  },
+  {
+    "endpoint": "/marketing/informationCollection/disableInformationCollection",
+    "http": "POST",
+    "class": "InformationCollectionController",
+    "method": "disableInformationCollection",
+    "types": [
+      "AppChangeInformationCollectionStatusRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/marketing/InformationCollectionController.java"
+  },
+  {
+    "endpoint": "/marketing/informationCollection/enableInformationCollection",
+    "http": "POST",
+    "class": "InformationCollectionController",
+    "method": "enableInformationCollection",
+    "types": [
+      "AppChangeInformationCollectionStatusRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/marketing/InformationCollectionController.java"
+  },
+  {
+    "endpoint": "/marketing/informationCollection/listInformationCollection",
+    "http": "GET",
+    "class": "InformationCollectionController",
+    "method": "listInformationCollection",
+    "types": [
+      "AppInformationCollectionListResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/marketing/InformationCollectionController.java"
+  },
+  {
+    "endpoint": "/marketing/informationCollection/listInformationCollectionForUser",
+    "http": "GET",
+    "class": "InformationCollectionController",
+    "method": "listInformationCollectionForUser",
+    "types": [
+      "AppInformationCollectionListResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/marketing/InformationCollectionController.java"
+  },
+  {
+    "endpoint": "/marketing/informationCollection/getInformationCollectionDetail",
+    "http": "GET",
+    "class": "InformationCollectionController",
+    "method": "getInformationCollectionDetail",
+    "types": [
+      "AppInformationCollectionDetailResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/marketing/InformationCollectionController.java"
+  },
+  {
+    "endpoint": "/marketing/informationCollection/getInformationCollectionSimpleInfo",
+    "http": "GET",
+    "class": "InformationCollectionController",
+    "method": "getInformationCollectionSimpleInfo",
+    "types": [
+      "AppInformationCollectionSimpleInfoResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/marketing/InformationCollectionController.java"
+  },
+  {
+    "endpoint": "/marketing/informationCollection/listUserInformationCollection",
+    "http": "GET",
+    "class": "InformationCollectionController",
+    "method": "listUserInformationCollection",
+    "types": [
+      "AppUserInformationCollectionResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/marketing/InformationCollectionController.java"
+  },
+  {
+    "endpoint": "/marketing/informationCollection/listUserInformationCollectionByCollectionId",
+    "http": "GET",
+    "class": "InformationCollectionController",
+    "method": "listUserInformationCollectionByCollectionId",
+    "types": [
+      "AppUserInformationCollectionResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/marketing/InformationCollectionController.java"
+  },
+  {
+    "endpoint": "/marketing/informationCollection/saveUserInformationCollection",
+    "http": "POST",
+    "class": "InformationCollectionController",
+    "method": "saveUserInformationCollection",
+    "types": [
+      "AppSaveUserInformationCollectionRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/marketing/InformationCollectionController.java"
+  },
+  {
+    "endpoint": "/marketing/informationCollection/listUserInformationCollectionForUser",
+    "http": "GET",
+    "class": "InformationCollectionController",
+    "method": "listUserInformationCollectionForUser",
+    "types": [
+      "AppUserInformationCollectionResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/marketing/InformationCollectionController.java"
+  },
+  {
+    "endpoint": "/marketing/informationCollection/listMyInformationCollection",
+    "http": "GET",
+    "class": "InformationCollectionController",
+    "method": "listMyInformationCollection",
+    "types": [
+      "AppUserInformationCollectionResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/marketing/InformationCollectionController.java"
+  },
+  {
+    "endpoint": "/marketing/informationCollection/exportUserInformationCollection",
+    "http": "POST",
+    "class": "InformationCollectionController",
+    "method": "exportUserInformationCollection",
+    "types": [
+      "AppExportUserInformationCollectionRequest",
+      "BaseFileUrlResponse",
+      "BaseResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/marketing/InformationCollectionController.java"
+  },
+  {
+    "endpoint": "/marketing/informationCollection/userCollectionDoAction",
+    "http": "POST",
+    "class": "InformationCollectionController",
+    "method": "userCollectionDoAction",
+    "types": [
+      "AppUserInformationCollectionDoActionRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/marketing/InformationCollectionController.java"
+  },
+  {
+    "endpoint": "/notification/myList",
+    "http": "GET",
+    "class": "NotificationUserController",
+    "method": "myList",
+    "types": [
+      "AppNotificationListResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/notification/NotificationUserController.java"
+  },
+  {
+    "endpoint": "/notification/unreadCount",
+    "http": "GET",
+    "class": "NotificationUserController",
+    "method": "unreadCount",
+    "types": [
+      "AppNotificationUnreadCountResponse",
+      "BaseResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/notification/NotificationUserController.java"
+  },
+  {
+    "endpoint": "/notification/menuBadgeCounts",
+    "http": "GET",
+    "class": "NotificationUserController",
+    "method": "menuBadgeCounts",
+    "types": [
+      "AppMenuBadgeCountsResponse",
+      "BaseResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/notification/NotificationUserController.java"
+  },
+  {
+    "endpoint": "/notification/markRead",
+    "http": "POST",
+    "class": "NotificationUserController",
+    "method": "markRead",
+    "types": [
+      "AppMarkNotificationReadRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/notification/NotificationUserController.java"
+  },
+  {
+    "endpoint": "/notification/markReadByScene",
+    "http": "POST",
+    "class": "NotificationUserController",
+    "method": "markReadByScene",
+    "types": [
+      "AppMarkNotificationReadBySceneRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/notification/NotificationUserController.java"
+  },
+  {
+    "endpoint": "/overview/admin/dashboard",
+    "http": "GET",
+    "class": "AdminOverviewController",
+    "method": "dashboard",
+    "types": [
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/overview/AdminOverviewController.java"
+  },
+  {
+    "endpoint": "/overview/admin/pendingTodos",
+    "http": "GET",
+    "class": "AdminOverviewController",
+    "method": "pendingTodos",
+    "types": [
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/overview/AdminOverviewController.java"
+  },
+  {
+    "endpoint": "/post/savePost",
+    "http": "POST",
+    "class": "PostController",
+    "method": "savePost",
+    "types": [
+      "AppSavePostRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/post/PostController.java"
+  },
+  {
+    "endpoint": "/post/editPost",
+    "http": "POST",
+    "class": "PostController",
+    "method": "editPost",
+    "types": [
+      "AppSavePostRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/post/PostController.java"
+  },
+  {
+    "endpoint": "/post/savePostAnswer",
+    "http": "POST",
+    "class": "PostController",
+    "method": "savePostAnswer",
+    "types": [
+      "AppSavePostAnswerRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/post/PostController.java"
+  },
+  {
+    "endpoint": "/post/savePostAnswerComment",
+    "http": "POST",
+    "class": "PostController",
+    "method": "savePostAnswerComment",
+    "types": [
+      "AppPostAnswerCommentDetailResponse",
+      "AppSavePostAnswerCommentRequest",
+      "BaseResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/post/PostController.java"
+  },
+  {
+    "endpoint": "/post/collectOrUnCollectPost",
+    "http": "POST",
+    "class": "PostController",
+    "method": "collectOrUnCollectPost",
+    "types": [
+      "AppPostOperationRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/post/PostController.java"
+  },
+  {
+    "endpoint": "/post/collectOrUnCollectPostAnswer",
+    "http": "POST",
+    "class": "PostController",
+    "method": "collectOrUnCollectPostAnswer",
+    "types": [
+      "AppPostOperationRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/post/PostController.java"
+  },
+  {
+    "endpoint": "/post/likeOrCancelLikePostAnswer",
+    "http": "POST",
+    "class": "PostController",
+    "method": "likeOrCancelLikePostAnswer",
+    "types": [
+      "AppPostOperationRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/post/PostController.java"
+  },
+  {
+    "endpoint": "/post/likePostAnswerComment",
+    "http": "POST",
+    "class": "PostController",
+    "method": "likePostAnswerComment",
+    "types": [
+      "AppPostOperationRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/post/PostController.java"
+  },
+  {
+    "endpoint": "/post/unLikePostAnswerComment",
+    "http": "POST",
+    "class": "PostController",
+    "method": "unLikePostAnswerComment",
+    "types": [
+      "AppPostOperationRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/post/PostController.java"
+  },
+  {
+    "endpoint": "/post/listPost",
+    "http": "GET",
+    "class": "PostController",
+    "method": "listPost",
+    "types": [
+      "AppPostListResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/post/PostController.java"
+  },
+  {
+    "endpoint": "/post/listPostForAdmin",
+    "http": "GET",
+    "class": "PostController",
+    "method": "listPostForAdmin",
+    "types": [
+      "AppPostListResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/post/PostController.java"
+  },
+  {
+    "endpoint": "/post/getPostById",
+    "http": "GET",
+    "class": "PostController",
+    "method": "getPostById",
+    "types": [
+      "AppPostDetailResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/post/PostController.java"
+  },
+  {
+    "endpoint": "/post/getPostByIdForAdmin",
+    "http": "GET",
+    "class": "PostController",
+    "method": "getPostById",
+    "types": [
+      "AppPostDetailResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/post/PostController.java"
+  },
+  {
+    "endpoint": "/post/listPostAnswer",
+    "http": "GET",
+    "class": "PostController",
+    "method": "listPostAnswer",
+    "types": [
+      "AppPostAnswerListResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/post/PostController.java"
+  },
+  {
+    "endpoint": "/post/listPostAnswerForAdmin",
+    "http": "GET",
+    "class": "PostController",
+    "method": "listPostAnswerForAdmin",
+    "types": [
+      "AppPostAnswerListResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/post/PostController.java"
+  },
+  {
+    "endpoint": "/post/getPostAnswerById",
+    "http": "GET",
+    "class": "PostController",
+    "method": "getPostAnswerById",
+    "types": [
+      "AppPostAnswerDetailResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/post/PostController.java"
+  },
+  {
+    "endpoint": "/post/getPostAnswerByIdForAdmin",
+    "http": "GET",
+    "class": "PostController",
+    "method": "getPostAnswerByIdForAdmin",
+    "types": [
+      "AppPostAnswerDetailResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/post/PostController.java"
+  },
+  {
+    "endpoint": "/post/removeAnswer",
+    "http": "POST",
+    "class": "PostController",
+    "method": "removeAnswer",
+    "types": [
+      "AppRemovePostAnswerRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/post/PostController.java"
+  },
+  {
+    "endpoint": "/post/removePost",
+    "http": "POST",
+    "class": "PostController",
+    "method": "removePost",
+    "types": [
+      "AppRemovePostRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/post/PostController.java"
+  },
+  {
+    "endpoint": "/post/removeComment",
+    "http": "POST",
+    "class": "PostController",
+    "method": "removeComment",
+    "types": [
+      "AppRemovePostAnswerCommentRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/post/PostController.java"
+  },
+  {
+    "endpoint": "/post/removePostForAdmin",
+    "http": "POST",
+    "class": "PostController",
+    "method": "removePostForAdmin",
+    "types": [
+      "AppRemovePostRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/post/PostController.java"
+  },
+  {
+    "endpoint": "/post/removeCommentForAdmin",
+    "http": "POST",
+    "class": "PostController",
+    "method": "removeCommentForAdmin",
+    "types": [
+      "AppRemovePostAnswerCommentRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/post/PostController.java"
+  },
+  {
+    "endpoint": "/post/editAnswer",
+    "http": "POST",
+    "class": "PostController",
+    "method": "editAnswer",
+    "types": [
+      "AppEditPostAnswerRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/post/PostController.java"
+  },
+  {
+    "endpoint": "/post/readPostMessage",
+    "http": "POST",
+    "class": "PostController",
+    "method": "readPostMessage",
+    "types": [
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/post/PostController.java"
+  },
+  {
+    "endpoint": "/post/listPostAnswerComment",
+    "http": "GET",
+    "class": "PostController",
+    "method": "listPostAnswerComment",
+    "types": [
+      "AppPostAnswerCommentResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/post/PostController.java"
+  },
+  {
+    "endpoint": "/post/listPostAnswerCommentForAdmin",
+    "http": "GET",
+    "class": "PostController",
+    "method": "listPostAnswerCommentForAdmin",
+    "types": [
+      "AppPostAnswerCommentResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/post/PostController.java"
+  },
+  {
+    "endpoint": "/post/listPostMessage",
+    "http": "GET",
+    "class": "PostController",
+    "method": "listPostMessage",
+    "types": [
+      "AppPostMessageResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/post/PostController.java"
+  },
+  {
+    "endpoint": "/post/listCollectPost",
+    "http": "GET",
+    "class": "PostController",
+    "method": "listCollectPost",
+    "types": [
+      "AppPostListResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/post/PostController.java"
+  },
+  {
+    "endpoint": "/post/postChangeHandpicked",
+    "http": "POST",
+    "class": "PostController",
+    "method": "postChangeHandpicked",
+    "types": [
+      "AppPostChangeHandpickedRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/post/PostController.java"
+  },
+  {
+    "endpoint": "/post/postChangeStatus",
+    "http": "POST",
+    "class": "PostController",
+    "method": "postChangeStatus",
+    "types": [
+      "AppPostChangeStatusRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/post/PostController.java"
+  },
+  {
+    "endpoint": "/post/checkPost",
+    "http": "POST",
+    "class": "PostController",
+    "method": "checkPost",
+    "types": [
+      "AppCheckPostRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/post/PostController.java"
+  },
+  {
+    "endpoint": "/post/checkComment",
+    "http": "POST",
+    "class": "PostController",
+    "method": "checkComment",
+    "types": [
+      "AppCheckCommentRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/post/PostController.java"
+  },
+  {
+    "endpoint": "/post/listPostCollectOperation",
+    "http": "GET",
+    "class": "PostController",
+    "method": "listPostLikeOperation",
+    "types": [
+      "AppPostOperationResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/post/PostController.java"
+  },
+  {
+    "endpoint": "/system/developerParamConfig/list",
+    "http": "GET",
+    "class": "DeveloperParamConfigController",
+    "method": "list",
+    "types": [
+      "AppDeveloperParamConfigResponse",
+      "BaseResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/system/DeveloperParamConfigController.java"
+  },
+  {
+    "endpoint": "/system/developerParamConfig/update",
+    "http": "POST",
+    "class": "DeveloperParamConfigController",
+    "method": "update",
+    "types": [
+      "AppUpdateDeveloperParamRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/system/DeveloperParamConfigController.java"
+  },
+  {
+    "endpoint": "/system/developerParamConfig/updateStatus",
+    "http": "POST",
+    "class": "DeveloperParamConfigController",
+    "method": "updateStatus",
+    "types": [
+      "AppUpdateDeveloperParamStatusRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/system/DeveloperParamConfigController.java"
+  },
+  {
+    "endpoint": "/system/developerParamConfig/notifyPlaceholders",
+    "http": "GET",
+    "class": "DeveloperParamConfigController",
+    "method": "notifyPlaceholders",
+    "types": [
+      "AppNotifyPlaceholderResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/system/DeveloperParamConfigController.java"
+  },
+  {
+    "endpoint": "/system/developerParamConfig/testWebhook",
+    "http": "POST",
+    "class": "DeveloperParamConfigController",
+    "method": "testWebhook",
+    "types": [
+      "AppTestDeveloperWebhookRequest",
+      "AppTestDeveloperWebhookResponse",
+      "BaseResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/system/DeveloperParamConfigController.java"
+  },
+  {
+    "endpoint": "/system/notification/send",
+    "http": "POST",
+    "class": "NotificationController",
+    "method": "send",
+    "types": [
+      "AppSendNotificationRequest",
+      "AppSendNotificationResponse",
+      "BaseResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/system/NotificationController.java"
+  },
+  {
+    "endpoint": "/system/notification/list",
+    "http": "GET",
+    "class": "NotificationController",
+    "method": "list",
+    "types": [
+      "AppNotificationListResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/system/NotificationController.java"
+  },
+  {
+    "endpoint": "/system/notification/myList",
+    "http": "GET",
+    "class": "NotificationController",
+    "method": "myList",
+    "types": [
+      "AppNotificationListResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/system/NotificationController.java"
+  },
+  {
+    "endpoint": "/system/notification/unreadCount",
+    "http": "GET",
+    "class": "NotificationController",
+    "method": "unreadCount",
+    "types": [
+      "AppNotificationUnreadCountResponse",
+      "BaseResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/system/NotificationController.java"
+  },
+  {
+    "endpoint": "/system/notification/markRead",
+    "http": "POST",
+    "class": "NotificationController",
+    "method": "markRead",
+    "types": [
+      "AppMarkNotificationReadRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/system/NotificationController.java"
+  },
+  {
+    "endpoint": "/system/notification/recipientList",
+    "http": "GET",
+    "class": "NotificationController",
+    "method": "recipientList",
+    "types": [
+      "AppNotificationRecipientListResponse",
+      "BaseResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/system/NotificationController.java"
+  },
+  {
+    "endpoint": "/teach/campusClassroom/saveCampusClassroom",
+    "http": "POST",
+    "class": "CampusClassroomController",
+    "method": "saveCampusClassroom",
+    "types": [
+      "AppSaveCampusClassroomRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/CampusClassroomController.java"
+  },
+  {
+    "endpoint": "/teach/campusClassroom/removeCampusClassroom",
+    "http": "POST",
+    "class": "CampusClassroomController",
+    "method": "removeCampusClassroom",
+    "types": [
+      "AppRemoveCampusClassroomRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/CampusClassroomController.java"
+  },
+  {
+    "endpoint": "/teach/campusClassroom/listCampusClassroom",
+    "http": "GET",
+    "class": "CampusClassroomController",
+    "method": "listCampusClassroom",
+    "types": [
+      "AppCampusClassroomResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/CampusClassroomController.java"
+  },
+  {
+    "endpoint": "/teach/campus/saveCampus",
+    "http": "POST",
+    "class": "CampusController",
+    "method": "saveCampus",
+    "types": [
+      "AppSaveCampusRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/CampusController.java"
+  },
+  {
+    "endpoint": "/teach/campus/removeCampus",
+    "http": "POST",
+    "class": "CampusController",
+    "method": "removeCampus",
+    "types": [
+      "AppRemoveCampusRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/CampusController.java"
+  },
+  {
+    "endpoint": "/teach/campus/getCampusDetail",
+    "http": "GET",
+    "class": "CampusController",
+    "method": "getCampusDetail",
+    "types": [
+      "AppCampusDetailResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/CampusController.java"
+  },
+  {
+    "endpoint": "/teach/campus/listCampus",
+    "http": "GET",
+    "class": "CampusController",
+    "method": "listCampus",
+    "types": [
+      "AppCampusResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/CampusController.java"
+  },
+  {
+    "endpoint": "/teach/campus/listMyCampus",
+    "http": "GET",
+    "class": "CampusController",
+    "method": "listMyCampus",
+    "types": [
+      "AppCampusResponse",
+      "BaseResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/CampusController.java"
+  },
+  {
+    "endpoint": "/teach/schedule/saveSchedule",
+    "http": "POST",
+    "class": "ScheduleController",
+    "method": "saveSchedule",
+    "types": [
+      "AppSaveScheduleRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/ScheduleController.java"
+  },
+  {
+    "endpoint": "/teach/schedule/removeSchedule",
+    "http": "POST",
+    "class": "ScheduleController",
+    "method": "removeSchedule",
+    "types": [
+      "AppRemoveScheduleRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/ScheduleController.java"
+  },
+  {
+    "endpoint": "/teach/schedule/listSchedule",
+    "http": "GET",
+    "class": "ScheduleController",
+    "method": "listSchedule",
+    "types": [
+      "AppScheduleResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/ScheduleController.java"
+  },
+  {
+    "endpoint": "/teach/subject/saveSubject",
+    "http": "POST",
+    "class": "SubjectController",
+    "method": "saveSubject",
+    "types": [
+      "AppSaveSubjectRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/SubjectController.java"
+  },
+  {
+    "endpoint": "/teach/subject/removeSubject",
+    "http": "POST",
+    "class": "SubjectController",
+    "method": "removeSubject",
+    "types": [
+      "AppRemoveSubjectRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/SubjectController.java"
+  },
+  {
+    "endpoint": "/teach/subject/listSubject",
+    "http": "GET",
+    "class": "SubjectController",
+    "method": "listSubject",
+    "types": [
+      "AppSubjectResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/SubjectController.java"
+  },
+  {
+    "endpoint": "/teach/subject/listSubjectForCustomer",
+    "http": "GET",
+    "class": "SubjectController",
+    "method": "listSubjectForUser",
+    "types": [
+      "AppSubjectResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/SubjectController.java"
+  },
+  {
+    "endpoint": "/teach/teacher/saveTeacher",
+    "http": "POST",
+    "class": "TeacherController",
+    "method": "saveTeacher",
+    "types": [
+      "AppSaveTeacherRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/TeacherController.java"
+  },
+  {
+    "endpoint": "/teach/teacher/saveTeacherCampusSort",
+    "http": "POST",
+    "class": "TeacherController",
+    "method": "saveTeacherCampusSort",
+    "types": [
+      "AppSaveTeacherCampusSortRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/TeacherController.java"
+  },
+  {
+    "endpoint": "/teach/teacher/disableTeacher",
+    "http": "POST",
+    "class": "TeacherController",
+    "method": "disableTeacher",
+    "types": [
+      "AppChangeTeacherStatusRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/TeacherController.java"
+  },
+  {
+    "endpoint": "/teach/teacher/enableTeacher",
+    "http": "POST",
+    "class": "TeacherController",
+    "method": "enableTeacher",
+    "types": [
+      "AppChangeTeacherStatusRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/TeacherController.java"
+  },
+  {
+    "endpoint": "/teach/teacher/listTeacher",
+    "http": "GET",
+    "class": "TeacherController",
+    "method": "listTeacher",
+    "types": [
+      "AppTeacherListResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/TeacherController.java"
+  },
+  {
+    "endpoint": "/teach/teacher/getTeacherDetail",
+    "http": "GET",
+    "class": "TeacherController",
+    "method": "getTeacherDetail",
+    "types": [
+      "AppTeacherDetailResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/TeacherController.java"
+  },
+  {
+    "endpoint": "/teach/teacher/listTeacherForCustomer",
+    "http": "GET",
+    "class": "TeacherController",
+    "method": "listTeacherForCustomer",
+    "types": [
+      "AppTeacherListResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/TeacherController.java"
+  },
+  {
+    "endpoint": "/teach/teacher/getTeacherDetailForCustomer",
+    "http": "GET",
+    "class": "TeacherController",
+    "method": "getTeacherDetailForCustomer",
+    "types": [
+      "AppTeacherDetailResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/TeacherController.java"
+  },
+  {
+    "endpoint": "/teach/teacher/listTeacherByGoodsId",
+    "http": "GET",
+    "class": "TeacherController",
+    "method": "listTeacherByOrder",
+    "types": [
+      "AppTeacherListResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/TeacherController.java"
+  },
+  {
+    "endpoint": "/teach/teacher/listTeacherGoodsAndCampus",
+    "http": "GET",
+    "class": "TeacherController",
+    "method": "listTeacherGoodsAndCampus",
+    "types": [
+      "AppTeacherGoodsAndCampusResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/TeacherController.java"
+  },
+  {
+    "endpoint": "/teach/teacher/listMyTeacher",
+    "http": "GET",
+    "class": "TeacherController",
+    "method": "listMyTeacher",
+    "types": [
+      "AppTeacherListResponse",
+      "BaseResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/TeacherController.java"
+  },
+  {
+    "endpoint": "/teach/scheduleConfig/saveTeacherScheduleConfig",
+    "http": "POST",
+    "class": "TeacherScheduleConfigController",
+    "method": "saveTeacherScheduleConfig",
+    "types": [
+      "AppSaveTeacherScheduleConfigRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/TeacherScheduleConfigController.java"
+  },
+  {
+    "endpoint": "/teach/scheduleConfig/listTeacherSchedule",
+    "http": "GET",
+    "class": "TeacherScheduleConfigController",
+    "method": "listTeacherSchedule",
+    "types": [
+      "AppTeacherScheduleListResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/TeacherScheduleConfigController.java"
+  },
+  {
+    "endpoint": "/teach/scheduleConfig/getTeacherScheduleDetail",
+    "http": "GET",
+    "class": "TeacherScheduleConfigController",
+    "method": "getTeacherScheduleDetail",
+    "types": [
+      "AppTeacherScheduleDetailResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/TeacherScheduleConfigController.java"
+  },
+  {
+    "endpoint": "/teach/scheduleConfig/listTeacherScheduleDateForCustomer",
+    "http": "GET",
+    "class": "TeacherScheduleConfigController",
+    "method": "listTeacherScheduleDate",
+    "types": [
+      "AppTeacherScheduleDateResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/TeacherScheduleConfigController.java"
+  },
+  {
+    "endpoint": "/teach/scheduleConfig/listMyScheduleDate",
+    "http": "GET",
+    "class": "TeacherScheduleConfigController",
+    "method": "listTeacherScheduleDate",
+    "types": [
+      "AppTeacherScheduleDateResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/TeacherScheduleConfigController.java"
+  },
+  {
+    "endpoint": "/teach/scheduleConfig/listScheduleDate",
+    "http": "GET",
+    "class": "TeacherScheduleConfigController",
+    "method": "listScheduleDate",
+    "types": [
+      "AppTeacherScheduleDateResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/TeacherScheduleConfigController.java"
+  },
+  {
+    "endpoint": "/teach/scheduleConfig/getTeacherScheduleDateDetailForCustomer",
+    "http": "GET",
+    "class": "TeacherScheduleConfigController",
+    "method": "getTeacherScheduleDateDetailForCustomer",
+    "types": [
+      "AppTeacherScheduleDateDetailResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/TeacherScheduleConfigController.java"
+  },
+  {
+    "endpoint": "/teach/scheduleConfig/listCampusScheduleDate",
+    "http": "GET",
+    "class": "TeacherScheduleConfigController",
+    "method": "listCampusScheduleDate",
+    "types": [
+      "AppCampusScheduleDateResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/TeacherScheduleConfigController.java"
+  },
+  {
+    "endpoint": "/teach/scheduleConfig/listCampusScheduleDateForManual",
+    "http": "GET",
+    "class": "TeacherScheduleConfigController",
+    "method": "listCampusScheduleDateForManual",
+    "types": [
+      "AppTeacherScheduleDateResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/TeacherScheduleConfigController.java"
+  },
+  {
+    "endpoint": "/teach/scheduleConfig/saveCampusScheduleDateForManual",
+    "http": "POST",
+    "class": "TeacherScheduleConfigController",
+    "method": "saveCampusScheduleDateForManual",
+    "types": [
+      "AppSaveTeacherScheduleDateRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/TeacherScheduleConfigController.java"
+  },
+  {
+    "endpoint": "/teach/scheduleConfig/removeCampusScheduleDateForManual",
+    "http": "POST",
+    "class": "TeacherScheduleConfigController",
+    "method": "removeCampusScheduleDateForManual",
+    "types": [
+      "AppRemoveTeacherScheduleDateRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/TeacherScheduleConfigController.java"
+  },
+  {
+    "endpoint": "/teach/scheduleConfig/batchUpdateScheduleDateMaxStudentAmount",
+    "http": "POST",
+    "class": "TeacherScheduleConfigController",
+    "method": "batchUpdateScheduleDateMaxStudentAmount",
+    "types": [
+      "AppBatchUpdateTeacherScheduleDateMaxStudentRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/TeacherScheduleConfigController.java"
+  },
+  {
+    "endpoint": "/teach/scheduleConfig/listCampusScheduleDateStat",
+    "http": "GET",
+    "class": "TeacherScheduleConfigController",
+    "method": "listCampusScheduleDateStat",
+    "types": [
+      "AppCampusScheduleDateStatResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/TeacherScheduleConfigController.java"
+  },
+  {
+    "endpoint": "/teach/scheduleConfig/courseSummary",
+    "http": "GET",
+    "class": "TeacherScheduleConfigController",
+    "method": "courseSummary",
+    "types": [
+      "AppCourseSummaryResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/TeacherScheduleConfigController.java"
+  },
+  {
+    "endpoint": "/teach/tag/saveTeacherTag",
+    "http": "POST",
+    "class": "TeacherTagController",
+    "method": "saveTeacherTag",
+    "types": [
+      "AppSaveTeacherTagRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/TeacherTagController.java"
+  },
+  {
+    "endpoint": "/teach/tag/removeTeacherTag",
+    "http": "POST",
+    "class": "TeacherTagController",
+    "method": "removeTeacherTag",
+    "types": [
+      "AppRemoveTeacherTagRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/TeacherTagController.java"
+  },
+  {
+    "endpoint": "/teach/tag/listTeacherTag",
+    "http": "GET",
+    "class": "TeacherTagController",
+    "method": "listTeacherTag",
+    "types": [
+      "AppTeacherTagResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/TeacherTagController.java"
+  },
+  {
+    "endpoint": "/teach/teachingModeConfig/saveTeacherTeachingModeConfig",
+    "http": "POST",
+    "class": "TeacherTeachingModeConfigController",
+    "method": "saveTeacherTeachingModeConfig",
+    "types": [
+      "AppSaveTeacherTeachingModeConfigRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/TeacherTeachingModeConfigController.java"
+  },
+  {
+    "endpoint": "/teach/teachingModeConfig/listTeacherTeachingModeConfig",
+    "http": "GET",
+    "class": "TeacherTeachingModeConfigController",
+    "method": "listTeacherTeachingModeConfig",
+    "types": [
+      "AppTeacherTeachingModeConfigResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/teach/TeacherTeachingModeConfigController.java"
+  },
+  {
+    "endpoint": "/order/admin/rechargeMoney",
+    "http": "POST",
+    "class": "AdminOrderController",
+    "method": "rechargeMoney",
+    "types": [
+      "AppRechargeMoneyRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/trade/AdminOrderController.java"
+  },
+  {
+    "endpoint": "/order/admin/checkRechargeMoney",
+    "http": "POST",
+    "class": "AdminOrderController",
+    "method": "checkRechargeMoney",
+    "types": [
+      "AppCheckRechargeMoneyRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/trade/AdminOrderController.java"
+  },
+  {
+    "endpoint": "/order/admin/updateRechargeReceiptNo",
+    "http": "POST",
+    "class": "AdminOrderController",
+    "method": "updateRechargeReceiptNo",
+    "types": [
+      "AppUpdateRechargeReceiptNoRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/trade/AdminOrderController.java"
+  },
+  {
+    "endpoint": "/order/admin/saveUserCoupon",
+    "http": "POST",
+    "class": "AdminOrderController",
+    "method": "saveUserCoupon",
+    "types": [
+      "AppSaveUserCouponRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/trade/AdminOrderController.java"
+  },
+  {
+    "endpoint": "/order/admin/checkUserCoupon",
+    "http": "POST",
+    "class": "AdminOrderController",
+    "method": "checkUserCoupon",
+    "types": [
+      "AppCheckUserCouponRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/trade/AdminOrderController.java"
+  },
+  {
+    "endpoint": "/order/admin/addPersonalAmount",
+    "http": "POST",
+    "class": "AdminOrderController",
+    "method": "addPersonalAmount",
+    "types": [
+      "AppSavePersonalAmountRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/trade/AdminOrderController.java"
+  },
+  {
+    "endpoint": "/order/admin/checkPersonalAmount",
+    "http": "POST",
+    "class": "AdminOrderController",
+    "method": "checkPersonalAmount",
+    "types": [
+      "AppCheckPersonalAmountRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/trade/AdminOrderController.java"
+  },
+  {
+    "endpoint": "/order/admin/checkUserOrderRefund",
+    "http": "POST",
+    "class": "AdminOrderController",
+    "method": "checkUserOrderRefund",
+    "types": [
+      "AppCheckUserOrderRefundRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/trade/AdminOrderController.java"
+  },
+  {
+    "endpoint": "/order/admin/listStudioProductRechargeConsumeDetail",
+    "http": "GET",
+    "class": "AdminStudioReportController",
+    "method": "listStudioProductRechargeConsumeDetail",
+    "types": [
+      "AppStudioReportResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/trade/AdminStudioReportController.java"
+  },
+  {
+    "endpoint": "/order/admin/listStudioProductRechargeConsumeSummary",
+    "http": "GET",
+    "class": "AdminStudioReportController",
+    "method": "listStudioProductRechargeConsumeSummary",
+    "types": [
+      "AppStudioReportResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/trade/AdminStudioReportController.java"
+  },
+  {
+    "endpoint": "/order/admin/listStudioCourseRechargeConsumeDetail",
+    "http": "GET",
+    "class": "AdminStudioReportController",
+    "method": "listStudioCourseRechargeConsumeDetail",
+    "types": [
+      "AppStudioReportResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/trade/AdminStudioReportController.java"
+  },
+  {
+    "endpoint": "/order/admin/listStudioCourseRechargeConsumeSummary",
+    "http": "GET",
+    "class": "AdminStudioReportController",
+    "method": "listStudioCourseRechargeConsumeSummary",
+    "types": [
+      "AppStudioReportResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/trade/AdminStudioReportController.java"
+  },
+  {
+    "endpoint": "/order/admin/exportStudioProductRechargeConsume",
+    "http": "POST",
+    "class": "AdminStudioReportController",
+    "method": "exportStudioProductRechargeConsume",
+    "types": [
+      "AppStudioReportQueryRequest",
+      "BaseFileUrlResponse",
+      "BaseResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/trade/AdminStudioReportController.java"
+  },
+  {
+    "endpoint": "/order/admin/exportStudioCourseRechargeConsume",
+    "http": "POST",
+    "class": "AdminStudioReportController",
+    "method": "exportStudioCourseRechargeConsume",
+    "types": [
+      "AppStudioReportQueryRequest",
+      "BaseFileUrlResponse",
+      "BaseResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/trade/AdminStudioReportController.java"
+  },
+  {
+    "endpoint": "/order/admin/listStudioPerformanceSummary",
+    "http": "GET",
+    "class": "AdminStudioReportController",
+    "method": "listStudioPerformanceSummary",
+    "types": [
+      "AppStudioReportResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/trade/AdminStudioReportController.java"
+  },
+  {
+    "endpoint": "/order/admin/listStudioPerformance",
+    "http": "GET",
+    "class": "AdminStudioReportController",
+    "method": "listStudioPerformance",
+    "types": [
+      "AppStudioReportResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/trade/AdminStudioReportController.java"
+  },
+  {
+    "endpoint": "/order/admin/exportStudioPerformance",
+    "http": "POST",
+    "class": "AdminStudioReportController",
+    "method": "exportStudioPerformance",
+    "types": [
+      "AppStudioReportQueryRequest",
+      "BaseFileUrlResponse",
+      "BaseResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/trade/AdminStudioReportController.java"
+  },
+  {
+    "endpoint": "/order/admin/listOnlineOrderConsumeSummary",
+    "http": "POST",
+    "class": "AdminStudioReportController",
+    "method": "listOnlineOrderConsumeSummary",
+    "types": [
+      "AppStudioReportQueryRequest",
+      "AppStudioReportResponse",
+      "BaseResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/trade/AdminStudioReportController.java"
+  },
+  {
+    "endpoint": "/order/admin/listOnlineOrderConsumeDetail",
+    "http": "POST",
+    "class": "AdminStudioReportController",
+    "method": "listOnlineOrderConsumeDetail",
+    "types": [
+      "AppStudioReportQueryRequest",
+      "AppStudioReportResponse",
+      "BaseResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/trade/AdminStudioReportController.java"
+  },
+  {
+    "endpoint": "/order/admin/exportOnlineOrderConsume",
+    "http": "POST",
+    "class": "AdminStudioReportController",
+    "method": "exportOnlineOrderConsume",
+    "types": [
+      "AppStudioReportQueryRequest",
+      "BaseFileUrlResponse",
+      "BaseResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/trade/AdminStudioReportController.java"
+  },
+  {
+    "endpoint": "/order/admin/listTeacherPerformanceSummary",
+    "http": "GET",
+    "class": "AdminStudioReportController",
+    "method": "listTeacherPerformanceSummary",
+    "types": [
+      "AppStudioReportResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/trade/AdminStudioReportController.java"
+  },
+  {
+    "endpoint": "/order/admin/listTeacherPerformance",
+    "http": "GET",
+    "class": "AdminStudioReportController",
+    "method": "listTeacherPerformance",
+    "types": [
+      "AppStudioReportResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/trade/AdminStudioReportController.java"
+  },
+  {
+    "endpoint": "/order/admin/exportTeacherPerformance",
+    "http": "POST",
+    "class": "AdminStudioReportController",
+    "method": "exportTeacherPerformance",
+    "types": [
+      "AppStudioReportQueryRequest",
+      "BaseFileUrlResponse",
+      "BaseResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/trade/AdminStudioReportController.java"
+  },
+  {
+    "endpoint": "/order/admin/listGoodReviewDetail",
+    "http": "GET",
+    "class": "AdminStudioReportController",
+    "method": "listGoodReviewDetail",
+    "types": [
+      "AppStudioReportResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/trade/AdminStudioReportController.java"
+  },
+  {
+    "endpoint": "/order/admin/exportGoodReviewDetail",
+    "http": "POST",
+    "class": "AdminStudioReportController",
+    "method": "exportGoodReviewDetail",
+    "types": [
+      "AppStudioReportQueryRequest",
+      "BaseFileUrlResponse",
+      "BaseResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/trade/AdminStudioReportController.java"
+  },
+  {
+    "endpoint": "/order/admin/listClassHoursDetail",
+    "http": "GET",
+    "class": "AdminStudioReportController",
+    "method": "listClassHoursDetail",
+    "types": [
+      "AppStudioReportResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/trade/AdminStudioReportController.java"
+  },
+  {
+    "endpoint": "/order/admin/exportClassHoursDetail",
+    "http": "POST",
+    "class": "AdminStudioReportController",
+    "method": "exportClassHoursDetail",
+    "types": [
+      "AppStudioReportQueryRequest",
+      "BaseFileUrlResponse",
+      "BaseResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/trade/AdminStudioReportController.java"
+  },
+  {
+    "endpoint": "/order/admin/listCoursePerformanceDetail",
+    "http": "GET",
+    "class": "AdminStudioReportController",
+    "method": "listCoursePerformanceDetail",
+    "types": [
+      "AppStudioReportResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/trade/AdminStudioReportController.java"
+  },
+  {
+    "endpoint": "/order/admin/exportCoursePerformanceDetail",
+    "http": "POST",
+    "class": "AdminStudioReportController",
+    "method": "exportCoursePerformanceDetail",
+    "types": [
+      "AppStudioReportQueryRequest",
+      "BaseFileUrlResponse",
+      "BaseResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/trade/AdminStudioReportController.java"
+  },
+  {
+    "endpoint": "/order/admin/listFulfillmentDataSummary",
+    "http": "GET",
+    "class": "AdminStudioReportController",
+    "method": "listFulfillmentDataSummary",
+    "types": [
+      "AppStudioReportResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/trade/AdminStudioReportController.java"
+  },
+  {
+    "endpoint": "/order/admin/listFulfillmentDataDetail",
+    "http": "GET",
+    "class": "AdminStudioReportController",
+    "method": "listFulfillmentDataDetail",
+    "types": [
+      "AppStudioReportResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/trade/AdminStudioReportController.java"
+  },
+  {
+    "endpoint": "/order/admin/listFulfillmentData",
+    "http": "GET",
+    "class": "AdminStudioReportController",
+    "method": "listFulfillmentData",
+    "types": [
+      "AppStudioReportResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/trade/AdminStudioReportController.java"
+  },
+  {
+    "endpoint": "/order/admin/exportFulfillmentData",
+    "http": "POST",
+    "class": "AdminStudioReportController",
+    "method": "exportFulfillmentData",
+    "types": [
+      "AppStudioReportQueryRequest",
+      "BaseFileUrlResponse",
+      "BaseResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/trade/AdminStudioReportController.java"
+  },
+  {
+    "endpoint": "/order/admin/updateFulfillmentEventOperator",
+    "http": "POST",
+    "class": "AdminStudioReportController",
+    "method": "updateFulfillmentEventOperator",
+    "types": [
+      "AppUpdateFulfillmentOperatorRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/trade/AdminStudioReportController.java"
+  },
+  {
+    "endpoint": "/order/admin/listProductOutboundDetail",
+    "http": "GET",
+    "class": "AdminStudioReportController",
+    "method": "listProductOutboundDetail",
+    "types": [
+      "AppStudioReportResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/trade/AdminStudioReportController.java"
+  },
+  {
+    "endpoint": "/order/admin/exportProductOutboundDetail",
+    "http": "POST",
+    "class": "AdminStudioReportController",
+    "method": "exportProductOutboundDetail",
+    "types": [
+      "AppStudioReportQueryRequest",
+      "BaseFileUrlResponse",
+      "BaseResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/trade/AdminStudioReportController.java"
+  },
+  {
+    "endpoint": "/order/admin/listOrderRemind",
+    "http": "POST",
+    "class": "OrderRemindController",
+    "method": "listOrderRemind",
+    "types": [
+      "AppOrderRemindListRequest",
+      "AppOrderRemindListResponse",
+      "BaseResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/trade/OrderRemindController.java"
+  },
+  {
+    "endpoint": "/user/admin/getUserDetail",
+    "http": "GET",
+    "class": "AdminUserController",
+    "method": "getUserDetail",
+    "types": [
+      "AppUserDetailResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/user/AdminUserController.java"
+  },
+  {
+    "endpoint": "/user/admin/checkUserInfo",
+    "http": "GET",
+    "class": "AdminUserController",
+    "method": "checkUserInfo",
+    "types": [
+      "AppUserDetailResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/user/AdminUserController.java"
+  },
+  {
+    "endpoint": "/user/admin/checkUserCandidates",
+    "http": "GET",
+    "class": "AdminUserController",
+    "method": "checkUserCandidates",
+    "types": [
+      "AppCheckUserCandidatesResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/user/AdminUserController.java"
+  },
+  {
+    "endpoint": "/user/admin/searchUser",
+    "http": "GET",
+    "class": "AdminUserController",
+    "method": "searchUser",
+    "types": [
+      "AppListUserResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/user/AdminUserController.java"
+  },
+  {
+    "endpoint": "/user/admin/saveUser",
+    "http": "POST",
+    "class": "AdminUserController",
+    "method": "saveUser",
+    "types": [
+      "AppSaveUserRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/user/AdminUserController.java"
+  },
+  {
+    "endpoint": "/user/admin/enableUser",
+    "http": "POST",
+    "class": "AdminUserController",
+    "method": "enableUser",
+    "types": [
+      "AppChangeUserStatusRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/user/AdminUserController.java"
+  },
+  {
+    "endpoint": "/user/admin/updateUser",
+    "http": "POST",
+    "class": "AdminUserController",
+    "method": "updateUser",
+    "types": [
+      "AppUpdateUserInfoRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/user/AdminUserController.java"
+  },
+  {
+    "endpoint": "/user/admin/disableUser",
+    "http": "POST",
+    "class": "AdminUserController",
+    "method": "disableUser",
+    "types": [
+      "AppChangeUserStatusRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/user/AdminUserController.java"
+  },
+  {
+    "endpoint": "/user/admin/bindAdmin",
+    "http": "POST",
+    "class": "AdminUserController",
+    "method": "bindAdmin",
+    "types": [
+      "AppUserBindAdminRequest",
+      "BaseEmptyResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/user/AdminUserController.java"
+  },
+  {
+    "endpoint": "/user/admin/listUserCoupon",
+    "http": "GET",
+    "class": "AdminUserController",
+    "method": "listUserCoupon",
+    "types": [
+      "AppListUserCouponResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/user/AdminUserController.java"
+  },
+  {
+    "endpoint": "/user/admin/listUserMobileChangeLog",
+    "http": "GET",
+    "class": "AdminUserController",
+    "method": "listUserMobileChangeLog",
+    "types": [
+      "AppListUserMobileChangeLogResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/user/AdminUserController.java"
+  },
+  {
+    "endpoint": "/user/admin/queryUserCoupon",
+    "http": "GET",
+    "class": "AdminUserController",
+    "method": "queryUserCoupon",
+    "types": [
+      "AppListUserCouponResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/user/AdminUserController.java"
+  },
+  {
+    "endpoint": "/user/admin/listUserRechargeRecord",
+    "http": "GET",
+    "class": "AdminUserController",
+    "method": "listUserRechargeRecord",
+    "types": [
+      "AppListUserRechargeRecordResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/user/AdminUserController.java"
+  },
+  {
+    "endpoint": "/user/admin/listUserPersonalRecord",
+    "http": "GET",
+    "class": "AdminUserController",
+    "method": "listUserPersonalRecord",
+    "types": [
+      "AppListUserPersonalRecordResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/user/AdminUserController.java"
+  },
+  {
+    "endpoint": "/user/admin/refundBalanceAndCoupon",
+    "http": "POST",
+    "class": "AdminUserController",
+    "method": "refundBalanceAndCoupon",
+    "types": [
+      "AppUserRefundBalanceAndCouponRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/user/AdminUserController.java"
+  },
+  {
+    "endpoint": "/user/admin/checkRefundBalanceAndCoupon",
+    "http": "POST",
+    "class": "AdminUserController",
+    "method": "checkRefundBalanceAndCoupon",
+    "types": [
+      "AppCheckUserRefundBalanceAndCouponRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/user/AdminUserController.java"
+  },
+  {
+    "endpoint": "/user/admin/listUserRefundBalanceAndCouponRecord",
+    "http": "GET",
+    "class": "AdminUserController",
+    "method": "listUserRefundBalanceAndCouponRecord",
+    "types": [
+      "AppUserRefundBalanceAndCouponRecordResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/user/AdminUserController.java"
+  },
+  {
+    "endpoint": "/user/admin/getUserRefundBalanceAndCouponRecordDetail",
+    "http": "GET",
+    "class": "AdminUserController",
+    "method": "getUserRefundBalanceAndCouponRecordDetail",
+    "types": [
+      "AppUserRefundBalanceAndCouponRecordDetailResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/user/AdminUserController.java"
+  },
+  {
+    "endpoint": "/user/admin/listUserRechargeStatistics",
+    "http": "GET",
+    "class": "AdminUserController",
+    "method": "listUserRechargeStatistics",
+    "types": [
+      "AppUserRechargeRecordDataResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/user/AdminUserController.java"
+  },
+  {
+    "endpoint": "/user/getMyInfo",
+    "http": "GET",
+    "class": "UserController",
+    "method": "getMyInfo",
+    "types": [
+      "AppUserDetailResponse",
+      "BaseResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/user/UserController.java"
+  },
+  {
+    "endpoint": "/user/listMyCoupon",
+    "http": "GET",
+    "class": "UserController",
+    "method": "listUserCoupon",
+    "types": [
+      "AppListUserCouponResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/user/UserController.java"
+  },
+  {
+    "endpoint": "/user/listMyRechargeRecord",
+    "http": "GET",
+    "class": "UserController",
+    "method": "listUserRechargeRecord",
+    "types": [
+      "AppListUserRechargeRecordResponse",
+      "BaseResponse"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/user/UserController.java"
+  },
+  {
+    "endpoint": "/user/info/editUserInfo",
+    "http": "POST",
+    "class": "UserController",
+    "method": "editUserInfo",
+    "types": [
+      "AppUpdateUserInfoRequest",
+      "BaseEmptyResponse",
+      "HttpServletRequest"
+    ],
+    "file": "omni-synth-server/xiaoke-project-template-application/xiaoke-project-template-application-business/src/main/java/xiaoke/project/template/application/business/controller/user/UserController.java"
+  }
+]

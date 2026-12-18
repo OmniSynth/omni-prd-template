@@ -1,0 +1,126 @@
+/* ============================================================
+   线稿模式（wireframe）—— 原型页统一覆盖样式
+   目标：纯白底、黑字、灰线；去品牌色与语义色，只留结构与层级。
+   在原型页 <head> 中于 app.css 之后引入：<link rel="stylesheet" href="./wireframe.css" />
+   ============================================================ */
+
+/* 根作用域：只影响加了 wireframe 类的原型页文档 */
+html.wireframe body,
+html.wireframe .canvas,
+html.wireframe main,
+html.wireframe aside,
+html.wireframe section {
+  background-color: #fff !important;
+  color: #111 !important;
+}
+
+/* 所有带底色的块 → 灰阶，用明度保留层级，不用色相 */
+html.wireframe [class*="bg-brand-"],
+html.wireframe [class*="bg-ink-"] {
+  background-color: #f2f2f2 !important;
+}
+html.wireframe [class*="bg-red-"],
+html.wireframe [class*="bg-amber-"],
+html.wireframe [class*="bg-emerald-"],
+html.wireframe [class*="bg-green-"] {
+  background-color: #e8e8e8 !important;
+}
+html.wireframe [class*="bg-brand-500"],
+html.wireframe [class*="from-brand-"] {
+  background-color: #d0d0d0 !important;
+}
+
+/* 深色选中态（如周期切换的当前项、深色强调块）：必须保持深底白字，
+   否则会被上面的浅灰规则覆盖成「白字浅灰底」而看不清 */
+html.wireframe [class*="bg-ink-700"],
+html.wireframe [class*="bg-ink-800"],
+html.wireframe [class*="bg-ink-900"] {
+  background-color: #222 !important;
+  color: #fff !important;
+}
+html.wireframe [class*="bg-ink-700"] *,
+html.wireframe [class*="bg-ink-800"] *,
+html.wireframe [class*="bg-ink-900"] * {
+  color: #fff !important;
+}
+
+/* 渐变/强调条 → 纯灰，去掉色彩过渡 */
+html.wireframe [class*="bg-gradient"],
+html.wireframe [class*="to-brand-"] {
+  background-image: none !important;
+  background-color: #d0d0d0 !important;
+}
+
+/* 文字统一黑/深灰；保留 ink-300/400/500 的弱化层级 */
+html.wireframe [class*="text-brand-"],
+html.wireframe [class*="text-red-"],
+html.wireframe [class*="text-amber-"],
+html.wireframe [class*="text-emerald-"],
+html.wireframe [class*="text-success"],
+html.wireframe [class*="text-danger"],
+html.wireframe [class*="text-warning"],
+html.wireframe [class*="text-ink-600"],
+html.wireframe [class*="text-ink-700"],
+html.wireframe [class*="text-ink-800"],
+html.wireframe [class*="text-ink-900"] {
+  color: #111 !important;
+}
+html.wireframe [class*="text-ink-300"],
+html.wireframe [class*="text-ink-400"],
+html.wireframe [class*="text-ink-500"] {
+  color: #666 !important;
+}
+
+/* 边框统一灰线，去掉彩色强调 */
+html.wireframe [class*="border-"] {
+  border-color: #a8a8a8 !important;
+}
+
+/* 图标方块内的白色图标在灰底上需转深色，否则看不见 */
+html.wireframe [class*="bg-brand-500"] [class*="text-white"],
+html.wireframe i[class*="text-brand-"],
+html.wireframe i[class*="text-success"],
+html.wireframe i[class*="text-danger"] {
+  color: #333 !important;
+}
+
+/* 按钮：主按钮实心深灰，次按钮白底黑框，去掉危险色 */
+html.wireframe .btn-primary,
+html.wireframe button[class*="bg-brand-500"] {
+  background-color: #222 !important;
+  color: #fff !important;
+  border: 1px solid #222 !important;
+}
+html.wireframe .btn-secondary,
+html.wireframe .btn-ghost,
+html.wireframe .btn-danger {
+  background-color: #fff !important;
+  color: #111 !important;
+  border: 1px solid #888 !important;
+}
+
+/* 徽标：白底灰框黑字，去掉彩色类别 */
+html.wireframe [class*="badge"] {
+  background-color: #fff !important;
+  color: #111 !important;
+  border: 1px solid #999 !important;
+}
+
+/* 线稿不用投影 */
+html.wireframe [class*="shadow"] {
+  box-shadow: none !important;
+}
+
+/* 表单控件去色 */
+html.wireframe input[type="checkbox"],
+html.wireframe input[type="radio"] {
+  accent-color: #333 !important;
+}
+html.wireframe .field,
+html.wireframe input,
+html.wireframe textarea,
+html.wireframe select {
+  background-color: #fff !important;
+  color: #111 !important;
+  border-color: #a8a8a8 !important;
+}
